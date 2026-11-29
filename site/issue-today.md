@@ -1,83 +1,86 @@
-# Odds Shift — Sat 28 Nov 2026
+# Odds Shift — Sun 29 Nov 2026
 
-_36 markets screened · 18 non-sports · 02:59 local_
+_39 markets screened · 22 non-sports · 01:45 local_
 
 ## 🔍 Insights of the day
 
-- **Biggest non-sports swing:** Will Bitcoin reach $62,500 in November? moved ▼ 40.0% in 24h (now Yes 26.5%, $136k traded).
-- **Where the money is:** Will Chiang Wan-an win the next Taipei Mayor election? — $1.2M in a day (Politics & Elections), priced 57.0%.
-- **Genuine coin flip:** Will Chiang Wan-an win the next Taipei Mayor election? at 57.0% with $1.2M behind it — nobody knows.
-- **Long shot with believers:** Will Pedro Sánchez be the next Prime Minister of Spain? priced 11.8% ($400k wagered).
-- **Busiest category:** Other (7 markets). Sports excluded from all of the above — 18 sports markets were screened and sit at the bottom.
+- **Biggest non-sports swing:** Will AI solve the Riemann Hypothesis in 2026? moved ▼ 37.5% in 24h (now Yes 41.5%, $163k traded).
+- **Where the money is:** Washington vs. Oregon — $1.5M in a day (Other), priced 37.5%.
+- **Genuine coin flip:** Auburn vs. Alabama at 42.5% with $1.5M behind it — nobody knows.
+- **Long shot with believers:** Will JD Vance win the 2028 US Presidential Election? priced 9.0% ($325k wagered).
+- **Busiest category:** Other (10 markets). Sports excluded from all of the above — 17 sports markets were screened and sit at the bottom.
 
 <!-- Gan: facts above, humour here. The voice is yours. -->
 
 ## 💰 Where the money is (sports excluded)
 
-- **Will Chiang Wan-an win the next Taipei Mayor election?** — Yes 57.0% · $1.2M traded · resolves 2026-11-29
-  https://polymarket.com/event/will-chiang-wan-an-win-the-next-taipei-mayor-election-20260813125857101
-- **Will the Fed increase interest rates by 25 bps after the December 2026 meeting?** — Yes 94.5% · $423k traded · resolves 2026-12-09
-  https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636
-- **Will Pedro Sánchez be the next Prime Minister of Spain?** — Yes 11.8% · $400k traded · resolves 2026-11-30
-  https://polymarket.com/event/will-pedro-sanchez-be-the-next-prime-minister-of-spain-20260625005710096
-- **Will Inter Miami CF win on 2026-11-27?** — Yes 17.5% · $265k traded · resolves 2026-11-28
-  https://polymarket.com/event/mls-clb-mia-2026-11-27-mia
-- **Will Josh Shapiro win the 2028 Democratic presidential nomination?** — Yes 6.2% · $212k traded · resolves 2028-11-08
-  https://polymarket.com/event/will-josh-shapiro-win-the-2028-democratic-presidential-nomination-977
+- **Washington vs. Oregon** — Washington 37.5% · $1.5M traded · resolves 2026-11-29
+  https://polymarket.com/event/cfb-wash-ore-2026-11-28
+- **Auburn vs. Alabama** — Auburn 42.5% · $1.5M traded · resolves 2026-11-29
+  https://polymarket.com/event/cfb-aubrn-ala-2026-11-28
+- **Kansas vs. Oklahoma State** — Kansas 24.5% · $1.2M traded · resolves 2026-11-28
+  https://polymarket.com/event/cfb-kan-okst-2026-11-28
+- **Predict.fun FDV above $1B one day after launch?** — Yes 47.6% · $561k traded · resolves 2028-01-01
+  https://polymarket.com/event/predictfun-fdv-above-1b-one-day-after-launch
+- **Texas State vs. Utah State** — Texas State 71.5% · $352k traded · resolves 2026-11-29
+  https://polymarket.com/event/cfb-txst-utahst-2026-11-28
 
 ## 📈 Geopolitics
 
-- **Will Benjamin Netanyahu be the next Prime Minister of Israel?** — Yes 14.2% (▲ 2.5% in 24h) · $163k traded · resolves 2026-10-28
+- **Will Benjamin Netanyahu be the next Prime Minister of Israel?** — Yes 8.2% (▼ 6.0% in 24h) · $249k traded · resolves 2026-10-28
   https://polymarket.com/event/will-benjamin-netanyahu-be-the-next-prime-minister-of-israel
 
 ## 📈 Politics & Elections
 
-- **Will Chiang Wan-an win the next Taipei Mayor election?** — Yes 57.0% (▼ 5.5% in 24h) · $1.2M traded · resolves 2026-11-29
-  https://polymarket.com/event/will-chiang-wan-an-win-the-next-taipei-mayor-election-20260813125857101
-- **Will Pedro Sánchez be the next Prime Minister of Spain?** — Yes 11.8% (▲ 3.3% in 24h) · $400k traded · resolves 2026-11-30
+- **Will Ulf Kristersson be the next Prime Minister of Sweden?** — Yes 90.3% (▲ 5.7% in 24h) · $102k traded · resolves 2027-07-01
+  https://polymarket.com/event/will-ulf-kristersson-be-the-next-prime-minister-of-sweden
+- **Will JD Vance win the 2028 US Presidential Election?** — Yes 9.0% (▼ 3.0% in 24h) · $325k traded · resolves 2028-11-08
+  https://polymarket.com/event/will-jd-vance-win-the-2028-us-presidential-election
+- **Will François Hollande win the 2027 French presidential election?** — Yes 5.9% (▲ 1.8% in 24h) · $217k traded · resolves 2027-04-19
+  https://polymarket.com/event/will-franois-hollande-win-the-2027-french-presidential-election
+- **Will Pedro Sánchez be the next Prime Minister of Spain?** — Yes 11.7% (▲ 0.2% in 24h) · $285k traded · resolves 2026-11-30
   https://polymarket.com/event/will-pedro-sanchez-be-the-next-prime-minister-of-spain-20260625005710096
-- **Will Lai Jui-lung win the next Kaohsiung Mayor election?** — Yes 78.5% (▼ 2.5% in 24h) · $99k traded · resolves 2026-11-29
-  https://polymarket.com/event/will-lai-jui-lung-win-the-next-kaohsiung-mayor-election-20260813125857602
-- **Will Huang Shih-chieh win the next Taoyuan Mayor election?** — Yes 10.2% (▲ 2.1% in 24h) · $157k traded · resolves 2026-11-29
-  https://polymarket.com/event/will-huang-shih-chieh-win-the-next-taoyuan-mayor-election-20260813125857302
-- **Will Puma Shen win the 2026 Taipei Mayoral Election by 8% or more?** — Yes 11.9% (▼ 1.5% in 24h) · $131k traded · resolves 2026-11-29
-  https://polymarket.com/event/will-puma-shen-win-the-2026-taipei-mayoral-election-8-or-more-20261103233704877
 
 ## 📈 Crypto
 
-- **Will Bitcoin reach $62,500 in November?** — Yes 26.5% (▼ 40.0% in 24h) · $136k traded · resolves 2026-12-01
+- **Will Bitcoin reach $62,500 in November?** — Yes 14.5% (▼ 16.0% in 24h) · $79k traded · resolves 2026-12-01
   https://polymarket.com/event/will-bitcoin-reach-62pt5k-in-november-2026-from-november-23
-- **Will Bitcoin dip to $45,000 by December 31, 2026?** — Yes 12.0% (▲ 0.5% in 24h) · $178k traded · resolves 2027-01-01
+- **Will Bitcoin dip to $45,000 by December 31, 2026?** — Yes 13.4% (▲ 2.0% in 24h) · $139k traded · resolves 2027-01-01
   https://polymarket.com/event/will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573
 
 ## 📈 Tech & AI
 
-- **Will AI solve the Riemann Hypothesis in 2026?** — Yes 79.0% (▲ 13.0% in 24h) · $111k traded · resolves 2027-01-01
+- **Will AI solve the Riemann Hypothesis in 2026?** — Yes 41.5% (▼ 37.5% in 24h) · $163k traded · resolves 2027-01-01
   https://polymarket.com/event/will-ai-solve-the-riemann-hypothesis-in-2026
 
-## 📈 Business & Markets
+## 📈 Science & Space
 
-- **Will the Fed increase interest rates by 25 bps after the December 2026 meeting?** — Yes 94.5% (▲ 1.0% in 24h) · $423k traded · resolves 2026-12-09
-  https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636
+- **Predict.fun FDV above $1B one day after launch?** — Yes 47.6% (▼ 2.7% in 24h) · $561k traded · resolves 2028-01-01
+  https://polymarket.com/event/predictfun-fdv-above-1b-one-day-after-launch
+
+## 📈 Culture & Entertainment
+
+- **Will Benjamin Netanyahu be TIME Person of the Year 2026?** — Yes 5.5% (▼ 1.5% in 24h) · $88k traded · resolves 2027-07-01
+  https://polymarket.com/event/will-benjamin-netanyahu-be-time-person-of-the-year-2026
 
 ## 🎲 Other movers
 
-- **Will Inter Miami CF win on 2026-11-27?** — Yes 17.5% (▼ 22.0% in 24h) · $265k traded · resolves 2026-11-28
-  https://polymarket.com/event/mls-clb-mia-2026-11-27-mia
-- **Will the average Ornn B200 rental price in December 2026 be above $9.60?** — Yes 50.5% (▲ 11.0% in 24h) · $107k traded · resolves 2027-01-01
-  https://polymarket.com/event/b200-average-rental-price-in-december-2026-above-9pt60
-- **Will the average Ornn H100 rental price in January 2027 be above $2.80?** — Yes 64.5% (▲ 3.0% in 24h) · $129k traded · resolves 2027-02-01
-  https://polymarket.com/event/h100-average-rental-price-in-january-2027-above-2pt80
+- **Auburn vs. Alabama** — Auburn 42.5% (▲ 27.0% in 24h) · $1.5M traded · resolves 2026-11-29
+  https://polymarket.com/event/cfb-aubrn-ala-2026-11-28
+- **San Diego State vs. Washington State** — San Diego State 16.5% (▼ 26.0% in 24h) · $88k traded · resolves 2026-11-28
+  https://polymarket.com/event/cfb-sdst-washst-2026-11-28
+- **Washington vs. Oregon** — Washington 37.5% (▲ 21.0% in 24h) · $1.5M traded · resolves 2026-11-29
+  https://polymarket.com/event/cfb-wash-ore-2026-11-28
 
 ---
 
 ## 🏟️ Sports (deliberately last — saturated, low signal)
 
-- Penguins vs. Sabres — Penguins 88.5% (▲ 47.0%) · $248k
-- Spread: Celtics (-9.5) — Celtics 10.5% (▼ 39.0%) · $572k
-- Spread: Wisconsin (-8.5) — Wisconsin 89.5% (▲ 39.0%) · $326k
+- Pacers vs. Bulls — Pacers 87.5% (▲ 43.0%) · $473k
+- Spread: Tennessee (-13.5) — Tennessee 89.5% (▲ 40.0%) · $265k
+- Predators vs. Red Wings — Predators 90.5% (▲ 40.0%) · $255k
 
-_18 sports markets screened and demoted. If you want them gone entirely, that's a one-line change._
+_17 sports markets screened and demoted. If you want them gone entirely, that's a one-line change._
 
 ---
 
