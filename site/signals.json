@@ -1,355 +1,226 @@
 [
   {
-    "q": "Will Harrogate Town AFC vs. Yeovil Town FC end in a draw?",
-    "score": 3.4809604420160905,
-    "tags": [
-      "information move",
-      "asymmetric favourite"
-    ],
-    "price": 0.9785,
-    "fair": 0.9784999999999999,
-    "vol24": 121703.723232
-  },
-  {
-    "q": "Capitals vs. Blues",
-    "score": 2.267362620306717,
-    "tags": [
-      "information move",
-      "asymmetric favourite"
-    ],
-    "price": 0.965,
-    "fair": 0.965,
-    "vol24": 264211.9451009999
-  },
-  {
-    "q": "Pacers vs. Bulls",
-    "score": 2.218466590750407,
+    "q": "Raiders vs. Browns: O/U 36.5",
+    "score": 1.9035646339823007,
     "tags": [
       "information move"
     ],
-    "price": 0.875,
-    "fair": 0.875,
-    "vol24": 473310.53924899996
+    "price": 0.14,
+    "fair": 0.14,
+    "vol24": 178324.226125
   },
   {
-    "q": "Spread: Tennessee (-13.5)",
-    "score": 1.972064695477897,
+    "q": "Raiders vs. Browns: O/U 38.5",
+    "score": 1.6100929378484643,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.09,
+    "fair": 0.09,
+    "vol24": 58970.984372
+  },
+  {
+    "q": "Clippers vs. Warriors",
+    "score": 1.5756490260067326,
     "tags": [
       "information move"
     ],
-    "price": 0.895,
-    "fair": 0.895,
-    "vol24": 264957.5342310001
+    "price": 0.725,
+    "fair": 0.725,
+    "vol24": 389952.3655420001
   },
   {
-    "q": "Predators vs. Red Wings",
-    "score": 1.9657447776129893,
+    "q": "Will PP win the most seats in Santa Cruz de Tenerife in the 2026 Spanish general election?",
+    "score": 1.1352378786702841,
     "tags": [
-      "information move",
+      "long-shot premium"
+    ],
+    "price": 0.025,
+    "fair": 0.025,
+    "vol24": 60842.862246000004
+  },
+  {
+    "q": "Will PSOE win the most seats in Santa Cruz de Tenerife in the 2026 Spanish general election?",
+    "score": 1.1072449152124517,
+    "tags": [
       "asymmetric favourite"
     ],
-    "price": 0.905,
-    "fair": 0.905,
-    "vol24": 254563.67522200002
-  },
-  {
-    "q": "Spread: Bulls (-2.5)",
-    "score": 1.8557485656693962,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.105,
-    "fair": 0.10500000000000001,
-    "vol24": 109723.786951
+    "price": 0.9685,
+    "fair": 0.9684999999999999,
+    "vol24": 79175.67291299999
   },
   {
     "q": "Will AI solve the Riemann Hypothesis in 2026?",
-    "score": 1.7771654174357137,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.415,
-    "fair": 0.415,
-    "vol24": 163311.173123
-  },
-  {
-    "q": "Auburn vs. Alabama",
-    "score": 1.5135193157147342,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.425,
-    "fair": 0.425,
-    "vol24": 1466187.4863419998
-  },
-  {
-    "q": "Will Deportivo Toluca FC win on 2026-11-28?",
-    "score": 1.3710084184733673,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.165,
-    "fair": 0.165,
-    "vol24": 243277.93231800004
-  },
-  {
-    "q": "Senators vs. Hurricanes",
-    "score": 1.193562372278371,
+    "score": 0.952876088345424,
     "tags": [
       "information move",
+      "trend divergence"
+    ],
+    "price": 0.65,
+    "fair": 0.65,
+    "vol24": 208149.83984299997
+  },
+  {
+    "q": "Valorant: EL LEGADO vs ARG.MIX (BO3) - VCT Americas Kickoff: LATAM South - Qualifier Playoffs",
+    "score": 0.6962301717660739,
+    "tags": [
+      "genuine disagreement"
+    ],
+    "price": 0.505,
+    "fair": 0.505,
+    "vol24": 61175.190687999995
+  },
+  {
+    "q": "Will Javokhir Sindarov win the 2026 World Chess Championship?",
+    "score": 0.6759173094353845,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.885,
+    "fair": 0.885,
+    "vol24": 204539.28646199996
+  },
+  {
+    "q": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
+    "score": 0.3844666934054755,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.745,
+    "fair": 0.745,
+    "vol24": 193381.43941700002
+  },
+  {
+    "q": "Will India win?",
+    "score": 0.3139479878991214,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.0565,
+    "fair": 0.0565,
+    "vol24": 83019.440489
+  },
+  {
+    "q": "Will Ethereum dip to $1,500 in November?",
+    "score": 0.2944152101151949,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.0495,
+    "fair": 0.0495,
+    "vol24": 69420.5916
+  },
+  {
+    "q": "Will the average Ornn H200 rental price in December 2026 be above $6.50?",
+    "score": 0.286006365302851,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.625,
+    "fair": 0.625,
+    "vol24": 175165.08784300002
+  },
+  {
+    "q": "Will Bitcoin dip to $55,000 in November?",
+    "score": 0.27019509270402936,
+    "tags": [
       "long-shot premium"
     ],
     "price": 0.055,
     "fair": 0.055,
-    "vol24": 178513.88645900003
+    "vol24": 95715.71736600001
   },
   {
-    "q": "Washington vs. Oregon",
-    "score": 1.1786916463609731,
+    "q": "Will the average Ornn H100 rental price in December 2026 be above $3.10?",
+    "score": 0.26640198064294085,
     "tags": [
-      "information move"
+      "genuine disagreement"
     ],
-    "price": 0.375,
-    "fair": 0.375,
-    "vol24": 1493134.0834559998
+    "price": 0.505,
+    "fair": 0.505,
+    "vol24": 76565.062187
   },
   {
-    "q": "Will Kuomintang (KMT) win the most head of local government elections in the 2026 Taiwan local elections?",
-    "score": 1.0030606877300638,
+    "q": "Timberwolves vs. Kings: O/U 220.5",
+    "score": 0.26176469843591654,
+    "tags": [
+      "genuine disagreement"
+    ],
+    "price": 0.47,
+    "fair": 0.47,
+    "vol24": 68009.982383
+  },
+  {
+    "q": "Spread: Browns (-7.5)",
+    "score": 0.20988159458058098,
     "tags": [
       "information move",
-      "asymmetric favourite"
+      "trend divergence"
     ],
-    "price": 0.9795,
-    "fair": 0.9795,
-    "vol24": 309747.867272
+    "price": 0.385,
+    "fair": 0.385,
+    "vol24": 591211.83107
   },
   {
-    "q": "Will Yeovil Town FC win on 2026-11-28?",
-    "score": 0.7703602675805226,
+    "q": "Will Dallas Cowboys win the 2026 NFC East?",
+    "score": 0.19604378373071754,
     "tags": [
       "information move",
       "long-shot premium"
     ],
-    "price": 0.03,
-    "fair": 0.03,
-    "vol24": 113951.48691099999
+    "price": 0.0245,
+    "fair": 0.0245,
+    "vol24": 151156.03354100004
   },
   {
-    "q": "Spread: Thunder (-12.5)",
-    "score": 0.6495765355299243,
+    "q": "Spread: Browns (-14.5)",
+    "score": 0.18967331822714997,
     "tags": [
       "information move"
     ],
-    "price": 0.32,
-    "fair": 0.32,
-    "vol24": 106899.47375900001
+    "price": 0.18,
+    "fair": 0.18,
+    "vol24": 114275.032193
   },
   {
-    "q": "Spread: Pittsburgh (-9.5)",
-    "score": 0.6296297517769658,
+    "q": "Will the average Ornn B200 rental price in January 2027 be above $9.00?",
+    "score": 0.18306043525254942,
     "tags": [
       "information move"
     ],
-    "price": 0.355,
-    "fair": 0.355,
-    "vol24": 130538.436363
+    "price": 0.595,
+    "fair": 0.595,
+    "vol24": 108182.734561
   },
   {
-    "q": "Will FK Zemun vs. FK Radnicki 1923 Kragujevac end in a draw?",
-    "score": 0.4791265748833666,
+    "q": "Next Israeli government formed by December 15, 2026?",
+    "score": 0.18147382692824307,
     "tags": [
-      "information move"
+      "trend divergence"
     ],
-    "price": 0.365,
-    "fair": 0.365,
-    "vol24": 155072.60911000005
+    "price": 0.61,
+    "fair": 0.61,
+    "vol24": 69071.00319799999
   },
   {
-    "q": "Will the average Ornn B200 rental price in December 2026 be above $9.60?",
-    "score": 0.4638693323674221,
+    "q": "Will David Lisnard win the 2027 French presidential election?",
+    "score": 0.16581232814342725,
     "tags": [
-      "information move"
+      "trend divergence"
     ],
-    "price": 0.405,
-    "fair": 0.405,
-    "vol24": 126636.595549
+    "price": 0.2185,
+    "fair": 0.2185,
+    "vol24": 171178.44226399998
   },
   {
-    "q": "Kansas vs. Oklahoma State",
-    "score": 0.44283876449020304,
+    "q": "Will the average Ornn B300 rental price in January 2027 be above $11.00?",
+    "score": 0.13904160036064817,
     "tags": [
-      "information move"
-    ],
-    "price": 0.245,
-    "fair": 0.245,
-    "vol24": 1227531.5352340003
-  },
-  {
-    "q": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
-    "score": 0.4193971049854888,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.8905,
-    "fair": 0.8905000000000001,
-    "vol24": 162719.89203600006
-  },
-  {
-    "q": "Flames vs. Rangers",
-    "score": 0.4124767582852511,
-    "tags": [
-      "information move",
-      "genuine disagreement"
-    ],
-    "price": 0.455,
-    "fair": 0.455,
-    "vol24": 109996.44593699998
-  },
-  {
-    "q": "Thunder vs. Bucks: O/U 222.5",
-    "score": 0.409772086309551,
-    "tags": [
-      "information move",
-      "genuine disagreement"
-    ],
-    "price": 0.495,
-    "fair": 0.495,
-    "vol24": 118403.63071399998
-  },
-  {
-    "q": "Thunder vs. Bucks",
-    "score": 0.3168717425917153,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.755,
-    "fair": 0.755,
-    "vol24": 644636.077053
-  },
-  {
-    "q": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
-    "score": 0.28398515034206767,
-    "tags": [
-      "information move",
-      "long-shot premium"
-    ],
-    "price": 0.082,
-    "fair": 0.08199999999999999,
-    "vol24": 248723.09337900006
-  },
-  {
-    "q": "Will Ulf Kristersson be the next Prime Minister of Sweden?",
-    "score": 0.27211563373125264,
-    "tags": [
-      "information move",
-      "asymmetric favourite"
-    ],
-    "price": 0.903,
-    "fair": 0.903,
-    "vol24": 102058.66606800002
-  },
-  {
-    "q": "Spread: Oklahoma State (-5.5)",
-    "score": 0.23028741272374417,
-    "tags": [
-      "information move",
-      "genuine disagreement"
-    ],
-    "price": 0.555,
-    "fair": 0.555,
-    "vol24": 116498.23670999998
-  },
-  {
-    "q": "76ers vs. Rockets",
-    "score": 0.20114946461912617,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.175,
-    "fair": 0.175,
-    "vol24": 340101.85451800004
-  },
-  {
-    "q": "Spread: Browns (-4.5)",
-    "score": 0.19722526107391888,
-    "tags": [
-      "information move",
       "genuine disagreement",
       "trend divergence"
     ],
     "price": 0.545,
     "fair": 0.545,
-    "vol24": 265272.9960159999
-  },
-  {
-    "q": "Purdue vs. Indiana",
-    "score": 0.17488824986118517,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.0225,
-    "fair": 0.0225,
-    "vol24": 272262.0391189999
-  },
-  {
-    "q": "Will JD Vance win the 2028 US Presidential Election?",
-    "score": 0.1637389967337018,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.0905,
-    "fair": 0.0905,
-    "vol24": 325495.425293
-  },
-  {
-    "q": "Predict.fun FDV above $1B one day after launch?",
-    "score": 0.1464321775364536,
-    "tags": [
-      "genuine disagreement"
-    ],
-    "price": 0.476,
-    "fair": 0.476,
-    "vol24": 560812.9678519999
-  },
-  {
-    "q": "Spread: Browns (-3.5)",
-    "score": 0.14122857598502134,
-    "tags": [
-      "trend divergence"
-    ],
-    "price": 0.575,
-    "fair": 0.575,
-    "vol24": 150791.97845300008
-  },
-  {
-    "q": "Will Magdalena Andersson be the next Prime Minister of Sweden?",
-    "score": 0.13477853884634686,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.085,
-    "fair": 0.08499999999999999,
-    "vol24": 87473.155364
-  },
-  {
-    "q": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-    "score": 0.10833407547758316,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.065,
-    "fair": 0.065,
-    "vol24": 81496.587891
-  },
-  {
-    "q": "Washington vs. Oregon: O/U 51.5",
-    "score": 0.10446007793960553,
-    "tags": [
-      "genuine disagreement"
-    ],
-    "price": 0.46,
-    "fair": 0.45999999999999996,
-    "vol24": 103295.05630599998
+    "vol24": 125368.53447200001
   }
 ]
