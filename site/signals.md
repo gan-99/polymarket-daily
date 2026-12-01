@@ -1,69 +1,69 @@
-# Odds Shift — Signals (Mon 30 Nov 2026 02:19)
+# Odds Shift — Signals (Tue 01 Dec 2026 09:39)
 
-_63 markets · 44 non-sports · 22 carrying a signal · analytics, not advice_
+_65 markets · 59 non-sports · 25 carrying a signal · analytics, not advice_
 
 ## 🎯 Ranked signals
 
-### Raiders vs. Browns: O/U 36.5
-price **14.0%** · fair value est. **14.0%** · spread 2.0% · 24h 43.5% · $178k · score 1.90
-- **information move** — 43.5% move on $178k of volume — the market repriced on real money
-  https://polymarket.com/event/nfl-lv-cle-2026-11-29-total-36pt5
+### Derrick White: Rebounds O/U 1.5
+price **97.8%** · fair value est. **97.8%** · spread 1.2% · 24h 53.3% · $473k · score 2.70
+- **information move** — 53.3% move on $473k of volume — the market repriced on real money
+- **asymmetric favourite** — 97.8% — small remaining upside, large downside if the tail lands
+  https://polymarket.com/event/nba-bos-dal-2026-11-30-rebounds-derrick-white-1pt5
 
-### Raiders vs. Browns: O/U 38.5
-price **9.0%** · fair value est. **9.0%** · spread 2.0% · 24h 40.5% · $59k · score 1.61
-- **long-shot premium** — priced 9.0% with $59k behind it — historically this band resolves less often than its price implies
-  https://polymarket.com/event/nfl-lv-cle-2026-11-29-total-38pt5
+### Will Elon Musk post 300-319 tweets from November 24 to December 1, 2026?
+price **60.4%** · fair value est. **60.4%** · spread 0.4% · 24h 47.1% · $103k · score 2.27
+- **information move** — 47.1% move on $103k of volume — the market repriced on real money
+  https://polymarket.com/event/elon-musk-of-tweets-november-24-december-1-2026-300-319
 
-### Clippers vs. Warriors
-price **72.5%** · fair value est. **72.5%** · spread 1.0% · 24h 31.0% · $390k · score 1.58
-- **information move** — 31.0% move on $390k of volume — the market repriced on real money
-  https://polymarket.com/event/nba-lac-gsw-2026-11-29
+### Will Elon Musk post 340-359 tweets from November 24 to December 1, 2026?
+price **4.0%** · fair value est. **4.0%** · spread 0.9% · 24h 25.2% · $71k · score 1.12
+- **long-shot premium** — priced 4.0% with $71k behind it — historically this band resolves less often than its price implies
+  https://polymarket.com/event/elon-musk-of-tweets-november-24-december-1-2026-340-359
 
-### Will PP win the most seats in Santa Cruz de Tenerife in the 2026 Spanish general election?
-price **2.5%** · fair value est. **2.5%** · spread 1.8% · 24h 28.0% · $61k · score 1.14
-- **long-shot premium** — priced 2.5% with $61k behind it — historically this band resolves less often than its price implies
-  https://polymarket.com/event/will-pp-win-the-most-seats-in-santa-cruz-de-tenerife-in-the-2026-spanish-general-election
+### Will the price of Bitcoin be above $58,000 on December 1?
+price **97.6%** · fair value est. **97.6%** · spread 0.6% · 24h 23.1% · $90k · score 1.08
+- **asymmetric favourite** — 97.6% — small remaining upside, large downside if the tail lands
+  https://polymarket.com/event/bitcoin-above-58k-on-december-1-2026
 
-### Will PSOE win the most seats in Santa Cruz de Tenerife in the 2026 Spanish general election?
-price **96.9%** · fair value est. **96.8%** · spread 2.1% · 24h 27.4% · $79k · score 1.11
-- **asymmetric favourite** — 96.9% — small remaining upside, large downside if the tail lands
-  https://polymarket.com/event/will-psoe-win-the-most-seats-in-santa-cruz-de-tenerife-in-the-2026-spanish-general-election
-
-### Will AI solve the Riemann Hypothesis in 2026?
-price **65.0%** · fair value est. **65.0%** · spread 2.0% · 24h 21.5% · $208k · score 0.95
-- **information move** — 21.5% move on $208k of volume — the market repriced on real money
-- **trend divergence** — 24h moved up 21.5% against a down week — something changed
+### AI lab announces Riemann Hypothesis solution in 2026?
+price **45.5%** · fair value est. **45.5%** · spread 1.0% · 24h 17.5% · $70k · score 0.77
+- **genuine disagreement** — 45.5% with $70k traded — two sides with conviction
   https://polymarket.com/event/will-ai-solve-the-riemann-hypothesis-in-2026
 
-### Valorant: EL LEGADO vs ARG.MIX (BO3) - VCT Americas Kickoff: LATAM South - Qualifier Playoffs
-price **50.5%** · fair value est. **50.5%** · spread 1.0% · 24h 16.0% · $61k · score 0.70
-- **genuine disagreement** — 50.5% with $61k traded — two sides with conviction
-  https://polymarket.com/event/val-ell-argmix-2026-11-27
+### Will Bitcoin dip to $55,000 by December 31, 2026?
+price **43.5%** · fair value est. **43.5%** · spread 1.0% · 24h 14.0% · $119k · score 0.65
+- **information move** — 14.0% move on $119k of volume — the market repriced on real money
+  https://polymarket.com/event/will-bitcoin-dip-to-55000-by-december-31-2026-527-627-868-745-188-361-314-673-612-946-821-624-855-557-684-381-884-939-182-939-516
 
-### Will Javokhir Sindarov win the 2026 World Chess Championship?
-price **88.5%** · fair value est. **88.5%** · spread 1.0% · 24h 14.0% · $205k · score 0.68
-- **information move** — 14.0% move on $205k of volume — the market repriced on real money
-  https://polymarket.com/event/will-javokhir-sindarov-win-the-2026-world-chess-championship
+### Will the average Ornn B200 rental price in December 2026 be above $9.60?
+price **27.5%** · fair value est. **27.5%** · spread 1.0% · 24h 12.0% · $63k · score 0.52
+- **trend divergence** — 24h moved down 12.0% against a up week — something changed
+  https://polymarket.com/event/b200-average-rental-price-in-december-2026-above-9pt60
 
-### Will the average Ornn H200 rental price in December 2026 be above $6.25?
-price **74.5%** · fair value est. **74.5%** · spread 1.0% · 24h 8.0% · $193k · score 0.38
-- **information move** — 8.0% move on $193k of volume — the market repriced on real money
-  https://polymarket.com/event/h200-average-rental-price-in-december-2026-above-6pt25
+### Will Bitcoin dip to $50,000 by December 31, 2026?
+price **23.2%** · fair value est. **23.2%** · spread 0.3% · 24h 7.6% · $1.7M · score 0.46
+- **information move** — 7.6% move on $1.7M of volume — the market repriced on real money
+  https://polymarket.com/event/will-bitcoin-dip-to-50000-by-december-31-2026-454-325-222-878-949-487-451-853-523-111
 
-### Will India win?
-price **5.7%** · fair value est. **5.7%** · spread 2.3% · 24h 7.8% · $83k · score 0.31
-- **long-shot premium** — priced 5.7% with $83k behind it — historically this band resolves less often than its price implies
-  https://polymarket.com/event/crint-nzl-ind-2026-11-26-ind
+### Another NVIDIA board member announced resignation or removal by December 31, 2026?
+price **26.5%** · fair value est. **26.5%** · spread 1.0% · 24h 10.0% · $82k · score 0.45
+- **trend divergence** — 24h moved up 10.0% against a down week — something changed
+  https://polymarket.com/event/another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026
+
+### Will the RSA-2048 challenge number be factored by December 31, 2027?
+price **18.5%** · fair value est. **18.5%** · spread 1.0% · 24h 9.0% · $113k · score 0.41
+- **information move** — 9.0% move on $113k of volume — the market repriced on real money
+  https://polymarket.com/event/will-rsa-2048-be-factored-by-december-31-2027
 
 ## 📊 Crowd quality snapshot
 
-- **0–10%** band: 16 markets, $1.7M traded
-- **10–25%** band: 9 markets, $1.2M traded
-- **25–45%** band: 12 markets, $2.5M traded
-- **45–55%** band: 8 markets, $1.8M traded
-- **55–75%** band: 13 markets, $1.7M traded
-- **75–90%** band: 3 markets, $434k traded
-- **90–100%** band: 2 markets, $225k traded
+- **0–10%** band: 22 markets, $5.0M traded
+- **10–25%** band: 9 markets, $2.5M traded
+- **25–45%** band: 10 markets, $1.1M traded
+- **45–55%** band: 4 markets, $305k traded
+- **55–75%** band: 5 markets, $476k traded
+- **75–90%** band: 6 markets, $1.4M traded
+- **90–100%** band: 9 markets, $3.1M traded
 
 <!-- Gan: signals above, voice below. -->
 
