@@ -1,69 +1,70 @@
-# Odds Shift — Signals (Tue 01 Dec 2026 09:39)
+# Odds Shift — Signals (Wed 02 Dec 2026 16:31)
 
-_65 markets · 59 non-sports · 25 carrying a signal · analytics, not advice_
+_61 markets · 50 non-sports · 23 carrying a signal · analytics, not advice_
 
 ## 🎯 Ranked signals
 
-### Derrick White: Rebounds O/U 1.5
-price **97.8%** · fair value est. **97.8%** · spread 1.2% · 24h 53.3% · $473k · score 2.70
-- **information move** — 53.3% move on $473k of volume — the market repriced on real money
-- **asymmetric favourite** — 97.8% — small remaining upside, large downside if the tail lands
-  https://polymarket.com/event/nba-bos-dal-2026-11-30-rebounds-derrick-white-1pt5
+### Will the price of Bitcoin be above $60,000 on December 2?
+price **4.5%** · fair value est. **4.5%** · spread 1.0% · 24h 64.0% · $79k · score 2.85
+- **long-shot premium** — priced 4.5% with $79k behind it — historically this band resolves less often than its price implies
+  https://polymarket.com/event/bitcoin-above-60k-on-december-2-2026
 
-### Will Elon Musk post 300-319 tweets from November 24 to December 1, 2026?
-price **60.4%** · fair value est. **60.4%** · spread 0.4% · 24h 47.1% · $103k · score 2.27
-- **information move** — 47.1% move on $103k of volume — the market repriced on real money
-  https://polymarket.com/event/elon-musk-of-tweets-november-24-december-1-2026-300-319
+### Dota 2: GamerLegion vs RISE - Game 2 Winner
+price **30.5%** · fair value est. **30.5%** · spread 1.0% · 24h 45.0% · $326k · score 2.26
+- **information move** — 45.0% move on $326k of volume — the market repriced on real money
+  https://polymarket.com/event/dota2-gl-rise1-2026-12-02-game2
 
-### Will Elon Musk post 340-359 tweets from November 24 to December 1, 2026?
-price **4.0%** · fair value est. **4.0%** · spread 0.9% · 24h 25.2% · $71k · score 1.12
-- **long-shot premium** — priced 4.0% with $71k behind it — historically this band resolves less often than its price implies
-  https://polymarket.com/event/elon-musk-of-tweets-november-24-december-1-2026-340-359
+### Kim Jong Un visits China by December 31, 2026?
+price **3.1%** · fair value est. **3.1%** · spread 1.7% · 24h 30.8% · $147k · score 1.36
+- **information move** — 30.8% move on $147k of volume — the market repriced on real money
+- **long-shot premium** — priced 3.1% with $147k behind it — historically this band resolves less often than its price implies
+  https://polymarket.com/event/kim-jong-un-visits-china-by-december-31-2026
 
-### Will the price of Bitcoin be above $58,000 on December 1?
-price **97.6%** · fair value est. **97.6%** · spread 0.6% · 24h 23.1% · $90k · score 1.08
-- **asymmetric favourite** — 97.6% — small remaining upside, large downside if the tail lands
-  https://polymarket.com/event/bitcoin-above-58k-on-december-1-2026
+### Dota 2: Team Spirit vs Inner Circle - Game 2 Winner
+price **96.5%** · fair value est. **96.5%** · spread 1.0% · 24h 25.0% · $117k · score 1.15
+- **information move** — 25.0% move on $117k of volume — the market repriced on real money
+- **asymmetric favourite** — 96.5% — small remaining upside, large downside if the tail lands
+  https://polymarket.com/event/dota2-ts8-ic-2026-12-02-game2
 
-### AI lab announces Riemann Hypothesis solution in 2026?
-price **45.5%** · fair value est. **45.5%** · spread 1.0% · 24h 17.5% · $70k · score 0.77
-- **genuine disagreement** — 45.5% with $70k traded — two sides with conviction
-  https://polymarket.com/event/will-ai-solve-the-riemann-hypothesis-in-2026
+### Will the average Ornn B200 rental price in January 2027 be above $9.00?
+price **47.5%** · fair value est. **47.5%** · spread 1.0% · 24h 12.0% · $90k · score 0.54
+- **genuine disagreement** — 47.5% with $90k traded — two sides with conviction
+  https://polymarket.com/event/b200-average-rental-price-in-january-2027-above-9pt00
 
-### Will Bitcoin dip to $55,000 by December 31, 2026?
-price **43.5%** · fair value est. **43.5%** · spread 1.0% · 24h 14.0% · $119k · score 0.65
-- **information move** — 14.0% move on $119k of volume — the market repriced on real money
-  https://polymarket.com/event/will-bitcoin-dip-to-55000-by-december-31-2026-527-627-868-745-188-361-314-673-612-946-821-624-855-557-684-381-884-939-182-939-516
+### Kimberly Powell announced resignation or removal by December 31, 2026?
+price **23.0%** · fair value est. **23.0%** · spread 2.0% · 24h 11.5% · $183k · score 0.50
+- **information move** — 11.5% move on $183k of volume — the market repriced on real money
+  https://polymarket.com/event/kimberly-powell-announced-resignation-or-removal-by-december-31-2026
 
-### Will the average Ornn B200 rental price in December 2026 be above $9.60?
-price **27.5%** · fair value est. **27.5%** · spread 1.0% · 24h 12.0% · $63k · score 0.52
-- **trend divergence** — 24h moved down 12.0% against a up week — something changed
-  https://polymarket.com/event/b200-average-rental-price-in-december-2026-above-9pt60
+### Will the Fed increase interest rates by 25 bps after the January 2027 meeting?
+price **62.0%** · fair value est. **62.0%** · spread 2.0% · 24h 10.5% · $228k · score 0.47
+- **information move** — 10.5% move on $228k of volume — the market repriced on real money
+  https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506
 
-### Will Bitcoin dip to $50,000 by December 31, 2026?
-price **23.2%** · fair value est. **23.2%** · spread 0.3% · 24h 7.6% · $1.7M · score 0.46
-- **information move** — 7.6% move on $1.7M of volume — the market repriced on real money
-  https://polymarket.com/event/will-bitcoin-dip-to-50000-by-december-31-2026-454-325-222-878-949-487-451-853-523-111
+### Dota 2: GamerLegion vs RISE (BO3) - DreamLeague Group Stage
+price **73.0%** · fair value est. **73.0%** · spread 2.0% · 24h 10.5% · $136k · score 0.45
+- **information move** — 10.5% move on $136k of volume — the market repriced on real money
+  https://polymarket.com/event/dota2-gl-rise1-2026-12-02
 
-### Another NVIDIA board member announced resignation or removal by December 31, 2026?
-price **26.5%** · fair value est. **26.5%** · spread 1.0% · 24h 10.0% · $82k · score 0.45
-- **trend divergence** — 24h moved up 10.0% against a down week — something changed
-  https://polymarket.com/event/another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026
+### US x Iran Effective Ceasefire by November 30?
+price **96.5%** · fair value est. **96.5%** · spread 0.7% · 24h 8.1% · $61k · score 0.36
+- **asymmetric favourite** — 96.5% — small remaining upside, large downside if the tail lands
+  https://polymarket.com/event/us-x-iran-effective-ceasefire-by-november-30-20261108
 
-### Will the RSA-2048 challenge number be factored by December 31, 2027?
-price **18.5%** · fair value est. **18.5%** · spread 1.0% · 24h 9.0% · $113k · score 0.41
-- **information move** — 9.0% move on $113k of volume — the market repriced on real money
-  https://polymarket.com/event/will-rsa-2048-be-factored-by-december-31-2027
+### Angers: Sonay Kartal vs Greet Minnen
+price **56.5%** · fair value est. **56.5%** · spread 1.0% · 24h 7.5% · $130k · score 0.35
+- **information move** — 7.5% move on $130k of volume — the market repriced on real money
+  https://polymarket.com/event/wta-kartal-minnen-2026-12-02
 
 ## 📊 Crowd quality snapshot
 
-- **0–10%** band: 22 markets, $5.0M traded
-- **10–25%** band: 9 markets, $2.5M traded
-- **25–45%** band: 10 markets, $1.1M traded
-- **45–55%** band: 4 markets, $305k traded
-- **55–75%** band: 5 markets, $476k traded
-- **75–90%** band: 6 markets, $1.4M traded
-- **90–100%** band: 9 markets, $3.1M traded
+- **0–10%** band: 13 markets, $2.6M traded
+- **10–25%** band: 11 markets, $1.5M traded
+- **25–45%** band: 11 markets, $1.3M traded
+- **45–55%** band: 10 markets, $984k traded
+- **55–75%** band: 8 markets, $972k traded
+- **75–90%** band: 4 markets, $532k traded
+- **90–100%** band: 4 markets, $1.7M traded
 
 <!-- Gan: signals above, voice below. -->
 

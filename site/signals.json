@@ -1,258 +1,241 @@
 [
   {
-    "q": "Derrick White: Rebounds O/U 1.5",
-    "score": 2.700480816826388,
+    "q": "Will the price of Bitcoin be above $60,000 on December 2?",
+    "score": 2.8497681065958775,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.045,
+    "fair": 0.045,
+    "vol24": 79073.95131699998
+  },
+  {
+    "q": "Dota 2: GamerLegion vs RISE - Game 2 Winner",
+    "score": 2.2551390377489797,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.305,
+    "fair": 0.305,
+    "vol24": 325507.31899000023
+  },
+  {
+    "q": "Kim Jong Un visits China by December 31, 2026?",
+    "score": 1.3604109939651592,
+    "tags": [
+      "information move",
+      "long-shot premium"
+    ],
+    "price": 0.0315,
+    "fair": 0.0315,
+    "vol24": 147160.77231799997
+  },
+  {
+    "q": "Dota 2: Team Spirit vs Inner Circle - Game 2 Winner",
+    "score": 1.151722078529198,
     "tags": [
       "information move",
       "asymmetric favourite"
     ],
-    "price": 0.978,
-    "fair": 0.978,
-    "vol24": 472667.12169500004
+    "price": 0.965,
+    "fair": 0.965,
+    "vol24": 116835.12522799999
   },
   {
-    "q": "Will Elon Musk post 300-319 tweets from November 24 to December 1, 2026?",
-    "score": 2.271697954376999,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.604,
-    "fair": 0.604,
-    "vol24": 102503.7905
-  },
-  {
-    "q": "Will Elon Musk post 340-359 tweets from November 24 to December 1, 2026?",
-    "score": 1.1222764733882808,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.0395,
-    "fair": 0.0395,
-    "vol24": 71496.539313
-  },
-  {
-    "q": "Will the price of Bitcoin be above $58,000 on December 1?",
-    "score": 1.0796138228357204,
-    "tags": [
-      "asymmetric favourite"
-    ],
-    "price": 0.976,
-    "fair": 0.976,
-    "vol24": 89963.689931
-  },
-  {
-    "q": "AI lab announces Riemann Hypothesis solution in 2026?",
-    "score": 0.7703628655215572,
+    "q": "Will the average Ornn B200 rental price in January 2027 be above $9.00?",
+    "score": 0.5402058069894459,
     "tags": [
       "genuine disagreement"
     ],
-    "price": 0.455,
-    "fair": 0.455,
-    "vol24": 69546.39524
+    "price": 0.475,
+    "fair": 0.475,
+    "vol24": 89512.09304999998
   },
   {
-    "q": "Will Bitcoin dip to $55,000 by December 31, 2026?",
-    "score": 0.6460824571000455,
+    "q": "Kimberly Powell announced resignation or removal by December 31, 2026?",
+    "score": 0.5042685413142031,
     "tags": [
       "information move"
     ],
-    "price": 0.435,
-    "fair": 0.435,
-    "vol24": 119222.581211
+    "price": 0.23,
+    "fair": 0.22999999999999998,
+    "vol24": 182780.65486600003
   },
   {
-    "q": "Will the average Ornn B200 rental price in December 2026 be above $9.60?",
-    "score": 0.523364753571212,
-    "tags": [
-      "trend divergence"
-    ],
-    "price": 0.275,
-    "fair": 0.275,
-    "vol24": 62734.04893199999
-  },
-  {
-    "q": "Will Bitcoin dip to $50,000 by December 31, 2026?",
-    "score": 0.45879316372715817,
+    "q": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+    "score": 0.4688007672351762,
     "tags": [
       "information move"
     ],
-    "price": 0.2315,
-    "fair": 0.2315,
-    "vol24": 1651408.2730569998
+    "price": 0.62,
+    "fair": 0.62,
+    "vol24": 227887.838088
   },
   {
-    "q": "Another NVIDIA board member announced resignation or removal by December 31, 2026?",
-    "score": 0.4467203544526319,
-    "tags": [
-      "trend divergence"
-    ],
-    "price": 0.265,
-    "fair": 0.265,
-    "vol24": 82019.78074800002
-  },
-  {
-    "q": "Will the RSA-2048 challenge number be factored by December 31, 2027?",
-    "score": 0.41347297370275754,
+    "q": "Dota 2: GamerLegion vs RISE (BO3) - DreamLeague Group Stage",
+    "score": 0.4492824413200902,
     "tags": [
       "information move"
     ],
-    "price": 0.185,
-    "fair": 0.185,
-    "vol24": 113123.99355700002
+    "price": 0.73,
+    "fair": 0.73,
+    "vol24": 136349.417549
   },
   {
-    "q": "Will Javokhir Sindarov win the 2026 World Chess Championship?",
-    "score": 0.35287752297215796,
+    "q": "US x Iran Effective Ceasefire by November 30?",
+    "score": 0.36000097738105924,
     "tags": [
       "asymmetric favourite"
     ],
-    "price": 0.955,
-    "fair": 0.955,
-    "vol24": 71131.150857
+    "price": 0.9655,
+    "fair": 0.9655,
+    "vol24": 60967.59106999999
   },
   {
-    "q": "Will the average Ornn B200 rental price in December 2026 be above $9.20?",
-    "score": 0.347687107748803,
+    "q": "Angers: Sonay Kartal vs Greet Minnen",
+    "score": 0.34871074795865487,
     "tags": [
+      "information move"
+    ],
+    "price": 0.565,
+    "fair": 0.565,
+    "vol24": 130143.04574999986
+  },
+  {
+    "q": "International League T20: Dubai Capitals vs Mi Emirates",
+    "score": 0.3243463913543948,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.33,
+    "fair": 0.33,
+    "vol24": 154717.505489
+  },
+  {
+    "q": "Will Bitcoin dip to $55,000 by December 31, 2026?",
+    "score": 0.2839502234072657,
+    "tags": [
+      "information move",
       "genuine disagreement",
       "trend divergence"
     ],
     "price": 0.505,
     "fair": 0.505,
-    "vol24": 60351.842808
+    "vol24": 160602.16357600002
   },
   {
-    "q": "Will Gukesh Dommaraju win the 2026 World Chess Championship?",
-    "score": 0.32900797329913045,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.043,
-    "fair": 0.043,
-    "vol24": 65274.593433
-  },
-  {
-    "q": "Will the RSA-2048 challenge number be factored by March 31, 2027?",
-    "score": 0.323942950094866,
-    "tags": [
-      "information move",
-      "long-shot premium"
-    ],
-    "price": 0.064,
-    "fair": 0.064,
-    "vol24": 101481.47417599999
-  },
-  {
-    "q": "Will the Democratic Progressive Party (DPP) win the most head of local government elections in the 2026 Taiwan local elections?",
-    "score": 0.29206938162117124,
-    "tags": [
-      "long-shot premium",
-      "trend divergence"
-    ],
-    "price": 0.0855,
-    "fair": 0.08549999999999999,
-    "vol24": 56437.63570399999
-  },
-  {
-    "q": "Will Bitcoin dip to $45,000 by December 31, 2026?",
-    "score": 0.24016353918902048,
-    "tags": [
-      "information move",
-      "long-shot premium"
-    ],
-    "price": 0.082,
-    "fair": 0.082,
-    "vol24": 242038.32520499997
-  },
-  {
-    "q": "Israel x Iran ceasefire continues through December 31?",
-    "score": 0.2316827310843996,
+    "q": "Will the average Ornn H100 rental price in December 2026 be above $3.20?",
+    "score": 0.28330490993333624,
     "tags": [
       "information move"
     ],
-    "price": 0.725,
-    "fair": 0.725,
-    "vol24": 125030.68495200001
+    "price": 0.275,
+    "fair": 0.275,
+    "vol24": 156286.177774
   },
   {
-    "q": "Will a GPU compute futures contract trade on a US exchange by December 31, 2026?",
-    "score": 0.22555847756444553,
+    "q": "UFC Fight Night: Israel Adesanya vs. Shara Magomedov (Middleweight, Main Card)",
+    "score": 0.2642184096420787,
     "tags": [
-      "long-shot premium"
+      "genuine disagreement"
     ],
-    "price": 0.023,
-    "fair": 0.023,
-    "vol24": 97966.31505
+    "price": 0.545,
+    "fair": 0.545,
+    "vol24": 69822.911927
   },
   {
-    "q": "Israel x Iran ceasefire continues through December 15?",
-    "score": 0.19102005042992906,
+    "q": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+    "score": 0.24942109659919706,
     "tags": [
       "information move",
       "trend divergence"
     ],
-    "price": 0.855,
-    "fair": 0.855,
-    "vol24": 179080.773559
+    "price": 0.88,
+    "fair": 0.88,
+    "vol24": 120931.51935599996
+  },
+  {
+    "q": "US announces end of Iranian blockade by December 31, 2026?",
+    "score": 0.2375165173838466,
+    "tags": [
+      "information move",
+      "long-shot premium"
+    ],
+    "price": 0.077,
+    "fair": 0.077,
+    "vol24": 125994.39984100005
+  },
+  {
+    "q": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
+    "score": 0.22895318142104265,
+    "tags": [
+      "information move",
+      "genuine disagreement"
+    ],
+    "price": 0.525,
+    "fair": 0.525,
+    "vol24": 108884.48534
+  },
+  {
+    "q": "Israel x Iran ceasefire continues through December 31?",
+    "score": 0.19574606180282172,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.785,
+    "fair": 0.785,
+    "vol24": 241554.37160099996
   },
   {
     "q": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
-    "score": 0.1475828071530693,
+    "score": 0.17652865540318893,
+    "tags": [
+      "information move",
+      "trend divergence"
+    ],
+    "price": 0.1055,
+    "fair": 0.10550000000000001,
+    "vol24": 290466.35873700003
+  },
+  {
+    "q": "Will the average Ornn B200 rental price in December 2026 be above $8.80?",
+    "score": 0.17472599578930947,
     "tags": [
       "trend divergence"
     ],
-    "price": 0.1135,
-    "fair": 0.11349999999999999,
-    "vol24": 106422.948681
+    "price": 0.665,
+    "fair": 0.665,
+    "vol24": 63820.188014
   },
   {
-    "q": "Will Chuck Schumer be the next Senate Majority Leader?",
-    "score": 0.12877335661102918,
+    "q": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
+    "score": 0.1321560355474766,
     "tags": [
-      "asymmetric favourite"
+      "genuine disagreement",
+      "trend divergence"
     ],
-    "price": 0.961,
-    "fair": 0.961,
-    "vol24": 112687.04287299998
+    "price": 0.475,
+    "fair": 0.475,
+    "vol24": 70099.530309
   },
   {
-    "q": "Will Donald Trump be TIME Person of the Year 2026?",
-    "score": 0.1259393596680228,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.07,
-    "fair": 0.07,
-    "vol24": 175060.105955
-  },
-  {
-    "q": "US x Iran Effective Ceasefire by November 22?",
-    "score": 0.11531809177035157,
-    "tags": [
-      "asymmetric favourite"
-    ],
-    "price": 0.905,
-    "fair": 0.905,
-    "vol24": 118574.79303500001
-  },
-  {
-    "q": "AI lab announces P vs NP solution in 2026?",
-    "score": 0.11262797409665579,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.0585,
-    "fair": 0.058499999999999996,
-    "vol24": 54922.79994099999
-  },
-  {
-    "q": "Will the average Ornn H200 rental price in June 2027 be above $6.00?",
-    "score": 0.08741835997845533,
+    "q": "Penguins vs. Blues",
+    "score": 0.09111591127772398,
     "tags": [
       "genuine disagreement"
     ],
-    "price": 0.535,
-    "fair": 0.535,
-    "vol24": 64269.221819
+    "price": 0.445,
+    "fair": 0.445,
+    "vol24": 102652.82120699999
+  },
+  {
+    "q": "Will Nottingham Forest FC win on 2026-12-02?",
+    "score": 0.0888614195578084,
+    "tags": [
+      "genuine disagreement"
+    ],
+    "price": 0.495,
+    "fair": 0.495,
+    "vol24": 77156.48723799999
   }
 ]
