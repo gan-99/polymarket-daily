@@ -1,241 +1,356 @@
 [
   {
-    "q": "Will the price of Bitcoin be above $60,000 on December 2?",
-    "score": 2.8497681065958775,
+    "q": "Will the price of Bitcoin be above $58,000 on December 4?",
+    "score": 3.683895469825104,
     "tags": [
       "long-shot premium"
     ],
-    "price": 0.045,
-    "fair": 0.045,
-    "vol24": 79073.95131699998
+    "price": 0.03,
+    "fair": 0.03,
+    "vol24": 87810.22784299999
   },
   {
-    "q": "Dota 2: GamerLegion vs RISE - Game 2 Winner",
-    "score": 2.2551390377489797,
+    "q": "Will the price of Bitcoin be above $56,000 on December 4?",
+    "score": 3.6571366132205827,
+    "tags": [
+      "information move",
+      "long-shot premium"
+    ],
+    "price": 0.0775,
+    "fair": 0.0775,
+    "vol24": 117187.09850299999
+  },
+  {
+    "q": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+    "score": 3.2274212425872153,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.7805,
+    "fair": 0.7805,
+    "vol24": 855285.9351509999
+  },
+  {
+    "q": "Will the price of Bitcoin be above $54,000 on December 4?",
+    "score": 2.976221881066398,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.2205,
+    "fair": 0.22049999999999997,
+    "vol24": 145954.550586
+  },
+  {
+    "q": "Will Bitcoin dip to $50,000 November 30-December 6?",
+    "score": 2.559193206280882,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.6485,
+    "fair": 0.6485000000000001,
+    "vol24": 243001.87173399996
+  },
+  {
+    "q": "Will Bitcoin dip to $50,000 in December?",
+    "score": 2.4753421348203264,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.8,
+    "fair": 0.8,
+    "vol24": 162646.203144
+  },
+  {
+    "q": "Will the price of Bitcoin be above $52,000 on December 4?",
+    "score": 2.2312142487633158,
+    "tags": [
+      "genuine disagreement"
+    ],
+    "price": 0.487,
+    "fair": 0.487,
+    "vol24": 85856.999915
+  },
+  {
+    "q": "Will Tottenham Hotspur FC win on 2026-12-03?",
+    "score": 1.9876217487550034,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.175,
+    "fair": 0.175,
+    "vol24": 567075.831741
+  },
+  {
+    "q": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+    "score": 1.8321469121033411,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.418,
+    "fair": 0.418,
+    "vol24": 991098.294255
+  },
+  {
+    "q": "Will Bitcoin reach $62,000 November 30-December 6?",
+    "score": 1.7859510741999918,
+    "tags": [
+      "information move",
+      "long-shot premium"
+    ],
+    "price": 0.0455,
+    "fair": 0.0455,
+    "vol24": 144915.405569
+  },
+  {
+    "q": "Will Fulham FC win on 2026-12-03?",
+    "score": 1.6663001552796524,
+    "tags": [
+      "information move",
+      "genuine disagreement"
+    ],
+    "price": 0.545,
+    "fair": 0.545,
+    "vol24": 172560.276667
+  },
+  {
+    "q": "Will Bitcoin dip to $48,000 November 30-December 6?",
+    "score": 1.5095661490485808,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.4115,
+    "fair": 0.41100000000000003,
+    "vol24": 201079.129386
+  },
+  {
+    "q": "Will Bitcoin dip to $45,000 in December?",
+    "score": 1.4478191007477303,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.43,
+    "fair": 0.43,
+    "vol24": 108614.67971200004
+  },
+  {
+    "q": "Will the price of Bitcoin be above $50,000 on December 4?",
+    "score": 1.3190473694703673,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.7405,
+    "fair": 0.7404999999999999,
+    "vol24": 145783.909106
+  },
+  {
+    "q": "Will Bitcoin dip to $46,000 November 30-December 6?",
+    "score": 1.004046663193408,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.2515,
+    "fair": 0.2515,
+    "vol24": 211399.390181
+  },
+  {
+    "q": "US x Iran Effective Ceasefire by November 30?",
+    "score": 0.9555262856364685,
+    "tags": [
+      "information move",
+      "wide spread",
+      "genuine disagreement",
+      "trend divergence"
+    ],
+    "price": 0.549,
+    "fair": 0.5489999999999999,
+    "vol24": 118093.77556800003
+  },
+  {
+    "q": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "score": 0.7479377195776268,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.206,
+    "fair": 0.20600000000000002,
+    "vol24": 515707.85632099997
+  },
+  {
+    "q": "Will Ethereum dip to $1,250 by December 31, 2026?",
+    "score": 0.6509833686794111,
     "tags": [
       "information move"
     ],
     "price": 0.305,
     "fair": 0.305,
-    "vol24": 325507.31899000023
+    "vol24": 130276.47282000001
   },
   {
-    "q": "Kim Jong Un visits China by December 31, 2026?",
-    "score": 1.3604109939651592,
+    "q": "US x Iran Effective Ceasefire by November 22?",
+    "score": 0.4409152498618494,
     "tags": [
       "information move",
       "long-shot premium"
     ],
-    "price": 0.0315,
-    "fair": 0.0315,
-    "vol24": 147160.77231799997
+    "price": 0.086,
+    "fair": 0.086,
+    "vol24": 240247.49527800005
   },
   {
-    "q": "Dota 2: Team Spirit vs Inner Circle - Game 2 Winner",
-    "score": 1.151722078529198,
+    "q": "Will Bitcoin reach $70,000 in December?",
+    "score": 0.4086292525637719,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.085,
+    "fair": 0.08499999999999999,
+    "vol24": 98708.17709000001
+  },
+  {
+    "q": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+    "score": 0.32971278687937317,
     "tags": [
       "information move",
-      "asymmetric favourite"
+      "long-shot premium"
     ],
-    "price": 0.965,
-    "fair": 0.965,
-    "vol24": 116835.12522799999
-  },
-  {
-    "q": "Will the average Ornn B200 rental price in January 2027 be above $9.00?",
-    "score": 0.5402058069894459,
-    "tags": [
-      "genuine disagreement"
-    ],
-    "price": 0.475,
-    "fair": 0.475,
-    "vol24": 89512.09304999998
-  },
-  {
-    "q": "Kimberly Powell announced resignation or removal by December 31, 2026?",
-    "score": 0.5042685413142031,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.23,
-    "fair": 0.22999999999999998,
-    "vol24": 182780.65486600003
-  },
-  {
-    "q": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-    "score": 0.4688007672351762,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.62,
-    "fair": 0.62,
-    "vol24": 227887.838088
-  },
-  {
-    "q": "Dota 2: GamerLegion vs RISE (BO3) - DreamLeague Group Stage",
-    "score": 0.4492824413200902,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.73,
-    "fair": 0.73,
-    "vol24": 136349.417549
-  },
-  {
-    "q": "US x Iran Effective Ceasefire by November 30?",
-    "score": 0.36000097738105924,
-    "tags": [
-      "asymmetric favourite"
-    ],
-    "price": 0.9655,
-    "fair": 0.9655,
-    "vol24": 60967.59106999999
-  },
-  {
-    "q": "Angers: Sonay Kartal vs Greet Minnen",
-    "score": 0.34871074795865487,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.565,
-    "fair": 0.565,
-    "vol24": 130143.04574999986
-  },
-  {
-    "q": "International League T20: Dubai Capitals vs Mi Emirates",
-    "score": 0.3243463913543948,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.33,
-    "fair": 0.33,
-    "vol24": 154717.505489
-  },
-  {
-    "q": "Will Bitcoin dip to $55,000 by December 31, 2026?",
-    "score": 0.2839502234072657,
-    "tags": [
-      "information move",
-      "genuine disagreement",
-      "trend divergence"
-    ],
-    "price": 0.505,
-    "fair": 0.505,
-    "vol24": 160602.16357600002
-  },
-  {
-    "q": "Will the average Ornn H100 rental price in December 2026 be above $3.20?",
-    "score": 0.28330490993333624,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.275,
-    "fair": 0.275,
-    "vol24": 156286.177774
-  },
-  {
-    "q": "UFC Fight Night: Israel Adesanya vs. Shara Magomedov (Middleweight, Main Card)",
-    "score": 0.2642184096420787,
-    "tags": [
-      "genuine disagreement"
-    ],
-    "price": 0.545,
-    "fair": 0.545,
-    "vol24": 69822.911927
+    "price": 0.094,
+    "fair": 0.094,
+    "vol24": 306492.150719
   },
   {
     "q": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
-    "score": 0.24942109659919706,
-    "tags": [
-      "information move",
-      "trend divergence"
-    ],
-    "price": 0.88,
-    "fair": 0.88,
-    "vol24": 120931.51935599996
-  },
-  {
-    "q": "US announces end of Iranian blockade by December 31, 2026?",
-    "score": 0.2375165173838466,
-    "tags": [
-      "information move",
-      "long-shot premium"
-    ],
-    "price": 0.077,
-    "fair": 0.077,
-    "vol24": 125994.39984100005
-  },
-  {
-    "q": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
-    "score": 0.22895318142104265,
-    "tags": [
-      "information move",
-      "genuine disagreement"
-    ],
-    "price": 0.525,
-    "fair": 0.525,
-    "vol24": 108884.48534
-  },
-  {
-    "q": "Israel x Iran ceasefire continues through December 31?",
-    "score": 0.19574606180282172,
+    "score": 0.28951380492588913,
     "tags": [
       "information move"
     ],
-    "price": 0.785,
-    "fair": 0.785,
-    "vol24": 241554.37160099996
+    "price": 0.886,
+    "fair": 0.886,
+    "vol24": 143787.75656200002
   },
   {
-    "q": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
-    "score": 0.17652865540318893,
+    "q": "Spread: Chiefs (-1.5)",
+    "score": 0.2744835423761666,
     "tags": [
       "information move",
-      "trend divergence"
-    ],
-    "price": 0.1055,
-    "fair": 0.10550000000000001,
-    "vol24": 290466.35873700003
-  },
-  {
-    "q": "Will the average Ornn B200 rental price in December 2026 be above $8.80?",
-    "score": 0.17472599578930947,
-    "tags": [
-      "trend divergence"
-    ],
-    "price": 0.665,
-    "fair": 0.665,
-    "vol24": 63820.188014
-  },
-  {
-    "q": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
-    "score": 0.1321560355474766,
-    "tags": [
       "genuine disagreement",
       "trend divergence"
     ],
     "price": 0.475,
     "fair": 0.475,
-    "vol24": 70099.530309
+    "vol24": 107694.678541
   },
   {
-    "q": "Penguins vs. Blues",
-    "score": 0.09111591127772398,
+    "q": "Tottenham Hotspur FC vs. Fulham FC: O/U 2.5",
+    "score": 0.22608723084521515,
+    "tags": [
+      "information move",
+      "wide spread"
+    ],
+    "price": 0.58,
+    "fair": 0.5800000000000001,
+    "vol24": 367470.907624
+  },
+  {
+    "q": "Will Bitcoin dip to $30,000 by December 31, 2026?",
+    "score": 0.20757083109170835,
+    "tags": [
+      "information move",
+      "long-shot premium"
+    ],
+    "price": 0.0585,
+    "fair": 0.058499999999999996,
+    "vol24": 224814.498384
+  },
+  {
+    "q": "Will the average Ornn B200 rental price in March 2027 be above $9.50?",
+    "score": 0.18818995380906542,
+    "tags": [
+      "information move",
+      "trend divergence"
+    ],
+    "price": 0.415,
+    "fair": 0.415,
+    "vol24": 149699.66506200001
+  },
+  {
+    "q": "Chiefs vs. Rams",
+    "score": 0.15584425434506743,
     "tags": [
       "genuine disagreement"
     ],
-    "price": 0.445,
-    "fair": 0.445,
-    "vol24": 102652.82120699999
+    "price": 0.515,
+    "fair": 0.515,
+    "vol24": 517950.77531999996
   },
   {
-    "q": "Will Nottingham Forest FC win on 2026-12-02?",
-    "score": 0.0888614195578084,
+    "q": "Will the RSA-2048 challenge number be factored by March 31, 2027?",
+    "score": 0.15214886588223855,
     "tags": [
-      "genuine disagreement"
+      "long-shot premium"
     ],
-    "price": 0.495,
-    "fair": 0.495,
-    "vol24": 77156.48723799999
+    "price": 0.0745,
+    "fair": 0.0745,
+    "vol24": 137448.140407
+  },
+  {
+    "q": "Pete Hegseth out as Secretary of Defense by December 31?",
+    "score": 0.14464142141532013,
+    "tags": [
+      "long-shot premium",
+      "trend divergence"
+    ],
+    "price": 0.095,
+    "fair": 0.095,
+    "vol24": 201148.420267
+  },
+  {
+    "q": "Will Pete Hegseth leave the Trump administration before 2027?",
+    "score": 0.14374620125173446,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.11,
+    "fair": 0.11,
+    "vol24": 84807.852249
+  },
+  {
+    "q": "Cavaliers vs. Bulls",
+    "score": 0.13541618878808248,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.615,
+    "fair": 0.615,
+    "vol24": 92311.445353
+  },
+  {
+    "q": "Will Bitcoin dip to $25,000 by December 31, 2026?",
+    "score": 0.13500050197778576,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.037,
+    "fair": 0.037000000000000005,
+    "vol24": 103347.543195
+  },
+  {
+    "q": "Will Elon Musk post 300-319 tweets from November 27 to December 4, 2026?",
+    "score": 0.1256925629959052,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.068,
+    "fair": 0.068,
+    "vol24": 85671.256957
+  },
+  {
+    "q": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+    "score": 0.11388165605476346,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.0725,
+    "fair": 0.0725,
+    "vol24": 300029.470215
   }
 ]

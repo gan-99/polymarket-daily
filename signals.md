@@ -1,70 +1,70 @@
-# Odds Shift — Signals (Wed 02 Dec 2026 16:31)
+# Odds Shift — Signals (Thu 03 Dec 2026 20:47)
 
-_61 markets · 50 non-sports · 23 carrying a signal · analytics, not advice_
+_56 markets · 47 non-sports · 34 carrying a signal · analytics, not advice_
 
 ## 🎯 Ranked signals
 
-### Will the price of Bitcoin be above $60,000 on December 2?
-price **4.5%** · fair value est. **4.5%** · spread 1.0% · 24h 64.0% · $79k · score 2.85
-- **long-shot premium** — priced 4.5% with $79k behind it — historically this band resolves less often than its price implies
-  https://polymarket.com/event/bitcoin-above-60k-on-december-2-2026
+### Will the price of Bitcoin be above $58,000 on December 4?
+price **3.0%** · fair value est. **3.0%** · spread 0.4% · 24h 77.5% · $88k · score 3.68
+- **long-shot premium** — priced 3.0% with $88k behind it — historically this band resolves less often than its price implies
+  https://polymarket.com/event/bitcoin-above-58k-on-december-4-2026
 
-### Dota 2: GamerLegion vs RISE - Game 2 Winner
-price **30.5%** · fair value est. **30.5%** · spread 1.0% · 24h 45.0% · $326k · score 2.26
-- **information move** — 45.0% move on $326k of volume — the market repriced on real money
-  https://polymarket.com/event/dota2-gl-rise1-2026-12-02-game2
+### Will the price of Bitcoin be above $56,000 on December 4?
+price **7.8%** · fair value est. **7.8%** · spread 2.1% · 24h 87.3% · $117k · score 3.66
+- **information move** — 87.3% move on $117k of volume — the market repriced on real money
+- **long-shot premium** — priced 7.8% with $117k behind it — historically this band resolves less often than its price implies
+  https://polymarket.com/event/bitcoin-above-56k-on-december-4-2026
 
-### Kim Jong Un visits China by December 31, 2026?
-price **3.1%** · fair value est. **3.1%** · spread 1.7% · 24h 30.8% · $147k · score 1.36
-- **information move** — 30.8% move on $147k of volume — the market repriced on real money
-- **long-shot premium** — priced 3.1% with $147k behind it — historically this band resolves less often than its price implies
-  https://polymarket.com/event/kim-jong-un-visits-china-by-december-31-2026
+### Will Bitcoin dip to $50,000 by December 31, 2026?
+price **78.0%** · fair value est. **78.0%** · spread 0.1% · 24h 54.9% · $855k · score 3.23
+- **information move** — 54.9% move on $855k of volume — the market repriced on real money
+  https://polymarket.com/event/will-bitcoin-dip-to-50000-by-december-31-2026-454-325-222-878-949-487-451-853-523-111
 
-### Dota 2: Team Spirit vs Inner Circle - Game 2 Winner
-price **96.5%** · fair value est. **96.5%** · spread 1.0% · 24h 25.0% · $117k · score 1.15
-- **information move** — 25.0% move on $117k of volume — the market repriced on real money
-- **asymmetric favourite** — 96.5% — small remaining upside, large downside if the tail lands
-  https://polymarket.com/event/dota2-ts8-ic-2026-12-02-game2
+### Will the price of Bitcoin be above $54,000 on December 4?
+price **22.1%** · fair value est. **22.0%** · spread 3.3% · 24h 76.6% · $146k · score 2.98
+- **information move** — 76.6% move on $146k of volume — the market repriced on real money
+  https://polymarket.com/event/bitcoin-above-54k-on-december-4-2026
 
-### Will the average Ornn B200 rental price in January 2027 be above $9.00?
-price **47.5%** · fair value est. **47.5%** · spread 1.0% · 24h 12.0% · $90k · score 0.54
-- **genuine disagreement** — 47.5% with $90k traded — two sides with conviction
-  https://polymarket.com/event/b200-average-rental-price-in-january-2027-above-9pt00
+### Will Bitcoin dip to $50,000 November 30-December 6?
+price **64.8%** · fair value est. **64.9%** · spread 3.1% · 24h 62.3% · $243k · score 2.56
+- **information move** — 62.3% move on $243k of volume — the market repriced on real money
+  https://polymarket.com/event/will-bitcoin-dip-to-50k-november-30-december-6-2026
 
-### Kimberly Powell announced resignation or removal by December 31, 2026?
-price **23.0%** · fair value est. **23.0%** · spread 2.0% · 24h 11.5% · $183k · score 0.50
-- **information move** — 11.5% move on $183k of volume — the market repriced on real money
-  https://polymarket.com/event/kimberly-powell-announced-resignation-or-removal-by-december-31-2026
+### Will Bitcoin dip to $50,000 in December?
+price **80.0%** · fair value est. **80.0%** · spread 2.0% · 24h 57.0% · $163k · score 2.48
+- **information move** — 57.0% move on $163k of volume — the market repriced on real money
+  https://polymarket.com/event/will-bitcoin-dip-to-50k-in-december-2026
 
-### Will the Fed increase interest rates by 25 bps after the January 2027 meeting?
-price **62.0%** · fair value est. **62.0%** · spread 2.0% · 24h 10.5% · $228k · score 0.47
-- **information move** — 10.5% move on $228k of volume — the market repriced on real money
-  https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506
+### Will the price of Bitcoin be above $52,000 on December 4?
+price **48.7%** · fair value est. **48.7%** · spread 1.2% · 24h 50.6% · $86k · score 2.23
+- **genuine disagreement** — 48.7% with $86k traded — two sides with conviction
+  https://polymarket.com/event/bitcoin-above-52k-on-december-4-2026
 
-### Dota 2: GamerLegion vs RISE (BO3) - DreamLeague Group Stage
-price **73.0%** · fair value est. **73.0%** · spread 2.0% · 24h 10.5% · $136k · score 0.45
-- **information move** — 10.5% move on $136k of volume — the market repriced on real money
-  https://polymarket.com/event/dota2-gl-rise1-2026-12-02
+### Will Tottenham Hotspur FC win on 2026-12-03?
+price **17.5%** · fair value est. **17.5%** · spread 1.0% · 24h 38.0% · $567k · score 1.99
+- **information move** — 38.0% move on $567k of volume — the market repriced on real money
+  https://polymarket.com/event/epl-tot-ful-2026-12-03-tot
 
-### US x Iran Effective Ceasefire by November 30?
-price **96.5%** · fair value est. **96.5%** · spread 0.7% · 24h 8.1% · $61k · score 0.36
-- **asymmetric favourite** — 96.5% — small remaining upside, large downside if the tail lands
-  https://polymarket.com/event/us-x-iran-effective-ceasefire-by-november-30-20261108
+### Will Bitcoin dip to $45,000 by December 31, 2026?
+price **41.8%** · fair value est. **41.8%** · spread 0.8% · 24h 33.0% · $991k · score 1.83
+- **information move** — 33.0% move on $991k of volume — the market repriced on real money
+  https://polymarket.com/event/will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573
 
-### Angers: Sonay Kartal vs Greet Minnen
-price **56.5%** · fair value est. **56.5%** · spread 1.0% · 24h 7.5% · $130k · score 0.35
-- **information move** — 7.5% move on $130k of volume — the market repriced on real money
-  https://polymarket.com/event/wta-kartal-minnen-2026-12-02
+### Will Bitcoin reach $62,000 November 30-December 6?
+price **4.5%** · fair value est. **4.5%** · spread 0.1% · 24h 34.9% · $145k · score 1.79
+- **information move** — 34.9% move on $145k of volume — the market repriced on real money
+- **long-shot premium** — priced 4.5% with $145k behind it — historically this band resolves less often than its price implies
+  https://polymarket.com/event/will-bitcoin-reach-62k-november-30-december-6-2026
 
 ## 📊 Crowd quality snapshot
 
-- **0–10%** band: 13 markets, $2.6M traded
-- **10–25%** band: 11 markets, $1.5M traded
-- **25–45%** band: 11 markets, $1.3M traded
-- **45–55%** band: 10 markets, $984k traded
-- **55–75%** band: 8 markets, $972k traded
-- **75–90%** band: 4 markets, $532k traded
-- **90–100%** band: 4 markets, $1.7M traded
+- **0–10%** band: 19 markets, $3.9M traded
+- **10–25%** band: 8 markets, $2.1M traded
+- **25–45%** band: 10 markets, $2.5M traded
+- **45–55%** band: 8 markets, $1.4M traded
+- **55–75%** band: 6 markets, $1.1M traded
+- **75–90%** band: 4 markets, $1.3M traded
+- **90–100%** band: 1 markets, $548k traded
 
 <!-- Gan: signals above, voice below. -->
 
