@@ -1,356 +1,216 @@
 [
   {
-    "q": "Will the price of Bitcoin be above $58,000 on December 4?",
-    "score": 3.683895469825104,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.03,
-    "fair": 0.03,
-    "vol24": 87810.22784299999
-  },
-  {
-    "q": "Will the price of Bitcoin be above $56,000 on December 4?",
-    "score": 3.6571366132205827,
-    "tags": [
-      "information move",
-      "long-shot premium"
-    ],
-    "price": 0.0775,
-    "fair": 0.0775,
-    "vol24": 117187.09850299999
-  },
-  {
-    "q": "Will Bitcoin dip to $50,000 by December 31, 2026?",
-    "score": 3.2274212425872153,
+    "q": "Will Bitcoin dip to $50,000 November 30-December 6?",
+    "score": 1.4685015417258573,
     "tags": [
       "information move"
     ],
-    "price": 0.7805,
-    "fair": 0.7805,
-    "vol24": 855285.9351509999
+    "price": 0.7075,
+    "fair": 0.7075,
+    "vol24": 168603.784436
   },
   {
     "q": "Will the price of Bitcoin be above $54,000 on December 4?",
-    "score": 2.976221881066398,
+    "score": 1.3167778572580482,
     "tags": [
       "information move"
     ],
-    "price": 0.2205,
-    "fair": 0.22049999999999997,
-    "vol24": 145954.550586
+    "price": 0.161,
+    "fair": 0.161,
+    "vol24": 132830.021623
   },
   {
-    "q": "Will Bitcoin dip to $50,000 November 30-December 6?",
-    "score": 2.559193206280882,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.6485,
-    "fair": 0.6485000000000001,
-    "vol24": 243001.87173399996
-  },
-  {
-    "q": "Will Bitcoin dip to $50,000 in December?",
-    "score": 2.4753421348203264,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.8,
-    "fair": 0.8,
-    "vol24": 162646.203144
-  },
-  {
-    "q": "Will the price of Bitcoin be above $52,000 on December 4?",
-    "score": 2.2312142487633158,
+    "q": "Will Elon Musk post 360-379 tweets from November 27 to December 4, 2026?",
+    "score": 1.286561624228264,
     "tags": [
       "genuine disagreement"
     ],
-    "price": 0.487,
-    "fair": 0.487,
-    "vol24": 85856.999915
+    "price": 0.5475,
+    "fair": 0.5475,
+    "vol24": 66079.89923800003
   },
   {
-    "q": "Will Tottenham Hotspur FC win on 2026-12-03?",
-    "score": 1.9876217487550034,
+    "q": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+    "score": 1.0574060212827567,
     "tags": [
       "information move"
     ],
-    "price": 0.175,
-    "fair": 0.175,
-    "vol24": 567075.831741
-  },
-  {
-    "q": "Will Bitcoin dip to $45,000 by December 31, 2026?",
-    "score": 1.8321469121033411,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.418,
-    "fair": 0.418,
-    "vol24": 991098.294255
-  },
-  {
-    "q": "Will Bitcoin reach $62,000 November 30-December 6?",
-    "score": 1.7859510741999918,
-    "tags": [
-      "information move",
-      "long-shot premium"
-    ],
-    "price": 0.0455,
-    "fair": 0.0455,
-    "vol24": 144915.405569
-  },
-  {
-    "q": "Will Fulham FC win on 2026-12-03?",
-    "score": 1.6663001552796524,
-    "tags": [
-      "information move",
-      "genuine disagreement"
-    ],
-    "price": 0.545,
-    "fair": 0.545,
-    "vol24": 172560.276667
+    "price": 0.8445,
+    "fair": 0.8445,
+    "vol24": 1084412.071985
   },
   {
     "q": "Will Bitcoin dip to $48,000 November 30-December 6?",
-    "score": 1.5095661490485808,
+    "score": 0.8299942337872933,
+    "tags": [
+      "information move",
+      "genuine disagreement"
+    ],
+    "price": 0.4515,
+    "fair": 0.4515,
+    "vol24": 177094.325875
+  },
+  {
+    "q": "Will Bitcoin dip to $50,000 in December?",
+    "score": 0.7496524289676412,
     "tags": [
       "information move"
     ],
-    "price": 0.4115,
-    "fair": 0.41100000000000003,
-    "vol24": 201079.129386
+    "price": 0.845,
+    "fair": 0.845,
+    "vol24": 185278.717228
+  },
+  {
+    "q": "Will the price of Bitcoin be above $56,000 on December 4?",
+    "score": 0.7466904610135677,
+    "tags": [
+      "information move",
+      "long-shot premium"
+    ],
+    "price": 0.066,
+    "fair": 0.066,
+    "vol24": 169451.868818
+  },
+  {
+    "q": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+    "score": 0.6950924852147964,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.4365,
+    "fair": 0.4365,
+    "vol24": 1080907.5052640003
   },
   {
     "q": "Will Bitcoin dip to $45,000 in December?",
-    "score": 1.4478191007477303,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.43,
-    "fair": 0.43,
-    "vol24": 108614.67971200004
-  },
-  {
-    "q": "Will the price of Bitcoin be above $50,000 on December 4?",
-    "score": 1.3190473694703673,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.7405,
-    "fair": 0.7404999999999999,
-    "vol24": 145783.909106
-  },
-  {
-    "q": "Will Bitcoin dip to $46,000 November 30-December 6?",
-    "score": 1.004046663193408,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.2515,
-    "fair": 0.2515,
-    "vol24": 211399.390181
-  },
-  {
-    "q": "US x Iran Effective Ceasefire by November 30?",
-    "score": 0.9555262856364685,
-    "tags": [
-      "information move",
-      "wide spread",
-      "genuine disagreement",
-      "trend divergence"
-    ],
-    "price": 0.549,
-    "fair": 0.5489999999999999,
-    "vol24": 118093.77556800003
-  },
-  {
-    "q": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-    "score": 0.7479377195776268,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.206,
-    "fair": 0.20600000000000002,
-    "vol24": 515707.85632099997
-  },
-  {
-    "q": "Will Ethereum dip to $1,250 by December 31, 2026?",
-    "score": 0.6509833686794111,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.305,
-    "fair": 0.305,
-    "vol24": 130276.47282000001
-  },
-  {
-    "q": "US x Iran Effective Ceasefire by November 22?",
-    "score": 0.4409152498618494,
-    "tags": [
-      "information move",
-      "long-shot premium"
-    ],
-    "price": 0.086,
-    "fair": 0.086,
-    "vol24": 240247.49527800005
-  },
-  {
-    "q": "Will Bitcoin reach $70,000 in December?",
-    "score": 0.4086292525637719,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.085,
-    "fair": 0.08499999999999999,
-    "vol24": 98708.17709000001
-  },
-  {
-    "q": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-    "score": 0.32971278687937317,
-    "tags": [
-      "information move",
-      "long-shot premium"
-    ],
-    "price": 0.094,
-    "fair": 0.094,
-    "vol24": 306492.150719
-  },
-  {
-    "q": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
-    "score": 0.28951380492588913,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.886,
-    "fair": 0.886,
-    "vol24": 143787.75656200002
-  },
-  {
-    "q": "Spread: Chiefs (-1.5)",
-    "score": 0.2744835423761666,
-    "tags": [
-      "information move",
-      "genuine disagreement",
-      "trend divergence"
-    ],
-    "price": 0.475,
-    "fair": 0.475,
-    "vol24": 107694.678541
-  },
-  {
-    "q": "Tottenham Hotspur FC vs. Fulham FC: O/U 2.5",
-    "score": 0.22608723084521515,
-    "tags": [
-      "information move",
-      "wide spread"
-    ],
-    "price": 0.58,
-    "fair": 0.5800000000000001,
-    "vol24": 367470.907624
-  },
-  {
-    "q": "Will Bitcoin dip to $30,000 by December 31, 2026?",
-    "score": 0.20757083109170835,
-    "tags": [
-      "information move",
-      "long-shot premium"
-    ],
-    "price": 0.0585,
-    "fair": 0.058499999999999996,
-    "vol24": 224814.498384
-  },
-  {
-    "q": "Will the average Ornn B200 rental price in March 2027 be above $9.50?",
-    "score": 0.18818995380906542,
-    "tags": [
-      "information move",
-      "trend divergence"
-    ],
-    "price": 0.415,
-    "fair": 0.415,
-    "vol24": 149699.66506200001
-  },
-  {
-    "q": "Chiefs vs. Rams",
-    "score": 0.15584425434506743,
+    "score": 0.6415768429858296,
     "tags": [
       "genuine disagreement"
     ],
-    "price": 0.515,
-    "fair": 0.515,
-    "vol24": 517950.77531999996
+    "price": 0.495,
+    "fair": 0.495,
+    "vol24": 80569.462776
   },
   {
-    "q": "Will the RSA-2048 challenge number be factored by March 31, 2027?",
-    "score": 0.15214886588223855,
+    "q": "Will the price of Bitcoin be above $50,000 on December 4?",
+    "score": 0.556713612018707,
     "tags": [
-      "long-shot premium"
+      "information move"
     ],
-    "price": 0.0745,
-    "fair": 0.0745,
-    "vol24": 137448.140407
+    "price": 0.713,
+    "fair": 0.713,
+    "vol24": 146199.069537
   },
   {
-    "q": "Pete Hegseth out as Secretary of Defense by December 31?",
-    "score": 0.14464142141532013,
+    "q": "Will Bitcoin dip to $46,000 November 30-December 6?",
+    "score": 0.5475516248396859,
     "tags": [
-      "long-shot premium",
-      "trend divergence"
+      "information move"
     ],
-    "price": 0.095,
-    "fair": 0.095,
-    "vol24": 201148.420267
+    "price": 0.2725,
+    "fair": 0.27249999999999996,
+    "vol24": 174788.587313
   },
   {
-    "q": "Will Pete Hegseth leave the Trump administration before 2027?",
-    "score": 0.14374620125173446,
+    "q": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+    "score": 0.47126402386657756,
     "tags": [
-      "trend divergence"
+      "information move"
     ],
-    "price": 0.11,
-    "fair": 0.11,
-    "vol24": 84807.852249
+    "price": 0.265,
+    "fair": 0.265,
+    "vol24": 152721.93530900002
   },
   {
-    "q": "Cavaliers vs. Bulls",
-    "score": 0.13541618878808248,
+    "q": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "score": 0.4066847483768981,
     "tags": [
-      "trend divergence"
+      "information move"
     ],
-    "price": 0.615,
-    "fair": 0.615,
-    "vol24": 92311.445353
-  },
-  {
-    "q": "Will Bitcoin dip to $25,000 by December 31, 2026?",
-    "score": 0.13500050197778576,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.037,
-    "fair": 0.037000000000000005,
-    "vol24": 103347.543195
-  },
-  {
-    "q": "Will Elon Musk post 300-319 tweets from November 27 to December 4, 2026?",
-    "score": 0.1256925629959052,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.068,
-    "fair": 0.068,
-    "vol24": 85671.256957
+    "price": 0.2555,
+    "fair": 0.2555,
+    "vol24": 555618.6089630001
   },
   {
     "q": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-    "score": 0.11388165605476346,
+    "score": 0.40299940308133037,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.1205,
+    "fair": 0.1205,
+    "vol24": 376481.82263899996
+  },
+  {
+    "q": "Will Jensen Huang be arrested by December 31, 2026?",
+    "score": 0.37342361562275295,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.117,
+    "fair": 0.11699999999999999,
+    "vol24": 101168.477682
+  },
+  {
+    "q": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
+    "score": 0.367962095371615,
+    "tags": [
+      "information move",
+      "trend divergence"
+    ],
+    "price": 0.665,
+    "fair": 0.665,
+    "vol24": 114676.657038
+  },
+  {
+    "q": "Pete Hegseth out as Secretary of Defense by December 31?",
+    "score": 0.3242984875609791,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.115,
+    "fair": 0.11499999999999999,
+    "vol24": 124771.56129400001
+  },
+  {
+    "q": "Will AS Roma win on 2026-12-04?",
+    "score": 0.21901004133738883,
+    "tags": [
+      "genuine disagreement",
+      "trend divergence"
+    ],
+    "price": 0.535,
+    "fair": 0.535,
+    "vol24": 65798.24484900001
+  },
+  {
+    "q": "Will the average Ornn H200 rental price in January 2027 be above $6.50?",
+    "score": 0.18088269430930265,
+    "tags": [
+      "genuine disagreement"
+    ],
+    "price": 0.505,
+    "fair": 0.505,
+    "vol24": 94247.423292
+  },
+  {
+    "q": "Will Bitcoin reach $62,000 November 30-December 6?",
+    "score": 0.16173679295666363,
     "tags": [
       "long-shot premium"
     ],
-    "price": 0.0725,
-    "fair": 0.0725,
-    "vol24": 300029.470215
+    "price": 0.0225,
+    "fair": 0.0225,
+    "vol24": 106237.486114
+  },
+  {
+    "q": "Will Bitcoin dip to $30,000 by December 31, 2026?",
+    "score": 0.1415166056231801,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.0925,
+    "fair": 0.0925,
+    "vol24": 196683.13107400003
   }
 ]
