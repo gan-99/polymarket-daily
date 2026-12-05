@@ -1,70 +1,70 @@
-# Odds Shift — Signals (Fri 04 Dec 2026 10:28)
+# Odds Shift — Signals (Sat 05 Dec 2026 02:43)
 
-_67 markets · 58 non-sports · 21 carrying a signal · analytics, not advice_
+_59 markets · 46 non-sports · 28 carrying a signal · analytics, not advice_
 
 ## 🎯 Ranked signals
 
-### Will Bitcoin dip to $50,000 November 30-December 6?
-price **70.8%** · fair value est. **70.8%** · spread 0.5% · 24h 29.5% · $169k · score 1.47
-- **information move** — 29.5% move on $169k of volume — the market repriced on real money
-  https://polymarket.com/event/will-bitcoin-dip-to-50k-november-30-december-6-2026
+### Will the price of Bitcoin be above $50,000 on December 5?
+price **3.5%** · fair value est. **3.6%** · spread 0.9% · 24h 69.5% · $134k · score 3.27
+- **information move** — 69.5% move on $134k of volume — the market repriced on real money
+- **long-shot premium** — priced 3.5% with $134k behind it — historically this band resolves less often than its price implies
+  https://polymarket.com/event/bitcoin-above-50k-on-december-5-2026
 
-### Will the price of Bitcoin be above $54,000 on December 4?
-price **16.1%** · fair value est. **16.1%** · spread 1.4% · 24h 29.3% · $133k · score 1.32
-- **information move** — 29.3% move on $133k of volume — the market repriced on real money
-  https://polymarket.com/event/bitcoin-above-54k-on-december-4-2026
+### Will the price of Ethereum be above $1,400 on December 5?
+price **40.6%** · fair value est. **40.6%** · spread 1.2% · 24h 55.5% · $124k · score 2.53
+- **information move** — 55.5% move on $124k of volume — the market repriced on real money
+  https://polymarket.com/event/ethereum-above-1400-on-december-5-2026
 
-### Will Elon Musk post 360-379 tweets from November 27 to December 4, 2026?
-price **54.8%** · fair value est. **54.8%** · spread 3.3% · 24h 35.5% · $66k · score 1.29
-- **genuine disagreement** — 54.8% with $66k traded — two sides with conviction
-  https://polymarket.com/event/elon-musk-of-tweets-november-27-december-4-2026-360-379
+### Will Bitcoin dip to $40,000 by December 31, 2026?
+price **65.0%** · fair value est. **65.0%** · spread 0.1% · 24h 44.1% · $425k · score 2.46
+- **information move** — 44.1% move on $425k of volume — the market repriced on real money
+  https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959
 
-### Will Bitcoin dip to $50,000 by December 31, 2026?
-price **84.5%** · fair value est. **84.5%** · spread 2.1% · 24h 21.2% · $1.1M · score 1.06
-- **information move** — 21.2% move on $1.1M of volume — the market repriced on real money
-  https://polymarket.com/event/will-bitcoin-dip-to-50000-by-december-31-2026-454-325-222-878-949-487-451-853-523-111
+### Valorant: YFP Gaming vs Team Envy (BO3) - VCT Americas Kickoff: North America Qualifier Playoffs
+price **97.5%** · fair value est. **97.5%** · spread 4.8% · 24h 59.0% · $71k · score 1.93
+- **asymmetric favourite** — 97.5% — small remaining upside, large downside if the tail lands
+  https://polymarket.com/event/val-yfp-nv2-2026-12-04
 
-### Will Bitcoin dip to $48,000 November 30-December 6?
-price **45.1%** · fair value est. **45.1%** · spread 3.5% · 24h 21.3% · $177k · score 0.83
-- **information move** — 21.3% move on $177k of volume — the market repriced on real money
-- **genuine disagreement** — 45.1% with $177k traded — two sides with conviction
-  https://polymarket.com/event/will-bitcoin-dip-to-48k-november-30-december-6-2026
+### Will Bitcoin reach $56,000 November 30-December 6?
+price **2.6%** · fair value est. **2.6%** · spread 0.1% · 24h 30.9% · $73k · score 1.49
+- **long-shot premium** — priced 2.6% with $73k behind it — historically this band resolves less often than its price implies
+  https://polymarket.com/event/will-bitcoin-reach-56k-november-30-december-6-2026
 
-### Will Bitcoin dip to $50,000 in December?
-price **84.5%** · fair value est. **84.5%** · spread 3.0% · 24h 18.5% · $185k · score 0.75
-- **information move** — 18.5% move on $185k of volume — the market repriced on real money
-  https://polymarket.com/event/will-bitcoin-dip-to-50k-in-december-2026
+### Will Bitcoin dip to $35,000 by December 31, 2026?
+price **34.0%** · fair value est. **34.0%** · spread 0.1% · 24h 25.0% · $432k · score 1.39
+- **information move** — 25.0% move on $432k of volume — the market repriced on real money
+  https://polymarket.com/event/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643
 
-### Will the price of Bitcoin be above $56,000 on December 4?
-price **6.6%** · fair value est. **6.6%** · spread 1.8% · 24h 16.9% · $169k · score 0.75
-- **information move** — 16.9% move on $169k of volume — the market repriced on real money
-- **long-shot premium** — priced 6.6% with $169k behind it — historically this band resolves less often than its price implies
-  https://polymarket.com/event/bitcoin-above-56k-on-december-4-2026
+### Spread: Boise State (-17.5)
+price **77.5%** · fair value est. **77.5%** · spread 1.0% · 24h 28.0% · $106k · score 1.28
+- **information move** — 28.0% move on $106k of volume — the market repriced on real money
+  https://polymarket.com/event/cfb-sdst-boise-2026-12-04-spread-home-17pt5
 
-### Will Bitcoin dip to $45,000 by December 31, 2026?
-price **43.6%** · fair value est. **43.6%** · spread 2.5% · 24h 14.4% · $1.1M · score 0.70
-- **information move** — 14.4% move on $1.1M of volume — the market repriced on real money
-  https://polymarket.com/event/will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573
+### Louisiana Tech vs. Georgia Southern
+price **17.5%** · fair value est. **17.5%** · spread 1.0% · 24h 23.0% · $226k · score 1.12
+- **information move** — 23.0% move on $226k of volume — the market repriced on real money
+  https://polymarket.com/event/cfb-loutch-gas-2026-12-04
 
-### Will Bitcoin dip to $45,000 in December?
-price **49.5%** · fair value est. **49.5%** · spread 3.0% · 24h 17.0% · $81k · score 0.64
-- **genuine disagreement** — 49.5% with $81k traded — two sides with conviction
-  https://polymarket.com/event/will-bitcoin-dip-to-45k-in-december-2026
+### Sabres vs. Canucks
+price **47.5%** · fair value est. **47.5%** · spread 1.0% · 24h 16.0% · $246k · score 0.78
+- **information move** — 16.0% move on $246k of volume — the market repriced on real money
+- **genuine disagreement** — 47.5% with $246k traded — two sides with conviction
+  https://polymarket.com/event/nhl-buf-van-2026-12-04
 
-### Will the price of Bitcoin be above $50,000 on December 4?
-price **71.3%** · fair value est. **71.3%** · spread 2.2% · 24h 13.2% · $146k · score 0.56
-- **information move** — 13.2% move on $146k of volume — the market repriced on real money
-  https://polymarket.com/event/bitcoin-above-50k-on-december-4-2026
+### Will Bitcoin reach $58,000 November 30-December 6?
+price **2.1%** · fair value est. **2.1%** · spread 0.1% · 24h 14.4% · $73k · score 0.70
+- **long-shot premium** — priced 2.1% with $73k behind it — historically this band resolves less often than its price implies
+  https://polymarket.com/event/will-bitcoin-reach-58k-november-30-december-6-2026
 
 ## 📊 Crowd quality snapshot
 
-- **0–10%** band: 18 markets, $3.4M traded
-- **10–25%** band: 13 markets, $1.9M traded
-- **25–45%** band: 13 markets, $5.7M traded
-- **45–55%** band: 8 markets, $735k traded
-- **55–75%** band: 9 markets, $1.2M traded
-- **75–90%** band: 5 markets, $1.6M traded
-- **90–100%** band: 1 markets, $672k traded
+- **0–10%** band: 18 markets, $2.1M traded
+- **10–25%** band: 8 markets, $1.5M traded
+- **25–45%** band: 12 markets, $2.4M traded
+- **45–55%** band: 7 markets, $1.0M traded
+- **55–75%** band: 6 markets, $1.2M traded
+- **75–90%** band: 5 markets, $951k traded
+- **90–100%** band: 3 markets, $2.6M traded
 
 <!-- Gan: signals above, voice below. -->
 
