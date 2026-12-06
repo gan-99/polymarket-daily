@@ -1,6 +1,6 @@
-# Odds Shift — Calibration Report (05 Dec 2026)
+# Odds Shift — Calibration Report (06 Dec 2026)
 
-_37 resolved markets · 26 non-sports · price sampled 7 days before resolution_
+_38 resolved markets · 27 non-sports · price sampled 7 days before resolution_
 
 ## Are the odds real probabilities?
 
@@ -9,25 +9,25 @@ _37 resolved markets · 26 non-sports · price sampled 7 days before resolution_
 | Price band | Markets | Resolved YES | Actual rate | Gap |
 |---|---|---|---|---|
 | 0–5% | 3 | 0 | 0.0% | -2.5% |
-| 10–20% | 1 | 0 | 0.0% | -15.0% |
+| 10–20% | 2 | 0 | 0.0% | -15.0% |
 | 20–35% | 3 | 1 | 33.3% | +5.8% |
 | 35–50% | 10 | 5 | 50.0% | +7.5% |
 | 50–65% | 18 | 8 | 44.4% | -13.1% |
 | 65–80% | 2 | 1 | 50.0% | -22.5% |
 
-**Brier score:** 0.2204 _(0 = perfect, 0.25 = coin-flip guessing; lower is better)_
+**Brier score:** 0.2153 _(0 = perfect, 0.25 = coin-flip guessing; lower is better)_
 
 **Non-sports only**
 
 | Price band | Markets | Resolved YES | Actual rate | Gap |
 |---|---|---|---|---|
 | 0–5% | 3 | 0 | 0.0% | -2.5% |
-| 10–20% | 1 | 0 | 0.0% | -15.0% |
+| 10–20% | 2 | 0 | 0.0% | -15.0% |
 | 20–35% | 2 | 1 | 50.0% | +22.5% |
 | 35–50% | 5 | 1 | 20.0% | -22.5% |
 | 50–65% | 15 | 6 | 40.0% | -17.5% |
 
-**Brier score:** 0.2139 _(0 = perfect, 0.25 = coin-flip guessing; lower is better)_
+**Brier score:** 0.2069 _(0 = perfect, 0.25 = coin-flip guessing; lower is better)_
 
 **Sports only**
 

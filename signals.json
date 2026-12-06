@@ -1,288 +1,203 @@
 [
   {
-    "q": "Will the price of Bitcoin be above $50,000 on December 5?",
-    "score": 3.269912624416716,
-    "tags": [
-      "information move",
-      "long-shot premium"
-    ],
-    "price": 0.0355,
-    "fair": 0.035500000000000004,
-    "vol24": 134384.42636800001
-  },
-  {
-    "q": "Will the price of Ethereum be above $1,400 on December 5?",
-    "score": 2.526944156267218,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.406,
-    "fair": 0.406,
-    "vol24": 124401.44095600003
-  },
-  {
-    "q": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-    "score": 2.460314621914031,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.6495,
-    "fair": 0.6495,
-    "vol24": 424963.6600179999
-  },
-  {
-    "q": "Valorant: YFP Gaming vs Team Envy (BO3) - VCT Americas Kickoff: North America Qualifier Playoffs",
-    "score": 1.93427361626666,
-    "tags": [
-      "asymmetric favourite"
-    ],
-    "price": 0.975,
-    "fair": 0.975,
-    "vol24": 71132.829553
-  },
-  {
-    "q": "Will Bitcoin reach $56,000 November 30-December 6?",
-    "score": 1.4859384964605689,
+    "q": "Lightning vs. Senators",
+    "score": 2.0696271852749284,
     "tags": [
       "long-shot premium"
     ],
-    "price": 0.0265,
-    "fair": 0.0265,
-    "vol24": 73251.584886
+    "price": 0.025,
+    "fair": 0.025,
+    "vol24": 81160.15277700001
   },
   {
-    "q": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-    "score": 1.3949402098388517,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.3395,
-    "fair": 0.3395,
-    "vol24": 432073.31266199995
-  },
-  {
-    "q": "Spread: Boise State (-17.5)",
-    "score": 1.2793850827184525,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.775,
-    "fair": 0.775,
-    "vol24": 106206.62128099999
-  },
-  {
-    "q": "Louisiana Tech vs. Georgia Southern",
-    "score": 1.119412263693033,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.175,
-    "fair": 0.175,
-    "vol24": 225792.18326299998
-  },
-  {
-    "q": "Sabres vs. Canucks",
-    "score": 0.7840314278106397,
-    "tags": [
-      "information move",
-      "genuine disagreement"
-    ],
-    "price": 0.475,
-    "fair": 0.475,
-    "vol24": 245592.04637399997
-  },
-  {
-    "q": "Will Bitcoin reach $58,000 November 30-December 6?",
-    "score": 0.6956274538568887,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.0205,
-    "fair": 0.0205,
-    "vol24": 72805.66376899999
-  },
-  {
-    "q": "Russia military action against an EU country by December 31, 2026?",
-    "score": 0.6575559212965315,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.3845,
-    "fair": 0.3845,
-    "vol24": 186416.37664100004
-  },
-  {
-    "q": "Will the average Ornn H200 rental price in January 2027 be above $6.50?",
-    "score": 0.6497547694385202,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.405,
-    "fair": 0.405,
-    "vol24": 127412.675973
-  },
-  {
-    "q": "Will Bitcoin dip to $30,000 by December 31, 2026?",
-    "score": 0.631277553347575,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.185,
-    "fair": 0.185,
-    "vol24": 209464.969648
-  },
-  {
-    "q": "Texas Tech vs. Utah",
-    "score": 0.6099447837341424,
-    "tags": [
-      "information move",
-      "genuine disagreement"
-    ],
-    "price": 0.555,
-    "fair": 0.555,
-    "vol24": 390085.137958
-  },
-  {
-    "q": "Will Bitcoin dip to $25,000 by December 31, 2026?",
-    "score": 0.5663345082245105,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.1445,
-    "fair": 0.1445,
-    "vol24": 197821.83411599998
-  },
-  {
-    "q": "Jensen Huang announced resignation or removal again by March 31, 2027?",
-    "score": 0.4924923457202818,
+    "q": "Celtics vs. Pistons",
+    "score": 1.319839140454646,
     "tags": [
       "information move"
     ],
     "price": 0.395,
     "fair": 0.395,
-    "vol24": 144357.919183
+    "vol24": 2052456.39131
   },
   {
-    "q": "North Dakota State vs. New Mexico",
-    "score": 0.39901638352850954,
+    "q": "Avalanche vs. Rangers",
+    "score": 1.132161437944375,
     "tags": [
       "information move"
     ],
-    "price": 0.325,
-    "fair": 0.325,
-    "vol24": 306530.61512
+    "price": 0.335,
+    "fair": 0.335,
+    "vol24": 154550.511665
   },
   {
-    "q": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-    "score": 0.3357530901505579,
-    "tags": [
-      "information move",
-      "genuine disagreement"
-    ],
-    "price": 0.535,
-    "fair": 0.535,
-    "vol24": 188850.30406300002
-  },
-  {
-    "q": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-    "score": 0.3234402985680749,
+    "q": "Spread: Indiana (-13.5)",
+    "score": 1.0931928521169698,
     "tags": [
       "information move"
     ],
-    "price": 0.425,
-    "fair": 0.425,
-    "vol24": 120956.628435
+    "price": 0.27,
+    "fair": 0.27,
+    "vol24": 139454.91872999998
   },
   {
-    "q": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-    "score": 0.2636125757335929,
+    "q": "Will Bitcoin dip to $40,000 November 30-December 6?",
+    "score": 1.0898317491351592,
     "tags": [
       "information move"
     ],
-    "price": 0.181,
-    "fair": 0.181,
-    "vol24": 382281.094408
+    "price": 0.2995,
+    "fair": 0.2995,
+    "vol24": 281291.8839520001
   },
   {
-    "q": "Will Bitcoin dip to $20,000 by December 31, 2026?",
-    "score": 0.24943716361981982,
+    "q": "Spread: Celtics (-5.5)",
+    "score": 1.0303804282562798,
     "tags": [
-      "information move",
-      "long-shot premium"
+      "information move"
     ],
-    "price": 0.08,
-    "fair": 0.07999999999999999,
-    "vol24": 107676.17394
+    "price": 0.235,
+    "fair": 0.235,
+    "vol24": 141872.78042800003
   },
   {
-    "q": "Spurs vs. Mavericks: O/U 225.5",
-    "score": 0.19094388133259466,
+    "q": "Spread: Indiana (-14.5)",
+    "score": 0.9729438396056878,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.215,
+    "fair": 0.21500000000000002,
+    "vol24": 186255.94036099996
+  },
+  {
+    "q": "Celtics vs. Pistons: O/U 205.5",
+    "score": 0.8424993478836801,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.71,
+    "fair": 0.71,
+    "vol24": 152970.798093
+  },
+  {
+    "q": "Indiana vs. UCLA",
+    "score": 0.8366690372066825,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.695,
+    "fair": 0.695,
+    "vol24": 1366383.539941
+  },
+  {
+    "q": "Russia military action against an EU country by December 31, 2026?",
+    "score": 0.6399550800814258,
     "tags": [
       "information move",
+      "wide spread"
+    ],
+    "price": 0.5845,
+    "fair": 0.5845,
+    "vol24": 161488.788824
+  },
+  {
+    "q": "Temuco: Carlos Maria Zarate vs Nicolas Kicker",
+    "score": 0.5198362095090652,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.235,
+    "fair": 0.235,
+    "vol24": 157891.715909
+  },
+  {
+    "q": "Indiana vs. UCLA: O/U 39.5",
+    "score": 0.3670037685475478,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.575,
+    "fair": 0.575,
+    "vol24": 200061.43283499996
+  },
+  {
+    "q": "Will the average Ornn H100 rental price in January 2027 be above $2.90?",
+    "score": 0.2717071807225767,
+    "tags": [
       "genuine disagreement"
     ],
     "price": 0.495,
     "fair": 0.495,
-    "vol24": 178219.12200800003
+    "vol24": 95784.17857599999
   },
   {
-    "q": "Will Bitcoin reach $70,000 in December?",
-    "score": 0.17649685358450543,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.045,
-    "fair": 0.045,
-    "vol24": 71393.28910899999
-  },
-  {
-    "q": "Will Kansas City Chiefs win the 2027 NFL AFC Championship?",
-    "score": 0.143115252164012,
+    "q": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+    "score": 0.2714968918483424,
     "tags": [
       "trend divergence"
     ],
-    "price": 0.175,
-    "fair": 0.175,
-    "vol24": 176830.343281
+    "price": 0.355,
+    "fair": 0.355,
+    "vol24": 94937.64242199998
+  },
+  {
+    "q": "Will Bitcoin reach $52,000 November 30-December 6?",
+    "score": 0.23895378830552366,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.0315,
+    "fair": 0.0315,
+    "vol24": 73858.14656299999
   },
   {
     "q": "Will Marine Le Pen win the 2027 French presidential election?",
-    "score": 0.10866730679870501,
+    "score": 0.21967762732473917,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.4115,
+    "fair": 0.4115,
+    "vol24": 110305.240176
+  },
+  {
+    "q": "Will Ethereum dip to $1,000 by December 31, 2026?",
+    "score": 0.21030024998166758,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.286,
+    "fair": 0.286,
+    "vol24": 60472.28747199999
+  },
+  {
+    "q": "Will Bitcoin dip to $37,500 in December?",
+    "score": 0.18069090735555096,
     "tags": [
       "genuine disagreement"
     ],
-    "price": 0.4555,
-    "fair": 0.4555,
-    "vol24": 97456.94883
+    "price": 0.518,
+    "fair": 0.518,
+    "vol24": 65829.05169699999
   },
   {
-    "q": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
-    "score": 0.1027022763143889,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.0945,
-    "fair": 0.0945,
-    "vol24": 153625.08171800003
-  },
-  {
-    "q": "Will Jensen Huang be arrested by December 31, 2026?",
-    "score": 0.0948009514329082,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.0695,
-    "fair": 0.0695,
-    "vol24": 83294.360562
-  },
-  {
-    "q": "Spread: Spurs (-8.5)",
-    "score": 0.08989041044833461,
+    "q": "Grizzlies vs. Trail Blazers: O/U 220.5",
+    "score": 0.17738038433369005,
     "tags": [
       "genuine disagreement"
     ],
-    "price": 0.525,
-    "fair": 0.525,
-    "vol24": 87895.70090300002
+    "price": 0.545,
+    "fair": 0.545,
+    "vol24": 75501.367382
+  },
+  {
+    "q": "Will Anthropic announce bankruptcy by December 31, 2027?",
+    "score": 0.1388326160105631,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.095,
+    "fair": 0.095,
+    "vol24": 123175.895389
   }
 ]
