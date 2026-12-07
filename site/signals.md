@@ -1,69 +1,72 @@
-# Odds Shift — Signals (Sun 06 Dec 2026 01:58)
+# Odds Shift — Signals (Mon 07 Dec 2026 02:10)
 
-_61 markets · 42 non-sports · 20 carrying a signal · analytics, not advice_
+_60 markets · 36 non-sports · 24 carrying a signal · analytics, not advice_
 
 ## 🎯 Ranked signals
 
-### Lightning vs. Senators
-price **2.5%** · fair value est. **2.5%** · spread 0.2% · 24h 43.0% · $81k · score 2.07
-- **long-shot premium** — priced 2.5% with $81k behind it — historically this band resolves less often than its price implies
-  https://polymarket.com/event/nhl-tb-ott-2026-12-05
-
-### Celtics vs. Pistons
-price **39.5%** · fair value est. **39.5%** · spread 1.0% · 24h 23.0% · $2.1M · score 1.32
-- **information move** — 23.0% move on $2.1M of volume — the market repriced on real money
-  https://polymarket.com/event/nba-bos-det-2026-12-05
-
-### Avalanche vs. Rangers
-price **33.5%** · fair value est. **33.5%** · spread 1.0% · 24h 24.0% · $155k · score 1.13
-- **information move** — 24.0% move on $155k of volume — the market repriced on real money
-  https://polymarket.com/event/nhl-col-nyr-2026-12-05
-
-### Spread: Indiana (-13.5)
-price **27.0%** · fair value est. **27.0%** · spread 2.0% · 24h 25.5% · $139k · score 1.09
-- **information move** — 25.5% move on $139k of volume — the market repriced on real money
-  https://polymarket.com/event/cfb-ind-ucla-2026-12-05-spread-away-13pt5
-
-### Will Bitcoin dip to $40,000 November 30-December 6?
-price **29.9%** · fair value est. **29.9%** · spread 0.1% · 24h 20.2% · $281k · score 1.09
-- **information move** — 20.2% move on $281k of volume — the market repriced on real money
-  https://polymarket.com/event/will-bitcoin-dip-to-40k-november-30-december-6-2026
-
-### Spread: Celtics (-5.5)
-price **23.5%** · fair value est. **23.5%** · spread 1.0% · 24h 22.0% · $142k · score 1.03
-- **information move** — 22.0% move on $142k of volume — the market repriced on real money
-  https://polymarket.com/event/nba-bos-det-2026-12-05-spread-away-5pt5
-
-### Spread: Indiana (-14.5)
-price **21.5%** · fair value est. **21.5%** · spread 3.0% · 24h 24.0% · $186k · score 0.97
-- **information move** — 24.0% move on $186k of volume — the market repriced on real money
-  https://polymarket.com/event/cfb-ind-ucla-2026-12-05-spread-away-14pt5
-
-### Celtics vs. Pistons: O/U 205.5
-price **71.0%** · fair value est. **71.0%** · spread 2.0% · 24h 19.5% · $153k · score 0.84
-- **information move** — 19.5% move on $153k of volume — the market repriced on real money
-  https://polymarket.com/event/nba-bos-det-2026-12-05-total-205pt5
-
-### Indiana vs. UCLA
-price **69.5%** · fair value est. **69.5%** · spread 1.0% · 24h 15.0% · $1.4M · score 0.84
-- **information move** — 15.0% move on $1.4M of volume — the market repriced on real money
-  https://polymarket.com/event/cfb-ind-ucla-2026-12-05
+### Exact Score: ADO Den Haag 0 - 0 SBV Excelsior?
+price **97.8%** · fair value est. **97.8%** · spread 3.4% · 24h 92.3% · $112k · score 3.48
+- **information move** — 92.3% move on $112k of volume — the market repriced on real money
+- **asymmetric favourite** — 97.8% — small remaining upside, large downside if the tail lands
+  https://polymarket.com/event/ere-ado-exc-2026-12-06-exact-score-0-0
 
 ### Russia military action against an EU country by December 31, 2026?
-price **58.5%** · fair value est. **58.5%** · spread 5.3% · 24h 18.8% · $161k · score 0.64
-- **information move** — 18.8% move on $161k of volume — the market repriced on real money
-- **wide spread** — 5.3% bid-ask — price is a guess, not a level
+price **8.2%** · fair value est. **8.2%** · spread 0.5% · 24h 37.0% · $1.2M · score 2.14
+- **information move** — 37.0% move on $1.2M of volume — the market repriced on real money
+- **long-shot premium** — priced 8.2% with $1.2M behind it — historically this band resolves less often than its price implies
   https://polymarket.com/event/russia-military-action-against-eu-country-by-december-31-2026
+
+### Clippers vs. Timberwolves: O/U 219.5
+price **18.5%** · fair value est. **18.5%** · spread 1.0% · 24h 30.0% · $265k · score 1.48
+- **information move** — 30.0% move on $265k of volume — the market repriced on real money
+  https://polymarket.com/event/nba-lac-min-2026-12-06-total-219pt5
+
+### Clippers vs. Timberwolves: O/U 217.5
+price **24.5%** · fair value est. **24.5%** · spread 1.0% · 24h 30.0% · $261k · score 1.48
+- **information move** — 30.0% move on $261k of volume — the market repriced on real money
+  https://polymarket.com/event/nba-lac-min-2026-12-06-total-217pt5
+
+### Spread: Timberwolves (-6.5)
+price **21.0%** · fair value est. **21.0%** · spread 2.0% · 24h 32.0% · $202k · score 1.41
+- **information move** — 32.0% move on $202k of volume — the market repriced on real money
+  https://polymarket.com/event/nba-lac-min-2026-12-06-spread-home-6pt5
+
+### Spread: Timberwolves (-5.5)
+price **27.0%** · fair value est. **27.0%** · spread 2.0% · 24h 29.0% · $591k · score 1.39
+- **information move** — 29.0% move on $591k of volume — the market repriced on real money
+  https://polymarket.com/event/nba-lac-min-2026-12-06-spread-home-5pt5
+
+### Texans vs. Steelers: O/U 38.5
+price **11.0%** · fair value est. **11.0%** · spread 2.0% · 24h 32.5% · $117k · score 1.37
+- **information move** — 32.5% move on $117k of volume — the market repriced on real money
+  https://polymarket.com/event/nfl-hou-pit-2026-12-07-total-38pt5
+
+### Senators vs. Canadiens
+price **23.5%** · fair value est. **23.5%** · spread 1.0% · 24h 25.0% · $135k · score 1.17
+- **information move** — 25.0% move on $135k of volume — the market repriced on real money
+  https://polymarket.com/event/nhl-ott-mon-2026-12-06
+
+### Will Bitcoin dip to $40,000 by December 31, 2026?
+price **46.7%** · fair value est. **46.7%** · spread 0.3% · 24h 19.7% · $249k · score 1.03
+- **information move** — 19.7% move on $249k of volume — the market repriced on real money
+- **genuine disagreement** — 46.7% with $249k traded — two sides with conviction
+- **trend divergence** — 24h moved down 19.7% against a up week — something changed
+  https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959
+
+### Clippers vs. Timberwolves
+price **43.5%** · fair value est. **43.5%** · spread 1.0% · 24h 16.0% · $1.3M · score 0.89
+- **information move** — 16.0% move on $1.3M of volume — the market repriced on real money
+  https://polymarket.com/event/nba-lac-min-2026-12-06
 
 ## 📊 Crowd quality snapshot
 
-- **0–10%** band: 16 markets, $10.7M traded
-- **10–25%** band: 12 markets, $1.8M traded
-- **25–45%** band: 14 markets, $4.0M traded
-- **45–55%** band: 5 markets, $635k traded
-- **55–75%** band: 10 markets, $3.1M traded
-- **75–90%** band: 2 markets, $132k traded
-- **90–100%** band: 2 markets, $601k traded
+- **0–10%** band: 11 markets, $6.0M traded
+- **10–25%** band: 22 markets, $2.8M traded
+- **25–45%** band: 8 markets, $2.5M traded
+- **45–55%** band: 9 markets, $2.1M traded
+- **55–75%** band: 3 markets, $638k traded
+- **75–90%** band: 3 markets, $284k traded
+- **90–100%** band: 4 markets, $931k traded
 
 <!-- Gan: signals above, voice below. -->
 
