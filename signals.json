@@ -1,250 +1,145 @@
 [
   {
-    "q": "Exact Score: ADO Den Haag 0 - 0 SBV Excelsior?",
-    "score": 3.4777727762368857,
+    "q": "Will FK Livyi Bereh vs. FK Dynamo Kyiv end in a draw?",
+    "score": 2.842439379700546,
     "tags": [
-      "information move",
       "asymmetric favourite"
     ],
-    "price": 0.978,
-    "fair": 0.978,
-    "vol24": 111939.58249300002
+    "price": 0.9635,
+    "fair": 0.9635,
+    "vol24": 61777.889276
   },
   {
-    "q": "Russia military action against an EU country by December 31, 2026?",
-    "score": 2.1393587412610766,
+    "q": "Tesla and SpaceX merger officially announced by December 31, 2027?",
+    "score": 2.1382303425561306,
     "tags": [
-      "information move",
-      "long-shot premium"
-    ],
-    "price": 0.0825,
-    "fair": 0.0825,
-    "vol24": 1156004.7531829998
-  },
-  {
-    "q": "Clippers vs. Timberwolves: O/U 219.5",
-    "score": 1.4788791558128558,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.185,
-    "fair": 0.185,
-    "vol24": 264578.934526
-  },
-  {
-    "q": "Clippers vs. Timberwolves: O/U 217.5",
-    "score": 1.4774447082593765,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.245,
-    "fair": 0.245,
-    "vol24": 261393.99250000002
-  },
-  {
-    "q": "Spread: Timberwolves (-6.5)",
-    "score": 1.4145638757152048,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.21,
-    "fair": 0.21000000000000002,
-    "vol24": 201656.57202099997
-  },
-  {
-    "q": "Spread: Timberwolves (-5.5)",
-    "score": 1.394852026255823,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.27,
-    "fair": 0.27,
-    "vol24": 591290.2985389999
-  },
-  {
-    "q": "Texans vs. Steelers: O/U 38.5",
-    "score": 1.3725087792893815,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.11,
-    "fair": 0.11,
-    "vol24": 116874.834164
-  },
-  {
-    "q": "Senators vs. Canadiens",
-    "score": 1.166234310695603,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.235,
-    "fair": 0.235,
-    "vol24": 135340.49425600006
-  },
-  {
-    "q": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-    "score": 1.03204361121487,
-    "tags": [
-      "information move",
-      "genuine disagreement",
-      "trend divergence"
-    ],
-    "price": 0.4665,
-    "fair": 0.4665,
-    "vol24": 248864.13538300002
-  },
-  {
-    "q": "Clippers vs. Timberwolves",
-    "score": 0.8909594886258463,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.435,
-    "fair": 0.435,
-    "vol24": 1334584.7528570008
-  },
-  {
-    "q": "Will CA Rosario Central win on 2026-12-06?",
-    "score": 0.885949993284309,
-    "tags": [
-      "genuine disagreement"
-    ],
-    "price": 0.505,
-    "fair": 0.505,
-    "vol24": 74596.61850899999
-  },
-  {
-    "q": "Oilers vs. Blackhawks",
-    "score": 0.8269410440064784,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.835,
-    "fair": 0.835,
-    "vol24": 113116.18848900001
-  },
-  {
-    "q": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-    "score": 0.5365101695577579,
-    "tags": [
-      "information move",
-      "trend divergence"
-    ],
-    "price": 0.2335,
-    "fair": 0.23349999999999999,
-    "vol24": 207987.5369609999
-  },
-  {
-    "q": "Lakers vs. Thunder",
-    "score": 0.49375219839781576,
-    "tags": [
-      "information move",
       "genuine disagreement"
     ],
     "price": 0.455,
     "fair": 0.455,
-    "vol24": 1083299.869002
+    "vol24": 70727.523393
+  },
+  {
+    "q": "Tesla and SpaceX merger officially announced by December 31?",
+    "score": 1.7342279787677048,
+    "tags": [
+      "information move",
+      "long-shot premium"
+    ],
+    "price": 0.084,
+    "fair": 0.08399999999999999,
+    "vol24": 233263.42275700002
+  },
+  {
+    "q": "Will the price of Bitcoin be above $50,000 on December 8?",
+    "score": 0.8042555559691498,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.096,
+    "fair": 0.096,
+    "vol24": 66243.598426
+  },
+  {
+    "q": "Will Elon Musk post 360-379 tweets from December 1 to December 8, 2026?",
+    "score": 0.7576199019539666,
+    "tags": [
+      "information move",
+      "long-shot premium"
+    ],
+    "price": 0.0395,
+    "fair": 0.0395,
+    "vol24": 125187.95291
+  },
+  {
+    "q": "Will the average Ornn B200 rental price in December 2026 be above $8.60?",
+    "score": 0.30071137788541796,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.605,
+    "fair": 0.605,
+    "vol24": 53144.256764
+  },
+  {
+    "q": "Will the average Ornn B200 rental price in March 2027 be above $7.50?",
+    "score": 0.22146626940258396,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.735,
+    "fair": 0.735,
+    "vol24": 74516.44005
+  },
+  {
+    "q": "Russia military action against an EU country by December 31, 2026?",
+    "score": 0.1784338772969385,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.0715,
+    "fair": 0.07150000000000001,
+    "vol24": 391473.625004
+  },
+  {
+    "q": "Pete Hegseth out as Secretary of Defense by December 31?",
+    "score": 0.13477432593484573,
+    "tags": [
+      "long-shot premium",
+      "trend divergence"
+    ],
+    "price": 0.085,
+    "fair": 0.08499999999999999,
+    "vol24": 87442.047372
+  },
+  {
+    "q": "Will Variational launch a token by December 31, 2026?",
+    "score": 0.10399169060676096,
+    "tags": [
+      "wide spread"
+    ],
+    "price": 0.738,
+    "fair": 0.738,
+    "vol24": 78292.663831
+  },
+  {
+    "q": "Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
+    "score": 0.09632696969700577,
+    "tags": [
+      "asymmetric favourite"
+    ],
+    "price": 0.9195,
+    "fair": 0.9195,
+    "vol24": 55700.300654000006
   },
   {
     "q": "Will Bitcoin dip to $30,000 by December 31, 2026?",
-    "score": 0.42497182855840476,
-    "tags": [
-      "information move",
-      "trend divergence"
-    ],
-    "price": 0.112,
-    "fair": 0.112,
-    "vol24": 158362.58116099998
-  },
-  {
-    "q": "Spread: Thunder (-1.5)",
-    "score": 0.3653970626884125,
-    "tags": [
-      "information move",
-      "genuine disagreement"
-    ],
-    "price": 0.495,
-    "fair": 0.495,
-    "vol24": 105731.77046500002
-  },
-  {
-    "q": "Next Israeli government formed by December 15, 2026?",
-    "score": 0.35406252188123966,
-    "tags": [
-      "asymmetric favourite"
-    ],
-    "price": 0.915,
-    "fair": 0.915,
-    "vol24": 73850.560395
-  },
-  {
-    "q": "Will FURIA Win the PGL Major Singapore 2026?",
-    "score": 0.24704035308329006,
-    "tags": [
-      "trend divergence"
-    ],
-    "price": 0.205,
-    "fair": 0.20500000000000002,
-    "vol24": 87257.36309400001
-  },
-  {
-    "q": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-    "score": 0.1883184411181202,
-    "tags": [
-      "trend divergence"
-    ],
-    "price": 0.1175,
-    "fair": 0.1175,
-    "vol24": 192033.15861500002
-  },
-  {
-    "q": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
-    "score": 0.18148842252969138,
+    "score": 0.0961976354106103,
     "tags": [
       "long-shot premium"
     ],
-    "price": 0.053,
-    "fair": 0.053,
-    "vol24": 752952.1727349997
+    "price": 0.0965,
+    "fair": 0.0965,
+    "vol24": 72106.52483899999
   },
   {
-    "q": "Will the average Ornn B300 rental price in December 2026 be above $12.00?",
-    "score": 0.15268097263015937,
+    "q": "Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?",
+    "score": 0.09040407458349745,
     "tags": [
       "long-shot premium"
     ],
-    "price": 0.074,
-    "fair": 0.074,
-    "vol24": 105606.927231
+    "price": 0.075,
+    "fair": 0.07500000000000001,
+    "vol24": 93803.592702
   },
   {
     "q": "Will the average Ornn H100 rental price in December 2026 be above $3.20?",
-    "score": 0.13145748031799176,
+    "score": 0.08721403729939224,
     "tags": [
       "long-shot premium"
     ],
-    "price": 0.095,
-    "fair": 0.095,
-    "vol24": 66084.717822
-  },
-  {
-    "q": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
-    "score": 0.130727011216235,
-    "tags": [
-      "asymmetric favourite"
-    ],
-    "price": 0.9295,
-    "fair": 0.9295,
-    "vol24": 244992.37466500007
-  },
-  {
-    "q": "NATO x Russia military clash by December 31, 2026?",
-    "score": 0.10067944095915082,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.09,
-    "fair": 0.09,
-    "vol24": 68015.325507
+    "price": 0.075,
+    "fair": 0.07500000000000001,
+    "vol24": 62627.505959
   }
 ]
