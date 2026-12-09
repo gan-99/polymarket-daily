@@ -1,145 +1,175 @@
 [
   {
-    "q": "Will FK Livyi Bereh vs. FK Dynamo Kyiv end in a draw?",
-    "score": 2.842439379700546,
-    "tags": [
-      "asymmetric favourite"
-    ],
-    "price": 0.9635,
-    "fair": 0.9635,
-    "vol24": 61777.889276
-  },
-  {
-    "q": "Tesla and SpaceX merger officially announced by December 31, 2027?",
-    "score": 2.1382303425561306,
-    "tags": [
-      "genuine disagreement"
-    ],
-    "price": 0.455,
-    "fair": 0.455,
-    "vol24": 70727.523393
-  },
-  {
-    "q": "Tesla and SpaceX merger officially announced by December 31?",
-    "score": 1.7342279787677048,
-    "tags": [
-      "information move",
-      "long-shot premium"
-    ],
-    "price": 0.084,
-    "fair": 0.08399999999999999,
-    "vol24": 233263.42275700002
-  },
-  {
-    "q": "Will the price of Bitcoin be above $50,000 on December 8?",
-    "score": 0.8042555559691498,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.096,
-    "fair": 0.096,
-    "vol24": 66243.598426
-  },
-  {
-    "q": "Will Elon Musk post 360-379 tweets from December 1 to December 8, 2026?",
-    "score": 0.7576199019539666,
+    "q": "Spurs vs. Grizzlies: O/U 216.5",
+    "score": 1.9746203627032548,
     "tags": [
       "information move",
       "long-shot premium"
     ],
     "price": 0.0395,
     "fair": 0.0395,
-    "vol24": 125187.95291
+    "vol24": 140576.583636
   },
   {
-    "q": "Will the average Ornn B200 rental price in December 2026 be above $8.60?",
-    "score": 0.30071137788541796,
+    "q": "Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+    "score": 1.7683018348588506,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.395,
+    "fair": 0.395,
+    "vol24": 153821.09273199996
+  },
+  {
+    "q": "Kraken vs. Sharks",
+    "score": 1.4676793809757103,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.745,
+    "fair": 0.745,
+    "vol24": 369027.34111
+  },
+  {
+    "q": "Spread: Spurs (-8.5)",
+    "score": 1.0559856680335533,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.775,
+    "fair": 0.775,
+    "vol24": 121442.82537900002
+  },
+  {
+    "q": "Spread: Spurs (-9.5)",
+    "score": 1.0447532582322514,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.715,
+    "fair": 0.715,
+    "vol24": 270841.580404
+  },
+  {
+    "q": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
+    "score": 0.4676675997796058,
     "tags": [
       "trend divergence"
     ],
-    "price": 0.605,
-    "fair": 0.605,
-    "vol24": 53144.256764
+    "price": 0.655,
+    "fair": 0.655,
+    "vol24": 79317.56615299999
   },
   {
-    "q": "Will the average Ornn B200 rental price in March 2027 be above $7.50?",
-    "score": 0.22146626940258396,
+    "q": "Government shutdown by December 12?",
+    "score": 0.31303836558254394,
     "tags": [
       "trend divergence"
     ],
-    "price": 0.735,
-    "fair": 0.735,
-    "vol24": 74516.44005
+    "price": 0.245,
+    "fair": 0.245,
+    "vol24": 83017.39183000001
   },
   {
-    "q": "Russia military action against an EU country by December 31, 2026?",
-    "score": 0.1784338772969385,
+    "q": "La Paz: Alan Magadan vs Juan Sebastian Gomez",
+    "score": 0.2444289338539625,
     "tags": [
-      "long-shot premium"
+      "information move"
     ],
-    "price": 0.0715,
-    "fair": 0.07150000000000001,
-    "vol24": 391473.625004
+    "price": 0.81,
+    "fair": 0.81,
+    "vol24": 215274.65557299997
+  },
+  {
+    "q": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+    "score": 0.21553883364702645,
+    "tags": [
+      "information move",
+      "trend divergence"
+    ],
+    "price": 0.1545,
+    "fair": 0.1545,
+    "vol24": 203991.95557499997
+  },
+  {
+    "q": "Will Ron DeSantis win the 2028 Republican presidential nomination?",
+    "score": 0.1990782558959276,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.1225,
+    "fair": 0.1225,
+    "vol24": 106346.17587
+  },
+  {
+    "q": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "score": 0.19774385247051823,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.3535,
+    "fair": 0.3535,
+    "vol24": 85385.635457
+  },
+  {
+    "q": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+    "score": 0.17686229470646123,
+    "tags": [
+      "asymmetric favourite"
+    ],
+    "price": 0.9505,
+    "fair": 0.9504999999999999,
+    "vol24": 126980.51503100002
   },
   {
     "q": "Pete Hegseth out as Secretary of Defense by December 31?",
-    "score": 0.13477432593484573,
+    "score": 0.13533090987443774,
     "tags": [
       "long-shot premium",
       "trend divergence"
     ],
-    "price": 0.085,
-    "fair": 0.08499999999999999,
-    "vol24": 87442.047372
+    "price": 0.075,
+    "fair": 0.07500000000000001,
+    "vol24": 91649.18840199999
   },
   {
-    "q": "Will Variational launch a token by December 31, 2026?",
-    "score": 0.10399169060676096,
+    "q": "Jensen Huang announced resignation or removal again by December 31, 2027?",
+    "score": 0.13503665615104918,
     "tags": [
-      "wide spread"
+      "genuine disagreement"
     ],
-    "price": 0.738,
-    "fair": 0.738,
-    "vol24": 78292.663831
+    "price": 0.515,
+    "fair": 0.515,
+    "vol24": 89400.346292
   },
   {
-    "q": "Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
-    "score": 0.09632696969700577,
+    "q": "Will Pete Buttigieg win the 2028 Democratic presidential nomination?",
+    "score": 0.12437602657662233,
     "tags": [
-      "asymmetric favourite"
+      "long-shot premium"
     ],
-    "price": 0.9195,
-    "fair": 0.9195,
-    "vol24": 55700.300654000006
+    "price": 0.0805,
+    "fair": 0.0805,
+    "vol24": 289553.19595400005
   },
   {
     "q": "Will Bitcoin dip to $30,000 by December 31, 2026?",
-    "score": 0.0961976354106103,
+    "score": 0.09084064791373107,
     "tags": [
       "long-shot premium"
     ],
-    "price": 0.0965,
-    "fair": 0.0965,
-    "vol24": 72106.52483899999
+    "price": 0.076,
+    "fair": 0.076,
+    "vol24": 74880.792093
   },
   {
-    "q": "Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?",
-    "score": 0.09040407458349745,
+    "q": "Will Club Atl\u00e9tico de Madrid win on 2026-12-09?",
+    "score": 0.08918023685179517,
     "tags": [
-      "long-shot premium"
+      "genuine disagreement"
     ],
-    "price": 0.075,
-    "fair": 0.07500000000000001,
-    "vol24": 93803.592702
-  },
-  {
-    "q": "Will the average Ornn H100 rental price in December 2026 be above $3.20?",
-    "score": 0.08721403729939224,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.075,
-    "fair": 0.07500000000000001,
-    "vol24": 62627.505959
+    "price": 0.515,
+    "fair": 0.515,
+    "vol24": 80335.52216800001
   }
 ]

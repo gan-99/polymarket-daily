@@ -1,4 +1,4 @@
-# Odds Shift — Calibration Report (08 Dec 2026)
+# Odds Shift — Calibration Report (09 Dec 2026)
 
 _38 resolved markets · 27 non-sports · price sampled 7 days before resolution_
 
