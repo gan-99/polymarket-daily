@@ -36,3 +36,4 @@
 {"slug": "fl1-lil-hac-2026-10-10-hac", "q": "Will Le Havre AC win on 2026-10-10?", "price": 0.13, "lead_days": 7, "resolved_yes": 0, "volume": 99995.67746600001, "end": "2026-10-10", "sports": false, "outcomes": ["Yes", "No"]}
 {"slug": "sea-juv-nap-2026-11-01-total-3pt5", "q": "Juventus FC vs. SSC Napoli: O/U 3.5", "price": 0.5, "lead_days": 7, "resolved_yes": 0, "volume": 99993.68910200003, "end": "2026-11-01", "sports": false, "outcomes": ["Over", "Under"]}
 {"slug": "bl2-ber-ksc-2026-11-28-ksc", "q": "Will Karlsruher SC win on 2026-11-28?", "price": 0.16, "lead_days": 7, "resolved_yes": 0, "volume": 99994.335815, "end": "2026-11-28", "sports": false, "outcomes": ["Yes", "No"]}
+{"slug": "btc-updown-5m-1796278200", "q": "Bitcoin Up or Down - December 3, 1:10AM-1:15AM ET", "price": 0.5, "lead_days": 7, "resolved_yes": 0, "volume": 99999.85011500005, "end": "2026-12-03", "sports": false, "outcomes": ["Up", "Down"]}

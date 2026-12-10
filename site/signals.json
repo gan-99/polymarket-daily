@@ -1,175 +1,238 @@
 [
   {
-    "q": "Spurs vs. Grizzlies: O/U 216.5",
-    "score": 1.9746203627032548,
+    "q": "Will Zohran Mamdani be TIME Person of the Year 2026?",
+    "score": 3.903776903840692,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.865,
+    "fair": 0.865,
+    "vol24": 1233102.199004
+  },
+  {
+    "q": "Will Predict.fun launch a token by December 15, 2026?",
+    "score": 3.1777445308554126,
+    "tags": [
+      "asymmetric favourite"
+    ],
+    "price": 0.977,
+    "fair": 0.977,
+    "vol24": 55321.56208700001
+  },
+  {
+    "q": "Will TIME\u2019s 2026 Person of the Year fall under Democrats / Midterms?",
+    "score": 2.599554273141935,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.875,
+    "fair": 0.875,
+    "vol24": 404464.7630200001
+  },
+  {
+    "q": "Will Jugoslav Ga\u0161i\u0107 be the next Prime Minister of Serbia?",
+    "score": 1.5781768164489247,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.2925,
+    "fair": 0.2925,
+    "vol24": 63680.00838800002
+  },
+  {
+    "q": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+    "score": 0.7583900491478054,
+    "tags": [
+      "information move",
+      "trend divergence"
+    ],
+    "price": 0.195,
+    "fair": 0.195,
+    "vol24": 163654.87027
+  },
+  {
+    "q": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+    "score": 0.6166912735625205,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.305,
+    "fair": 0.305,
+    "vol24": 449782.31502399995
+  },
+  {
+    "q": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+    "score": 0.615555511948268,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.665,
+    "fair": 0.665,
+    "vol24": 439128.0749030001
+  },
+  {
+    "q": "Will TIME\u2019s 2026 Person of the Year fall under Iran / Middle East?",
+    "score": 0.5084228681441209,
     "tags": [
       "information move",
       "long-shot premium"
     ],
-    "price": 0.0395,
-    "fair": 0.0395,
-    "vol24": 140576.583636
+    "price": 0.0205,
+    "fair": 0.020499999999999997,
+    "vol24": 156073.62539099998
   },
   {
-    "q": "Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North America Cup #4 Playoffs",
-    "score": 1.7683018348588506,
+    "q": "Will James Talarico be TIME Person of the Year 2026?",
+    "score": 0.49083007605669315,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.164,
+    "fair": 0.164,
+    "vol24": 467175.61158200004
+  },
+  {
+    "q": "Jensen Huang announced resignation or removal again by December 31, 2027?",
+    "score": 0.4342519843205356,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.425,
+    "fair": 0.425,
+    "vol24": 59808.728024
+  },
+  {
+    "q": "Nonthaburi 3: Naoya Honda vs Jie Cui",
+    "score": 0.40487327787795196,
     "tags": [
       "information move"
     ],
     "price": 0.395,
     "fair": 0.395,
-    "vol24": 153821.09273199996
+    "vol24": 368983.030814
   },
   {
-    "q": "Kraken vs. Sharks",
-    "score": 1.4676793809757103,
+    "q": "Will Bitcoin reach $52,500 in December?",
+    "score": 0.26127112777749045,
+    "tags": [
+      "genuine disagreement"
+    ],
+    "price": 0.525,
+    "fair": 0.525,
+    "vol24": 61654.337004
+  },
+  {
+    "q": "Will Scott Colom be TIME Person of the Year 2026?",
+    "score": 0.25658664135661907,
     "tags": [
       "information move"
     ],
-    "price": 0.745,
-    "fair": 0.745,
-    "vol24": 369027.34111
-  },
-  {
-    "q": "Spread: Spurs (-8.5)",
-    "score": 1.0559856680335533,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.775,
-    "fair": 0.775,
-    "vol24": 121442.82537900002
-  },
-  {
-    "q": "Spread: Spurs (-9.5)",
-    "score": 1.0447532582322514,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.715,
-    "fair": 0.715,
-    "vol24": 270841.580404
-  },
-  {
-    "q": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
-    "score": 0.4676675997796058,
-    "tags": [
-      "trend divergence"
-    ],
-    "price": 0.655,
-    "fair": 0.655,
-    "vol24": 79317.56615299999
+    "price": 0.125,
+    "fair": 0.125,
+    "vol24": 109250.798215
   },
   {
     "q": "Government shutdown by December 12?",
-    "score": 0.31303836558254394,
-    "tags": [
-      "trend divergence"
-    ],
-    "price": 0.245,
-    "fair": 0.245,
-    "vol24": 83017.39183000001
-  },
-  {
-    "q": "La Paz: Alan Magadan vs Juan Sebastian Gomez",
-    "score": 0.2444289338539625,
+    "score": 0.2549977290627899,
     "tags": [
       "information move"
     ],
-    "price": 0.81,
-    "fair": 0.81,
-    "vol24": 215274.65557299997
+    "price": 0.15,
+    "fair": 0.15000000000000002,
+    "vol24": 125878.37595999999
   },
   {
-    "q": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-    "score": 0.21553883364702645,
+    "q": "Will Gina Hinojosa be TIME Person of the Year 2026?",
+    "score": 0.23274381112469855,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.0725,
+    "fair": 0.0725,
+    "vol24": 63653.96176500001
+  },
+  {
+    "q": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
+    "score": 0.22229668022422425,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.124,
+    "fair": 0.124,
+    "vol24": 207818.01958100003
+  },
+  {
+    "q": "Will Elon Musk post 320-339 tweets from December 4 to December 11, 2026?",
+    "score": 0.20055916654580194,
     "tags": [
       "information move",
+      "long-shot premium",
       "trend divergence"
     ],
-    "price": 0.1545,
-    "fair": 0.1545,
-    "vol24": 203991.95557499997
+    "price": 0.0485,
+    "fair": 0.0485,
+    "vol24": 103270.185766
   },
   {
-    "q": "Will Ron DeSantis win the 2028 Republican presidential nomination?",
-    "score": 0.1990782558959276,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.1225,
-    "fair": 0.1225,
-    "vol24": 106346.17587
-  },
-  {
-    "q": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-    "score": 0.19774385247051823,
-    "tags": [
-      "trend divergence"
-    ],
-    "price": 0.3535,
-    "fair": 0.3535,
-    "vol24": 85385.635457
-  },
-  {
-    "q": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
-    "score": 0.17686229470646123,
-    "tags": [
-      "asymmetric favourite"
-    ],
-    "price": 0.9505,
-    "fair": 0.9504999999999999,
-    "vol24": 126980.51503100002
-  },
-  {
-    "q": "Pete Hegseth out as Secretary of Defense by December 31?",
-    "score": 0.13533090987443774,
+    "q": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+    "score": 0.19638835237644844,
     "tags": [
       "long-shot premium",
       "trend divergence"
     ],
-    "price": 0.075,
-    "fair": 0.07500000000000001,
-    "vol24": 91649.18840199999
+    "price": 0.0765,
+    "fair": 0.0765,
+    "vol24": 498915.942322
   },
   {
-    "q": "Jensen Huang announced resignation or removal again by December 31, 2027?",
-    "score": 0.13503665615104918,
+    "q": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
+    "score": 0.15075478121618538,
     "tags": [
-      "genuine disagreement"
+      "trend divergence"
     ],
-    "price": 0.515,
-    "fair": 0.515,
-    "vol24": 89400.346292
+    "price": 0.2255,
+    "fair": 0.2255,
+    "vol24": 68189.63443299998
   },
   {
-    "q": "Will Pete Buttigieg win the 2028 Democratic presidential nomination?",
-    "score": 0.12437602657662233,
+    "q": "Will the average Ornn B300 rental price in January 2027 be above $10.50?",
+    "score": 0.13179657774929748,
+    "tags": [
+      "genuine disagreement",
+      "trend divergence"
+    ],
+    "price": 0.545,
+    "fair": 0.545,
+    "vol24": 68004.053113
+  },
+  {
+    "q": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+    "score": 0.13101948057064686,
+    "tags": [
+      "asymmetric favourite"
+    ],
+    "price": 0.977,
+    "fair": 0.977,
+    "vol24": 276914.74800599995
+  },
+  {
+    "q": "Will Jon Ossoff be TIME Person of the Year 2026?",
+    "score": 0.1050828166936181,
     "tags": [
       "long-shot premium"
     ],
-    "price": 0.0805,
-    "fair": 0.0805,
-    "vol24": 289553.19595400005
+    "price": 0.0575,
+    "fair": 0.0575,
+    "vol24": 59770.157725000005
   },
   {
-    "q": "Will Bitcoin dip to $30,000 by December 31, 2026?",
-    "score": 0.09084064791373107,
+    "q": "Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?",
+    "score": 0.08942364800140454,
     "tags": [
       "long-shot premium"
     ],
-    "price": 0.076,
-    "fair": 0.076,
-    "vol24": 74880.792093
-  },
-  {
-    "q": "Will Club Atl\u00e9tico de Madrid win on 2026-12-09?",
-    "score": 0.08918023685179517,
-    "tags": [
-      "genuine disagreement"
-    ],
-    "price": 0.515,
-    "fair": 0.515,
-    "vol24": 80335.52216800001
+    "price": 0.055,
+    "fair": 0.055,
+    "vol24": 82850.55045699998
   }
 ]

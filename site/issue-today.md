@@ -1,83 +1,85 @@
-# Odds Shift — Wed 09 Dec 2026
+# Odds Shift — Thu 10 Dec 2026
 
-_30 markets screened · 21 non-sports · 05:13 local_
+_27 markets screened · 22 non-sports · 09:06 local_
 
 ## 🔍 Insights of the day
 
-- **Biggest non-sports swing:** Will Dejan Šoškić be the next Prime Minister of Serbia? moved ▼ 25.8% in 24h (now Yes 11.2%, $76k traded).
-- **Where the money is:** Will Pete Buttigieg win the 2028 Democratic presidential nomination? — $290k in a day (Other), priced 8.1%.
-- **Genuine coin flip:** Will the average Ornn H100 rental price in February 2027 be above $2.80? at 58.5% with $79k behind it — nobody knows.
-- **Long shot with believers:** Will Pete Buttigieg win the 2028 Democratic presidential nomination? priced 8.1% ($290k wagered).
-- **Busiest category:** Other (11 markets). Sports excluded from all of the above — 9 sports markets were screened and sit at the bottom.
+- **Biggest non-sports swing:** Will Zohran Mamdani be TIME Person of the Year 2026? moved ▲ 70.5% in 24h (now Yes 86.5%, $1.2M traded).
+- **Where the money is:** Will Zohran Mamdani be TIME Person of the Year 2026? — $1.2M in a day (Culture & Entertainment), priced 86.5%.
+- **Genuine coin flip:** Will the average Ornn H100 rental price in December 2026 be above $2.90? at 55.5% with $87k behind it — nobody knows.
+- **Long shot with believers:** Jensen Huang announced resignation or removal again by December 31, 2026? priced 7.6% ($499k wagered).
+- **Busiest category:** Other (10 markets). Sports excluded from all of the above — 5 sports markets were screened and sit at the bottom.
 
 <!-- Gan: facts above, humour here. The voice is yours. -->
 
 ## 💰 Where the money is (sports excluded)
 
-- **Will Pete Buttigieg win the 2028 Democratic presidential nomination?** — Yes 8.1% · $290k traded · resolves 2028-11-08
-  https://polymarket.com/event/will-pete-buttigieg-win-the-2028-democratic-presidential-nomination-687
-- **Will Bitcoin dip to $35,000 by December 31, 2026?** — Yes 15.4% · $204k traded · resolves 2027-01-01
+- **Will Zohran Mamdani be TIME Person of the Year 2026?** — Yes 86.5% · $1.2M traded · resolves 2026-12-31
+  https://polymarket.com/event/will-zohran-mamdani-be-time-person-of-the-year-2026
+- **Jensen Huang announced resignation or removal again by December 31, 2026?** — Yes 7.6% · $499k traded · resolves 2027-01-01
+  https://polymarket.com/event/jensen-huang-announced-resignation-or-removal-again-by-december-31-2026
+- **Will there be no change in Fed interest rates after the January 2027 meeting?** — Yes 30.5% · $450k traded · resolves 2027-01-28
+  https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505
+- **Will Avengers: Doomsday be the top grossing movie of 2026?** — Yes 33.8% · $272k traded · resolves 2027-01-08
+  https://polymarket.com/event/will-avengers-doomsday-be-the-top-grossing-movie-of-2026
+- **Will Bitcoin dip to $35,000 by December 31, 2026?** — Yes 13.2% · $215k traded · resolves 2027-01-01
   https://polymarket.com/event/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643
-- **Will David Lisnard win the 2027 French presidential election?** — Yes 37.0% · $186k traded · resolves 2027-04-19
-  https://polymarket.com/event/will-david-lisnard-win-the-2027-french-presidential-election
-- **Will Spider-Man: Brand New Day be the top grossing movie of 2026?** — Yes 75.5% · $169k traded · resolves 2027-01-08
-  https://polymarket.com/event/will-spider-man-brand-new-day-be-the-top-grossing-movie-of-2026
-- **Will Donald Trump be TIME Person of the Year 2026?** — Yes 6.0% · $161k traded · resolves 2026-12-31
-  https://polymarket.com/event/will-donald-trump-be-time-person-of-the-year-2026
 
 ## 📈 Geopolitics
 
-- **Israel x Iran ceasefire continues through December 31?** — Yes 86.5% (▲ 3.0% in 24h) · $70k traded · resolves 2027-01-01
-  https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-december-31-415
+- **US announces end of Iranian blockade by December 31, 2026?** — Yes 6.2% (▼ 0.2% in 24h) · $58k traded · resolves 2027-01-01
+  https://polymarket.com/event/us-announces-end-of-iranian-blockade-by-december-31-2026-20260727171803489-375-949-645-919-269-157-255-857
 
 ## 📈 Politics & Elections
 
-- **Will Dejan Šoškić be the next Prime Minister of Serbia?** — Yes 11.2% (▼ 25.8% in 24h) · $76k traded · resolves 2028-07-01
+- **Will Dejan Šoškić be the next Prime Minister of Serbia?** — Yes 42.6% (▲ 33.7% in 24h) · $75k traded · resolves 2028-07-01
   https://polymarket.com/event/will-dejan-soskic-be-the-next-prime-minister-of-serbia
-- **Government shutdown by December 12?** — Yes 24.5% (▼ 7.0% in 24h) · $83k traded · resolves 2026-12-13
+- **Government shutdown by December 12?** — Yes 15.0% (▼ 6.0% in 24h) · $126k traded · resolves 2026-12-13
   https://polymarket.com/event/government-shutdown-by-december-12
-- **Will Jon Ossoff win the 2028 US Presidential Election?** — Yes 17.8% (▲ 2.1% in 24h) · $86k traded · resolves 2028-11-08
-  https://polymarket.com/event/will-jon-ossoff-win-the-2028-us-presidential-election
-- **Will Donald Trump be TIME Person of the Year 2026?** — Yes 6.0% (▲ 0.2% in 24h) · $161k traded · resolves 2026-12-31
-  https://polymarket.com/event/will-donald-trump-be-time-person-of-the-year-2026
-- **Will David Lisnard win the 2027 French presidential election?** — Yes 37.0% (▲ 0.1% in 24h) · $186k traded · resolves 2027-04-19
-  https://polymarket.com/event/will-david-lisnard-win-the-2027-french-presidential-election
 
 ## 📈 Crypto
 
-- **Will Bitcoin dip to $35,000 by December 31, 2026?** — Yes 15.4% (▼ 4.1% in 24h) · $204k traded · resolves 2027-01-01
+- **Will Bitcoin reach $54,000 December 7-13?** — Yes 10.5% (▼ 3.5% in 24h) · $69k traded · resolves 2026-12-14
+  https://polymarket.com/event/will-bitcoin-reach-54k-december-7-13-2026
+- **Will the price of Bitcoin be above $46,000 on December 10?** — Yes 83.8% (▲ 1.8% in 24h) · $63k traded · resolves 2026-12-10
+  https://polymarket.com/event/bitcoin-above-46k-on-december-10-2026
+- **Will Bitcoin dip to $35,000 by December 31, 2026?** — Yes 13.2% (▼ 1.6% in 24h) · $215k traded · resolves 2027-01-01
   https://polymarket.com/event/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643
-- **Will Bitcoin dip to $35,000 in December?** — Yes 16.0% (▼ 2.5% in 24h) · $76k traded · resolves 2027-01-01
-  https://polymarket.com/event/will-bitcoin-dip-to-35k-in-december-2026
+- **Will Bitcoin dip to $40,000 in December?** — Yes 36.5% (▲ 1.3% in 24h) · $68k traded · resolves 2027-01-01
+  https://polymarket.com/event/will-bitcoin-dip-to-40k-in-december-2026
 
 ## 📈 Business & Markets
 
-- **Will there be no change in Fed interest rates after the January 2027 meeting?** — Yes 42.5% (▲ 1.0% in 24h) · $69k traded · resolves 2027-01-28
+- **Will there be no change in Fed interest rates after the January 2027 meeting?** — Yes 30.5% (▼ 12.0% in 24h) · $450k traded · resolves 2027-01-28
   https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505
+- **Will the Fed increase interest rates by 25 bps after the March 2027 meeting?** — Yes 61.5% (▲ 6.0% in 24h) · $64k traded · resolves 2027-03-18
+  https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2027-meeting
 
 ## 📈 Culture & Entertainment
 
-- **Will Spider-Man: Brand New Day be the top grossing movie of 2026?** — Yes 75.5% (▲ 0.5% in 24h) · $169k traded · resolves 2027-01-08
-  https://polymarket.com/event/will-spider-man-brand-new-day-be-the-top-grossing-movie-of-2026
+- **Will Zohran Mamdani be TIME Person of the Year 2026?** — Yes 86.5% (▲ 70.5% in 24h) · $1.2M traded · resolves 2026-12-31
+  https://polymarket.com/event/will-zohran-mamdani-be-time-person-of-the-year-2026
+- **Will Avengers: Doomsday be the top grossing movie of 2026?** — Yes 33.8% (▲ 3.2% in 24h) · $272k traded · resolves 2027-01-08
+  https://polymarket.com/event/will-avengers-doomsday-be-the-top-grossing-movie-of-2026
 
 ## 🎲 Other movers
 
-- **Will the average Ornn H200 rental price in December 2026 be above $6.00?** — Yes 65.5% (▲ 10.5% in 24h) · $79k traded · resolves 2027-01-01
-  https://polymarket.com/event/h200-average-rental-price-in-december-2026-above-6pt00
-- **Jensen Huang announced resignation or removal again by March 31, 2027?** — Yes 37.5% (▲ 6.0% in 24h) · $99k traded · resolves 2027-04-01
-  https://polymarket.com/event/jensen-huang-announced-resignation-or-removal-again-by-march-31-2027
-- **Will Ron DeSantis win the 2028 Republican presidential nomination?** — Yes 12.2% (▼ 4.0% in 24h) · $106k traded · resolves 2028-11-08
-  https://polymarket.com/event/will-ron-desantis-win-the-2028-republican-presidential-nomination
+- **Jensen Huang announced resignation or removal again by December 31, 2026?** — Yes 7.6% (▼ 3.5% in 24h) · $499k traded · resolves 2027-01-01
+  https://polymarket.com/event/jensen-huang-announced-resignation-or-removal-again-by-december-31-2026
+- **Will Jon Ossoff win the 2028 Democratic presidential nomination?** — Yes 22.6% (▲ 3.1% in 24h) · $68k traded · resolves 2028-11-08
+  https://polymarket.com/event/will-jon-ossoff-win-the-2028-democratic-presidential-nomination-885
+- **Will the average Ornn B300 rental price in January 2027 be above $10.50?** — Yes 54.5% (▲ 3.0% in 24h) · $68k traded · resolves 2027-02-01
+  https://polymarket.com/event/b300-average-rental-price-in-january-2027-above-10pt50
 
 ---
 
 ## 🏟️ Sports (deliberately last — saturated, low signal)
 
-- Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North America Cup #4 Playoffs — Voca 39.5% (▼ 37.5%) · $154k
-- Kraken vs. Sharks — Kraken 74.5% (▲ 29.0%) · $369k
-- Spread: Spurs (-9.5) — Spurs 71.5% (▲ 25.0%) · $271k
+- Nonthaburi 3: Naoya Honda vs Jie Cui — Naoya Honda 39.5% (▲ 8.0%) · $369k
+- Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs — G2 59.5% (▲ 2.0%) · $1.6M
+- Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapore Playoffs — FUT Esports 49.5% (▼ 1.0%) · $516k
 
-_9 sports markets screened and demoted. If you want them gone entirely, that's a one-line change._
+_5 sports markets screened and demoted. If you want them gone entirely, that's a one-line change._
 
 ---
 
