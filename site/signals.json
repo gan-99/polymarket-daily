@@ -1,238 +1,200 @@
 [
   {
-    "q": "Will Zohran Mamdani be TIME Person of the Year 2026?",
-    "score": 3.903776903840692,
+    "q": "Will Trump meet with Mohammed bin Salman in 2026?",
+    "score": 3.550946307382391,
     "tags": [
-      "information move"
+      "long-shot premium"
     ],
-    "price": 0.865,
-    "fair": 0.865,
-    "vol24": 1233102.199004
+    "price": 0.0475,
+    "fair": 0.0475,
+    "vol24": 54930.06465799999
   },
   {
-    "q": "Will Predict.fun launch a token by December 15, 2026?",
-    "score": 3.1777445308554126,
+    "q": "Trump declassifies new UFO files by December 15?",
+    "score": 3.542618283367208,
     "tags": [
       "asymmetric favourite"
     ],
-    "price": 0.977,
-    "fair": 0.977,
-    "vol24": 55321.56208700001
+    "price": 0.9245,
+    "fair": 0.9245000000000001,
+    "vol24": 72846.936044
   },
   {
-    "q": "Will TIME\u2019s 2026 Person of the Year fall under Democrats / Midterms?",
-    "score": 2.599554273141935,
+    "q": "Will Elon Musk post 360-379 tweets from December 4 to December 11, 2026?",
+    "score": 2.3988923284649566,
     "tags": [
-      "information move"
+      "asymmetric favourite"
     ],
-    "price": 0.875,
-    "fair": 0.875,
-    "vol24": 404464.7630200001
+    "price": 0.915,
+    "fair": 0.915,
+    "vol24": 77024.14436099998
   },
   {
-    "q": "Will Jugoslav Ga\u0161i\u0107 be the next Prime Minister of Serbia?",
-    "score": 1.5781768164489247,
-    "tags": [
-      "trend divergence"
-    ],
-    "price": 0.2925,
-    "fair": 0.2925,
-    "vol24": 63680.00838800002
-  },
-  {
-    "q": "Jensen Huang announced resignation or removal again by March 31, 2027?",
-    "score": 0.7583900491478054,
+    "q": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
+    "score": 1.767829003892802,
     "tags": [
       "information move",
-      "trend divergence"
-    ],
-    "price": 0.195,
-    "fair": 0.195,
-    "vol24": 163654.87027
-  },
-  {
-    "q": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-    "score": 0.6166912735625205,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.305,
-    "fair": 0.305,
-    "vol24": 449782.31502399995
-  },
-  {
-    "q": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-    "score": 0.615555511948268,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.665,
-    "fair": 0.665,
-    "vol24": 439128.0749030001
-  },
-  {
-    "q": "Will TIME\u2019s 2026 Person of the Year fall under Iran / Middle East?",
-    "score": 0.5084228681441209,
-    "tags": [
-      "information move",
-      "long-shot premium"
-    ],
-    "price": 0.0205,
-    "fair": 0.020499999999999997,
-    "vol24": 156073.62539099998
-  },
-  {
-    "q": "Will James Talarico be TIME Person of the Year 2026?",
-    "score": 0.49083007605669315,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.164,
-    "fair": 0.164,
-    "vol24": 467175.61158200004
-  },
-  {
-    "q": "Jensen Huang announced resignation or removal again by December 31, 2027?",
-    "score": 0.4342519843205356,
-    "tags": [
-      "trend divergence"
-    ],
-    "price": 0.425,
-    "fair": 0.425,
-    "vol24": 59808.728024
-  },
-  {
-    "q": "Nonthaburi 3: Naoya Honda vs Jie Cui",
-    "score": 0.40487327787795196,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.395,
-    "fair": 0.395,
-    "vol24": 368983.030814
-  },
-  {
-    "q": "Will Bitcoin reach $52,500 in December?",
-    "score": 0.26127112777749045,
-    "tags": [
       "genuine disagreement"
     ],
-    "price": 0.525,
-    "fair": 0.525,
-    "vol24": 61654.337004
+    "price": 0.455,
+    "fair": 0.455,
+    "vol24": 3034167.399677999
   },
   {
-    "q": "Will Scott Colom be TIME Person of the Year 2026?",
-    "score": 0.25658664135661907,
+    "q": "Will Elon Musk post 380-399 tweets from December 4 to December 11, 2026?",
+    "score": 0.7652905638175859,
     "tags": [
-      "information move"
+      "information move",
+      "long-shot premium",
+      "trend divergence"
     ],
-    "price": 0.125,
-    "fair": 0.125,
-    "vol24": 109250.798215
+    "price": 0.0815,
+    "fair": 0.08149999999999999,
+    "vol24": 109995.780838
+  },
+  {
+    "q": "Will Vitality Win the PGL Major Singapore 2026?",
+    "score": 0.47636293933866175,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.235,
+    "fair": 0.235,
+    "vol24": 58025.903171
   },
   {
     "q": "Government shutdown by December 12?",
-    "score": 0.2549977290627899,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.15,
-    "fair": 0.15000000000000002,
-    "vol24": 125878.37595999999
-  },
-  {
-    "q": "Will Gina Hinojosa be TIME Person of the Year 2026?",
-    "score": 0.23274381112469855,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.0725,
-    "fair": 0.0725,
-    "vol24": 63653.96176500001
-  },
-  {
-    "q": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
-    "score": 0.22229668022422425,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.124,
-    "fair": 0.124,
-    "vol24": 207818.01958100003
-  },
-  {
-    "q": "Will Elon Musk post 320-339 tweets from December 4 to December 11, 2026?",
-    "score": 0.20055916654580194,
+    "score": 0.41971940168887434,
     "tags": [
       "information move",
-      "long-shot premium",
-      "trend divergence"
+      "long-shot premium"
     ],
-    "price": 0.0485,
-    "fair": 0.0485,
-    "vol24": 103270.185766
+    "price": 0.065,
+    "fair": 0.065,
+    "vol24": 134865.410378
   },
   {
-    "q": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-    "score": 0.19638835237644844,
+    "q": "Counter-Strike: THE ONE vs Vitality - Map 2 Winner",
+    "score": 0.40480761751656685,
     "tags": [
-      "long-shot premium",
-      "trend divergence"
+      "information move"
     ],
-    "price": 0.0765,
-    "fair": 0.0765,
-    "vol24": 498915.942322
+    "price": 0.315,
+    "fair": 0.315,
+    "vol24": 368216.76775400003
   },
   {
-    "q": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
-    "score": 0.15075478121618538,
-    "tags": [
-      "trend divergence"
-    ],
-    "price": 0.2255,
-    "fair": 0.2255,
-    "vol24": 68189.63443299998
-  },
-  {
-    "q": "Will the average Ornn B300 rental price in January 2027 be above $10.50?",
-    "score": 0.13179657774929748,
+    "q": "Predict.fun FDV above $800M one day after launch?",
+    "score": 0.34094832245300577,
     "tags": [
       "genuine disagreement",
       "trend divergence"
     ],
-    "price": 0.545,
-    "fair": 0.545,
-    "vol24": 68004.053113
+    "price": 0.54,
+    "fair": 0.54,
+    "vol24": 65070.09000999999
   },
   {
-    "q": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
-    "score": 0.13101948057064686,
+    "q": "Predict.fun FDV above $600M one day after launch?",
+    "score": 0.31899510346406856,
     "tags": [
-      "asymmetric favourite"
+      "information move",
+      "wide spread"
     ],
-    "price": 0.977,
-    "fair": 0.977,
-    "vol24": 276914.74800599995
+    "price": 0.826,
+    "fair": 0.8260000000000001,
+    "vol24": 123224.066291
   },
   {
-    "q": "Will Jon Ossoff be TIME Person of the Year 2026?",
-    "score": 0.1050828166936181,
+    "q": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+    "score": 0.3182626894182999,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.4045,
+    "fair": 0.40449999999999997,
+    "vol24": 281216.935604
+  },
+  {
+    "q": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+    "score": 0.2979937934277315,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.6,
+    "fair": 0.6,
+    "vol24": 317265.252398
+  },
+  {
+    "q": "Will the average Ornn B300 rental price in December 2026 be above $11.50?",
+    "score": 0.2753618239141558,
+    "tags": [
+      "information move",
+      "trend divergence"
+    ],
+    "price": 0.175,
+    "fair": 0.175,
+    "vol24": 111762.528656
+  },
+  {
+    "q": "Spurs vs. Celtics",
+    "score": 0.23059709690826485,
+    "tags": [
+      "information move",
+      "genuine disagreement"
+    ],
+    "price": 0.535,
+    "fair": 0.535,
+    "vol24": 118340.24447000003
+  },
+  {
+    "q": "Will David Lisnard win the 2027 French presidential election?",
+    "score": 0.2177659734108455,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.332,
+    "fair": 0.332,
+    "vol24": 762972.4254180002
+  },
+  {
+    "q": "Will Marine Le Pen win the 2027 French presidential election?",
+    "score": 0.1933400772819196,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.4155,
+    "fair": 0.4155,
+    "vol24": 189521.84583900002
+  },
+  {
+    "q": "Will THE ONE (1win) Win the PGL Major Singapore 2026?",
+    "score": 0.12088637916040387,
     "tags": [
       "long-shot premium"
     ],
-    "price": 0.0575,
-    "fair": 0.0575,
-    "vol24": 59770.157725000005
+    "price": 0.038,
+    "fair": 0.038000000000000006,
+    "vol24": 84466.602902
   },
   {
-    "q": "Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?",
-    "score": 0.08942364800140454,
+    "q": "Will the average Ornn H200 rental price in March 2027 be above $6.00?",
+    "score": 0.08635051285503795,
     "tags": [
-      "long-shot premium"
+      "genuine disagreement"
     ],
-    "price": 0.055,
-    "fair": 0.055,
-    "vol24": 82850.55045699998
+    "price": 0.555,
+    "fair": 0.555,
+    "vol24": 56139.74959
+  },
+  {
+    "q": "Predict.fun FDV above $1B one day after launch?",
+    "score": 0.07296846261925441,
+    "tags": [
+      "wide spread"
+    ],
+    "price": 0.2375,
+    "fair": 0.2375,
+    "vol24": 101926.162512
   }
 ]
