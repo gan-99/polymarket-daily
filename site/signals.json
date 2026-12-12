@@ -1,200 +1,237 @@
 [
   {
-    "q": "Will Trump meet with Mohammed bin Salman in 2026?",
-    "score": 3.550946307382391,
+    "q": "Iran full airspace closure by December 31?",
+    "score": 2.524406806105975,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.63,
+    "fair": 0.63,
+    "vol24": 185491.881414
+  },
+  {
+    "q": "Iran full airspace closure by December 15, 2026?",
+    "score": 2.2038004870463923,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.613,
+    "fair": 0.613,
+    "vol24": 231806.31504000004
+  },
+  {
+    "q": "Will One Nation win the third-most seats in the next Victorian state election?",
+    "score": 1.595719456696661,
     "tags": [
       "long-shot premium"
     ],
-    "price": 0.0475,
-    "fair": 0.0475,
-    "vol24": 54930.06465799999
+    "price": 0.0505,
+    "fair": 0.0505,
+    "vol24": 98163.98151299999
   },
   {
-    "q": "Trump declassifies new UFO files by December 15?",
-    "score": 3.542618283367208,
-    "tags": [
-      "asymmetric favourite"
-    ],
-    "price": 0.9245,
-    "fair": 0.9245000000000001,
-    "vol24": 72846.936044
-  },
-  {
-    "q": "Will Elon Musk post 360-379 tweets from December 4 to December 11, 2026?",
-    "score": 2.3988923284649566,
-    "tags": [
-      "asymmetric favourite"
-    ],
-    "price": 0.915,
-    "fair": 0.915,
-    "vol24": 77024.14436099998
-  },
-  {
-    "q": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
-    "score": 1.767829003892802,
+    "q": "Will FURIA Win the PGL Major Singapore 2026?",
+    "score": 1.3006644548990436,
     "tags": [
       "information move",
       "genuine disagreement"
     ],
-    "price": 0.455,
-    "fair": 0.455,
-    "vol24": 3034167.399677999
+    "price": 0.5,
+    "fair": 0.5,
+    "vol24": 241022.73567
   },
   {
-    "q": "Will Elon Musk post 380-399 tweets from December 4 to December 11, 2026?",
-    "score": 0.7652905638175859,
-    "tags": [
-      "information move",
-      "long-shot premium",
-      "trend divergence"
-    ],
-    "price": 0.0815,
-    "fair": 0.08149999999999999,
-    "vol24": 109995.780838
-  },
-  {
-    "q": "Will Vitality Win the PGL Major Singapore 2026?",
-    "score": 0.47636293933866175,
-    "tags": [
-      "trend divergence"
-    ],
-    "price": 0.235,
-    "fair": 0.235,
-    "vol24": 58025.903171
-  },
-  {
-    "q": "Government shutdown by December 12?",
-    "score": 0.41971940168887434,
-    "tags": [
-      "information move",
-      "long-shot premium"
-    ],
-    "price": 0.065,
-    "fair": 0.065,
-    "vol24": 134865.410378
-  },
-  {
-    "q": "Counter-Strike: THE ONE vs Vitality - Map 2 Winner",
-    "score": 0.40480761751656685,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.315,
-    "fair": 0.315,
-    "vol24": 368216.76775400003
-  },
-  {
-    "q": "Predict.fun FDV above $800M one day after launch?",
-    "score": 0.34094832245300577,
-    "tags": [
-      "genuine disagreement",
-      "trend divergence"
-    ],
-    "price": 0.54,
-    "fair": 0.54,
-    "vol24": 65070.09000999999
-  },
-  {
-    "q": "Predict.fun FDV above $600M one day after launch?",
-    "score": 0.31899510346406856,
-    "tags": [
-      "information move",
-      "wide spread"
-    ],
-    "price": 0.826,
-    "fair": 0.8260000000000001,
-    "vol24": 123224.066291
-  },
-  {
-    "q": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-    "score": 0.3182626894182999,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.4045,
-    "fair": 0.40449999999999997,
-    "vol24": 281216.935604
-  },
-  {
-    "q": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
-    "score": 0.2979937934277315,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.6,
-    "fair": 0.6,
-    "vol24": 317265.252398
-  },
-  {
-    "q": "Will the average Ornn B300 rental price in December 2026 be above $11.50?",
-    "score": 0.2753618239141558,
-    "tags": [
-      "information move",
-      "trend divergence"
-    ],
-    "price": 0.175,
-    "fair": 0.175,
-    "vol24": 111762.528656
-  },
-  {
-    "q": "Spurs vs. Celtics",
-    "score": 0.23059709690826485,
-    "tags": [
-      "information move",
-      "genuine disagreement"
-    ],
-    "price": 0.535,
-    "fair": 0.535,
-    "vol24": 118340.24447000003
-  },
-  {
-    "q": "Will David Lisnard win the 2027 French presidential election?",
-    "score": 0.2177659734108455,
-    "tags": [
-      "trend divergence"
-    ],
-    "price": 0.332,
-    "fair": 0.332,
-    "vol24": 762972.4254180002
-  },
-  {
-    "q": "Will Marine Le Pen win the 2027 French presidential election?",
-    "score": 0.1933400772819196,
-    "tags": [
-      "trend divergence"
-    ],
-    "price": 0.4155,
-    "fair": 0.4155,
-    "vol24": 189521.84583900002
-  },
-  {
-    "q": "Will THE ONE (1win) Win the PGL Major Singapore 2026?",
-    "score": 0.12088637916040387,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.038,
-    "fair": 0.038000000000000006,
-    "vol24": 84466.602902
-  },
-  {
-    "q": "Will the average Ornn H200 rental price in March 2027 be above $6.00?",
-    "score": 0.08635051285503795,
+    "q": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
+    "score": 1.186187636450219,
     "tags": [
       "genuine disagreement"
     ],
     "price": 0.555,
     "fair": 0.555,
-    "vol24": 56139.74959
+    "vol24": 83905.91161899999
   },
   {
     "q": "Predict.fun FDV above $1B one day after launch?",
-    "score": 0.07296846261925441,
+    "score": 0.9496473431938782,
     "tags": [
-      "wide spread"
+      "information move"
     ],
-    "price": 0.2375,
-    "fair": 0.2375,
-    "vol24": 101926.162512
+    "price": 0.1005,
+    "fair": 0.1005,
+    "vol24": 155190.86498600003
+  },
+  {
+    "q": "Counter-Strike: G2 Ares vs Prestige (BO3) - European Pro League Group D",
+    "score": 0.6428630513460843,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.695,
+    "fair": 0.695,
+    "vol24": 112476.80486700001
+  },
+  {
+    "q": "Will the price of Ethereum be above $1,500 on December 13?",
+    "score": 0.5459177686308139,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.16,
+    "fair": 0.16,
+    "vol24": 109455.34481200002
+  },
+  {
+    "q": "AI bubble burst in 2026?",
+    "score": 0.5341053346349621,
+    "tags": [
+      "genuine disagreement",
+      "trend divergence"
+    ],
+    "price": 0.5065,
+    "fair": 0.5065,
+    "vol24": 65158.195487
+  },
+  {
+    "q": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "score": 0.4917208802941175,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.27,
+    "fair": 0.27,
+    "vol24": 155514.528816
+  },
+  {
+    "q": "Predict.fun FDV above $600M one day after launch?",
+    "score": 0.4244193548208344,
+    "tags": [
+      "information move",
+      "asymmetric favourite"
+    ],
+    "price": 0.969,
+    "fair": 0.969,
+    "vol24": 111466.711363
+  },
+  {
+    "q": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+    "score": 0.3920049831539997,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.745,
+    "fair": 0.745,
+    "vol24": 245508.62241200003
+  },
+  {
+    "q": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+    "score": 0.37458210974355655,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.235,
+    "fair": 0.235,
+    "vol24": 141416.77792899997
+  },
+  {
+    "q": "Predict.fun FDV above $500M one day after launch?",
+    "score": 0.32495751674156104,
+    "tags": [
+      "asymmetric favourite"
+    ],
+    "price": 0.9795,
+    "fair": 0.9795,
+    "vol24": 90908.861517
+  },
+  {
+    "q": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+    "score": 0.30031518844456184,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.0975,
+    "fair": 0.0975,
+    "vol24": 93848.46661100003
+  },
+  {
+    "q": "Predict.fun FDV above $800M one day after launch?",
+    "score": 0.27036279528000956,
+    "tags": [
+      "information move",
+      "genuine disagreement"
+    ],
+    "price": 0.545,
+    "fair": 0.545,
+    "vol24": 104958.88372399998
+  },
+  {
+    "q": "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC (BO3) - CCT Europe Playoffs",
+    "score": 0.24900977114599707,
+    "tags": [
+      "genuine disagreement"
+    ],
+    "price": 0.515,
+    "fair": 0.515,
+    "vol24": 95541.24082800001
+  },
+  {
+    "q": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+    "score": 0.18722948836871187,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.3625,
+    "fair": 0.3625,
+    "vol24": 212230.96536
+  },
+  {
+    "q": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+    "score": 0.1823534975586971,
+    "tags": [
+      "information move",
+      "trend divergence"
+    ],
+    "price": 0.645,
+    "fair": 0.645,
+    "vol24": 103446.78185
+  },
+  {
+    "q": "Will FC Barcelona win on 2026-12-12?",
+    "score": 0.18015237397766024,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.845,
+    "fair": 0.845,
+    "vol24": 89988.177914
+  },
+  {
+    "q": "Levante UD vs. Deportivo Alav\u00e9s: O/U 2.5",
+    "score": 0.17474377249636802,
+    "tags": [
+      "genuine disagreement"
+    ],
+    "price": 0.535,
+    "fair": 0.535,
+    "vol24": 63892.068174000015
+  },
+  {
+    "q": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
+    "score": 0.1311977308094573,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.395,
+    "fair": 0.395,
+    "vol24": 64651.22311499999
+  },
+  {
+    "q": "Will THE ONE (1win) Win the PGL Major Singapore 2026?",
+    "score": 0.1236494593047581,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.0685,
+    "fair": 0.0685,
+    "vol24": 199186.71135100003
   }
 ]

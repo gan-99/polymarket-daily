@@ -1,74 +1,70 @@
-# Odds Shift — Signals (Fri 11 Dec 2026 10:43)
+# Odds Shift — Signals (Sat 12 Dec 2026 10:51)
 
-_55 markets · 50 non-sports · 19 carrying a signal · analytics, not advice_
+_51 markets · 43 non-sports · 23 carrying a signal · analytics, not advice_
 
 ## 🎯 Ranked signals
 
-### Will Trump meet with Mohammed bin Salman in 2026?
-price **4.8%** · fair value est. **4.8%** · spread 2.1% · 24h 90.6% · $55k · score 3.55
-- **long-shot premium** — priced 4.8% with $55k behind it — historically this band resolves less often than its price implies
-  https://polymarket.com/event/will-trump-meet-with-mohammed-bin-salman-in-2026
+### Iran full airspace closure by December 31?
+price **63.0%** · fair value est. **63.0%** · spread 2.0% · 24h 57.5% · $185k · score 2.52
+- **information move** — 57.5% move on $185k of volume — the market repriced on real money
+  https://polymarket.com/event/iran-full-airspace-closure-by-december-31-20260727170429885
 
-### Trump declassifies new UFO files by December 15?
-price **92.5%** · fair value est. **92.5%** · spread 1.9% · 24h 86.7% · $73k · score 3.54
-- **asymmetric favourite** — 92.5% — small remaining upside, large downside if the tail lands
-  https://polymarket.com/event/trump-declassifies-new-ufo-files-by-december-15-20261120
+### Iran full airspace closure by December 15, 2026?
+price **61.3%** · fair value est. **61.3%** · spread 4.4% · 24h 59.2% · $232k · score 2.20
+- **information move** — 59.2% move on $232k of volume — the market repriced on real money
+  https://polymarket.com/event/iran-full-airspace-closure-by-december-15-2026
 
-### Will Elon Musk post 360-379 tweets from December 4 to December 11, 2026?
-price **91.5%** · fair value est. **91.5%** · spread 1.0% · 24h 54.0% · $77k · score 2.40
-- **asymmetric favourite** — 91.5% — small remaining upside, large downside if the tail lands
-  https://polymarket.com/event/elon-musk-of-tweets-december-4-december-11-2026-360-379
+### Will One Nation win the third-most seats in the next Victorian state election?
+price **5.1%** · fair value est. **5.1%** · spread 1.7% · 24h 37.4% · $98k · score 1.60
+- **long-shot premium** — priced 5.1% with $98k behind it — historically this band resolves less often than its price implies
+  https://polymarket.com/event/will-one-nation-win-the-third-most-seats-in-the-next-victorian-state-election
 
-### Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs
-price **45.5%** · fair value est. **45.5%** · spread 1.0% · 24h 30.0% · $3.0M · score 1.77
-- **information move** — 30.0% move on $3.0M of volume — the market repriced on real money
-- **genuine disagreement** — 45.5% with $3.0M traded — two sides with conviction
-  https://polymarket.com/event/cs2-one6-vit-2026-12-11
+### Will FURIA Win the PGL Major Singapore 2026?
+price **50.0%** · fair value est. **50.0%** · spread 2.0% · 24h 29.0% · $241k · score 1.30
+- **information move** — 29.0% move on $241k of volume — the market repriced on real money
+- **genuine disagreement** — 50.0% with $241k traded — two sides with conviction
+  https://polymarket.com/event/will-furia-win-the-pgl-major-singapore-2026-1793811600000
 
-### Will Elon Musk post 380-399 tweets from December 4 to December 11, 2026?
-price **8.2%** · fair value est. **8.1%** · spread 1.1% · 24h 16.9% · $110k · score 0.77
-- **information move** — 16.9% move on $110k of volume — the market repriced on real money
-- **long-shot premium** — priced 8.2% with $110k behind it — historically this band resolves less often than its price implies
-- **trend divergence** — 24h moved down 16.9% against a up week — something changed
-  https://polymarket.com/event/elon-musk-of-tweets-december-4-december-11-2026-380-399
+### Will the average Ornn H200 rental price in December 2026 be above $6.00?
+price **55.5%** · fair value est. **55.5%** · spread 1.0% · 24h 26.5% · $84k · score 1.19
+- **genuine disagreement** — 55.5% with $84k traded — two sides with conviction
+  https://polymarket.com/event/h200-average-rental-price-in-december-2026-above-6pt00
 
-### Will Vitality Win the PGL Major Singapore 2026?
-price **23.5%** · fair value est. **23.5%** · spread 1.0% · 24h 11.0% · $58k · score 0.48
-- **trend divergence** — 24h moved down 11.0% against a up week — something changed
-  https://polymarket.com/event/will-vitality-win-the-pgl-major-singapore-2026-1793811600000
+### Predict.fun FDV above $1B one day after launch?
+price **10.1%** · fair value est. **10.1%** · spread 2.9% · 24h 23.6% · $155k · score 0.95
+- **information move** — 23.6% move on $155k of volume — the market repriced on real money
+  https://polymarket.com/event/predictfun-fdv-above-1b-one-day-after-launch
 
-### Government shutdown by December 12?
-price **6.5%** · fair value est. **6.5%** · spread 1.0% · 24h 9.0% · $135k · score 0.42
-- **information move** — 9.0% move on $135k of volume — the market repriced on real money
-- **long-shot premium** — priced 6.5% with $135k behind it — historically this band resolves less often than its price implies
-  https://polymarket.com/event/government-shutdown-by-december-12
+### Counter-Strike: G2 Ares vs Prestige (BO3) - European Pro League Group D
+price **69.5%** · fair value est. **69.5%** · spread 1.0% · 24h 14.0% · $112k · score 0.64
+- **information move** — 14.0% move on $112k of volume — the market repriced on real money
+  https://polymarket.com/event/cs2-g2a-pre-2026-12-12
 
-### Counter-Strike: THE ONE vs Vitality - Map 2 Winner
-price **31.5%** · fair value est. **31.5%** · spread 1.0% · 24h 8.0% · $368k · score 0.40
-- **information move** — 8.0% move on $368k of volume — the market repriced on real money
-  https://polymarket.com/event/cs2-one6-vit-2026-12-11-game2
+### Will the price of Ethereum be above $1,500 on December 13?
+price **16.0%** · fair value est. **16.0%** · spread 2.0% · 24h 13.0% · $109k · score 0.55
+- **information move** — 13.0% move on $109k of volume — the market repriced on real money
+  https://polymarket.com/event/ethereum-above-1500-on-december-13-2026
 
-### Predict.fun FDV above $800M one day after launch?
-price **54.0%** · fair value est. **54.0%** · spread 2.0% · 24h 8.5% · $65k · score 0.34
-- **genuine disagreement** — 54.0% with $65k traded — two sides with conviction
-- **trend divergence** — 24h moved up 8.5% against a down week — something changed
-  https://polymarket.com/event/predictfun-fdv-above-800m-one-day-after-launch
+### AI bubble burst in 2026?
+price **50.6%** · fair value est. **50.6%** · spread 3.7% · 24h 15.2% · $65k · score 0.53
+- **genuine disagreement** — 50.6% with $65k traded — two sides with conviction
+- **trend divergence** — 24h moved down 15.2% against a up week — something changed
+  https://polymarket.com/event/ai-industry-downturn-by-december-31-2026-857
 
-### Predict.fun FDV above $600M one day after launch?
-price **82.6%** · fair value est. **82.6%** · spread 5.4% · 24h 9.7% · $123k · score 0.32
-- **information move** — 9.7% move on $123k of volume — the market repriced on real money
-- **wide spread** — 5.4% bid-ask — price is a guess, not a level
-  https://polymarket.com/event/predictfun-fdv-above-600m-one-day-after-launch
+### Will Bitcoin dip to $40,000 by December 31, 2026?
+price **27.0%** · fair value est. **27.0%** · spread 0.4% · 24h 9.8% · $156k · score 0.49
+- **information move** — 9.8% move on $156k of volume — the market repriced on real money
+  https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959
 
 ## 📊 Crowd quality snapshot
 
-- **0–10%** band: 15 markets, $1.7M traded
-- **10–25%** band: 11 markets, $1.0M traded
-- **25–45%** band: 9 markets, $2.7M traded
-- **45–55%** band: 5 markets, $4.5M traded
-- **55–75%** band: 5 markets, $1.8M traded
-- **75–90%** band: 5 markets, $516k traded
-- **90–100%** band: 5 markets, $553k traded
+- **0–10%** band: 11 markets, $1.1M traded
+- **10–25%** band: 13 markets, $2.2M traded
+- **25–45%** band: 7 markets, $769k traded
+- **45–55%** band: 6 markets, $729k traded
+- **55–75%** band: 9 markets, $1.2M traded
+- **75–90%** band: 1 markets, $90k traded
+- **90–100%** band: 4 markets, $504k traded
 
 <!-- Gan: signals above, voice below. -->
 
