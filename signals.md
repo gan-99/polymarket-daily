@@ -1,70 +1,71 @@
-# Odds Shift — Signals (Sat 12 Dec 2026 10:51)
+# Odds Shift — Signals (Sun 13 Dec 2026 08:56)
 
-_51 markets · 43 non-sports · 23 carrying a signal · analytics, not advice_
+_58 markets · 50 non-sports · 16 carrying a signal · analytics, not advice_
 
 ## 🎯 Ranked signals
 
+### KK Crvena Zvezda vs. Borac
+price **51.5%** · fair value est. **51.5%** · spread 1.0% · 24h 43.0% · $56k · score 1.86
+- **genuine disagreement** — 51.5% with $56k traded — two sides with conviction
+  https://polymarket.com/event/bkaba-kk3-bor-2026-12-13
+
 ### Iran full airspace closure by December 31?
-price **63.0%** · fair value est. **63.0%** · spread 2.0% · 24h 57.5% · $185k · score 2.52
-- **information move** — 57.5% move on $185k of volume — the market repriced on real money
+price **30.0%** · fair value est. **30.0%** · spread 2.0% · 24h 38.5% · $167k · score 1.68
+- **information move** — 38.5% move on $167k of volume — the market repriced on real money
+- **trend divergence** — 24h moved down 38.5% against a up week — something changed
   https://polymarket.com/event/iran-full-airspace-closure-by-december-31-20260727170429885
 
 ### Iran full airspace closure by December 15, 2026?
-price **61.3%** · fair value est. **61.3%** · spread 4.4% · 24h 59.2% · $232k · score 2.20
-- **information move** — 59.2% move on $232k of volume — the market repriced on real money
+price **29.9%** · fair value est. **29.9%** · spread 1.7% · 24h 34.2% · $384k · score 1.63
+- **information move** — 34.2% move on $384k of volume — the market repriced on real money
+- **trend divergence** — 24h moved down 34.2% against a up week — something changed
   https://polymarket.com/event/iran-full-airspace-closure-by-december-15-2026
 
-### Will One Nation win the third-most seats in the next Victorian state election?
-price **5.1%** · fair value est. **5.1%** · spread 1.7% · 24h 37.4% · $98k · score 1.60
-- **long-shot premium** — priced 5.1% with $98k behind it — historically this band resolves less often than its price implies
-  https://polymarket.com/event/will-one-nation-win-the-third-most-seats-in-the-next-victorian-state-election
+### Will Bitcoin dip to $46,000 December 7-13?
+price **7.5%** · fair value est. **7.5%** · spread 1.0% · 24h 20.5% · $86k · score 0.92
+- **long-shot premium** — priced 7.5% with $86k behind it — historically this band resolves less often than its price implies
+  https://polymarket.com/event/will-bitcoin-dip-to-46k-december-7-13-2026-from-december-11
+
+### Will the average Ornn H100 rental price in January 2027 be above $3.00?
+price **48.5%** · fair value est. **48.5%** · spread 1.0% · 24h 14.0% · $94k · score 0.63
+- **genuine disagreement** — 48.5% with $94k traded — two sides with conviction
+  https://polymarket.com/event/h100-average-rental-price-in-january-2027-above-3pt00
+
+### Clippers vs. Spurs
+price **30.5%** · fair value est. **30.5%** · spread 1.0% · 24h 11.0% · $111k · score 0.50
+- **information move** — 11.0% move on $111k of volume — the market repriced on real money
+  https://polymarket.com/event/nba-lac-sas-2026-12-13
 
 ### Will FURIA Win the PGL Major Singapore 2026?
-price **50.0%** · fair value est. **50.0%** · spread 2.0% · 24h 29.0% · $241k · score 1.30
-- **information move** — 29.0% move on $241k of volume — the market repriced on real money
-- **genuine disagreement** — 50.0% with $241k traded — two sides with conviction
+price **60.5%** · fair value est. **60.5%** · spread 1.0% · 24h 6.0% · $155k · score 0.28
+- **information move** — 6.0% move on $155k of volume — the market repriced on real money
   https://polymarket.com/event/will-furia-win-the-pgl-major-singapore-2026-1793811600000
 
 ### Will the average Ornn H200 rental price in December 2026 be above $6.00?
-price **55.5%** · fair value est. **55.5%** · spread 1.0% · 24h 26.5% · $84k · score 1.19
-- **genuine disagreement** — 55.5% with $84k traded — two sides with conviction
+price **52.5%** · fair value est. **52.5%** · spread 1.0% · 24h 5.5% · $55k · score 0.24
+- **genuine disagreement** — 52.5% with $55k traded — two sides with conviction
   https://polymarket.com/event/h200-average-rental-price-in-december-2026-above-6pt00
 
-### Predict.fun FDV above $1B one day after launch?
-price **10.1%** · fair value est. **10.1%** · spread 2.9% · 24h 23.6% · $155k · score 0.95
-- **information move** — 23.6% move on $155k of volume — the market repriced on real money
-  https://polymarket.com/event/predictfun-fdv-above-1b-one-day-after-launch
-
-### Counter-Strike: G2 Ares vs Prestige (BO3) - European Pro League Group D
-price **69.5%** · fair value est. **69.5%** · spread 1.0% · 24h 14.0% · $112k · score 0.64
-- **information move** — 14.0% move on $112k of volume — the market repriced on real money
-  https://polymarket.com/event/cs2-g2a-pre-2026-12-12
-
-### Will the price of Ethereum be above $1,500 on December 13?
-price **16.0%** · fair value est. **16.0%** · spread 2.0% · 24h 13.0% · $109k · score 0.55
-- **information move** — 13.0% move on $109k of volume — the market repriced on real money
-  https://polymarket.com/event/ethereum-above-1500-on-december-13-2026
-
 ### AI bubble burst in 2026?
-price **50.6%** · fair value est. **50.6%** · spread 3.7% · 24h 15.2% · $65k · score 0.53
-- **genuine disagreement** — 50.6% with $65k traded — two sides with conviction
-- **trend divergence** — 24h moved down 15.2% against a up week — something changed
+price **49.6%** · fair value est. **49.6%** · spread 1.6% · 24h 5.3% · $70k · score 0.22
+- **genuine disagreement** — 49.6% with $70k traded — two sides with conviction
   https://polymarket.com/event/ai-industry-downturn-by-december-31-2026-857
 
-### Will Bitcoin dip to $40,000 by December 31, 2026?
-price **27.0%** · fair value est. **27.0%** · spread 0.4% · 24h 9.8% · $156k · score 0.49
-- **information move** — 9.8% move on $156k of volume — the market repriced on real money
-  https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959
+### Will the U.S. invade Cuba in 2026?
+price **5.3%** · fair value est. **5.3%** · spread 0.3% · 24h 4.6% · $62k · score 0.21
+- **long-shot premium** — priced 5.3% with $62k behind it — historically this band resolves less often than its price implies
+- **trend divergence** — 24h moved down 4.6% against a up week — something changed
+  https://polymarket.com/event/will-the-us-invade-cuba-in-2026
 
 ## 📊 Crowd quality snapshot
 
-- **0–10%** band: 11 markets, $1.1M traded
-- **10–25%** band: 13 markets, $2.2M traded
-- **25–45%** band: 7 markets, $769k traded
-- **45–55%** band: 6 markets, $729k traded
-- **55–75%** band: 9 markets, $1.2M traded
-- **75–90%** band: 1 markets, $90k traded
-- **90–100%** band: 4 markets, $504k traded
+- **0–10%** band: 13 markets, $1.2M traded
+- **10–25%** band: 7 markets, $574k traded
+- **25–45%** band: 14 markets, $2.2M traded
+- **45–55%** band: 7 markets, $514k traded
+- **55–75%** band: 7 markets, $655k traded
+- **75–90%** band: 4 markets, $5.1M traded
+- **90–100%** band: 6 markets, $416k traded
 
 <!-- Gan: signals above, voice below. -->
 
