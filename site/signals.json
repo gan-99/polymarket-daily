@@ -1,166 +1,175 @@
 [
   {
-    "q": "KK Crvena Zvezda vs. Borac",
-    "score": 1.85674504862357,
-    "tags": [
-      "genuine disagreement"
-    ],
-    "price": 0.515,
-    "fair": 0.515,
-    "vol24": 56208.91325600001
-  },
-  {
-    "q": "Iran full airspace closure by December 31?",
-    "score": 1.6753276186482562,
+    "q": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+    "score": 0.5874461009118702,
     "tags": [
       "information move",
+      "genuine disagreement"
+    ],
+    "price": 0.529,
+    "fair": 0.529,
+    "vol24": 278368.98029200005
+  },
+  {
+    "q": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+    "score": 0.5728061281263584,
+    "tags": [
+      "information move",
+      "genuine disagreement"
+    ],
+    "price": 0.475,
+    "fair": 0.475,
+    "vol24": 178123.16486100003
+  },
+  {
+    "q": "US x Iran effective ceasefire continues through December 15, 2026?",
+    "score": 0.41523743860433204,
+    "tags": [
       "trend divergence"
     ],
-    "price": 0.3,
-    "fair": 0.3,
-    "vol24": 166647.101265
+    "price": 0.76,
+    "fair": 0.76,
+    "vol24": 55662.527755999996
   },
   {
     "q": "Iran full airspace closure by December 15, 2026?",
-    "score": 1.632284742441852,
+    "score": 0.304750020446208,
     "tags": [
-      "information move",
       "trend divergence"
     ],
-    "price": 0.2995,
-    "fair": 0.2995,
-    "vol24": 383822.89970500005
+    "price": 0.2265,
+    "fair": 0.22649999999999998,
+    "vol24": 98619.699138
   },
   {
-    "q": "Will Bitcoin dip to $46,000 December 7-13?",
-    "score": 0.9199614192240136,
+    "q": "Will the average Ornn B300 rental price in December 2026 be above $11.50?",
+    "score": 0.300718673169722,
     "tags": [
       "long-shot premium"
     ],
-    "price": 0.075,
-    "fair": 0.07500000000000001,
-    "vol24": 86372.068179
+    "price": 0.055,
+    "fair": 0.055,
+    "vol24": 53158.287304
   },
   {
-    "q": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
-    "score": 0.6329934675598708,
+    "q": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
+    "score": 0.2938124133835923,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.695,
+    "fair": 0.695,
+    "vol24": 41403.944831
+  },
+  {
+    "q": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "score": 0.21563835057947434,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.29,
+    "fair": 0.29000000000000004,
+    "vol24": 38011.774545
+  },
+  {
+    "q": "O/U 0.5 Rounds",
+    "score": 0.1732635947835714,
+    "tags": [
+      "wide spread"
+    ],
+    "price": 0.8795,
+    "fair": 0.8795,
+    "vol24": 32883.304256
+  },
+  {
+    "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+    "score": 0.1298904237967213,
+    "tags": [
+      "asymmetric favourite"
+    ],
+    "price": 0.953,
+    "fair": 0.953,
+    "vol24": 66756.713799
+  },
+  {
+    "q": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
+    "score": 0.12847393308335794,
+    "tags": [
+      "genuine disagreement",
+      "trend divergence"
+    ],
+    "price": 0.455,
+    "fair": 0.455,
+    "vol24": 51369.155425
+  },
+  {
+    "q": "US x Iran Effective Ceasefire by November 30?",
+    "score": 0.12606596734864073,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.8645,
+    "fair": 0.8645,
+    "vol24": 32355.802083000002
+  },
+  {
+    "q": "Will You Can See Everything win Best Picture at the 99th Academy Awards?",
+    "score": 0.12594513326373624,
+    "tags": [
+      "genuine disagreement"
+    ],
+    "price": 0.467,
+    "fair": 0.46699999999999997,
+    "vol24": 59871.748165
+  },
+  {
+    "q": "Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
+    "score": 0.11675547608704837,
+    "tags": [
+      "asymmetric favourite"
+    ],
+    "price": 0.934,
+    "fair": 0.934,
+    "vol24": 143448.88150699998
+  },
+  {
+    "q": "Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?",
+    "score": 0.11518644928349116,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.062,
+    "fair": 0.062,
+    "vol24": 219008.34614599997
+  },
+  {
+    "q": "Iran full airspace closure by December 31?",
+    "score": 0.09397748119667126,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.275,
+    "fair": 0.275,
+    "vol24": 49987.955201000004
+  },
+  {
+    "q": "Israel x Iran ceasefire continues through December 31?",
+    "score": 0.09347080505162057,
+    "tags": [
+      "asymmetric favourite"
+    ],
+    "price": 0.905,
+    "fair": 0.905,
+    "vol24": 138321.96124899999
+  },
+  {
+    "q": "Spread: Jaguars (-6.5)",
+    "score": 0.08783194055553116,
     "tags": [
       "genuine disagreement"
     ],
     "price": 0.485,
     "fair": 0.485,
-    "vol24": 94083.937827
-  },
-  {
-    "q": "Clippers vs. Spurs",
-    "score": 0.5046588424738044,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.305,
-    "fair": 0.305,
-    "vol24": 111322.90313
-  },
-  {
-    "q": "Will FURIA Win the PGL Major Singapore 2026?",
-    "score": 0.2830812605265799,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.605,
-    "fair": 0.605,
-    "vol24": 154817.59065
-  },
-  {
-    "q": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
-    "score": 0.23713988630560365,
-    "tags": [
-      "genuine disagreement"
-    ],
-    "price": 0.525,
-    "fair": 0.525,
-    "vol24": 55308.24448400001
-  },
-  {
-    "q": "AI bubble burst in 2026?",
-    "score": 0.22131293039701433,
-    "tags": [
-      "genuine disagreement"
-    ],
-    "price": 0.496,
-    "fair": 0.496,
-    "vol24": 69794.942265
-  },
-  {
-    "q": "Will the U.S. invade Cuba in 2026?",
-    "score": 0.2140551006330867,
-    "tags": [
-      "long-shot premium",
-      "trend divergence"
-    ],
-    "price": 0.0535,
-    "fair": 0.0535,
-    "vol24": 62082.030101
-  },
-  {
-    "q": "Kk Cacak 94 vs. OKK Beograd",
-    "score": 0.2099909302039624,
-    "tags": [
-      "information move",
-      "genuine disagreement"
-    ],
-    "price": 0.515,
-    "fair": 0.515,
-    "vol24": 135865.262032
-  },
-  {
-    "q": "Will David Lisnard win the 2027 French presidential election?",
-    "score": 0.200385205542838,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.3565,
-    "fair": 0.3565,
-    "vol24": 114742.063268
-  },
-  {
-    "q": "Will SSC Napoli win on 2026-12-13?",
-    "score": 0.1787552528676017,
-    "tags": [
-      "genuine disagreement"
-    ],
-    "price": 0.445,
-    "fair": 0.445,
-    "vol24": 82369.07356600002
-  },
-  {
-    "q": "Will the average Ornn B200 rental price in January 2027 be above $8.50?",
-    "score": 0.12641180655368897,
-    "tags": [
-      "trend divergence"
-    ],
-    "price": 0.565,
-    "fair": 0.565,
-    "vol24": 43160.802547
-  },
-  {
-    "q": "Will AS Roma win on 2026-12-13?",
-    "score": 0.08700275183548635,
-    "tags": [
-      "genuine disagreement"
-    ],
-    "price": 0.445,
-    "fair": 0.445,
-    "vol24": 60973.935691999985
-  },
-  {
-    "q": "US x Iran Effective Ceasefire by November 30?",
-    "score": 0.06793010865709581,
-    "tags": [
-      "wide spread"
-    ],
-    "price": 0.886,
-    "fair": 0.8859999999999999,
-    "vol24": 74511.388162
+    "vol24": 67725.20339599998
   }
 ]
