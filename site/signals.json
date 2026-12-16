@@ -1,237 +1,175 @@
 [
   {
-    "q": "Will the price of Bitcoin be above $46,000 on December 15?",
-    "score": 2.8887127678277316,
+    "q": "Will OpenAI have the best AI model at the end of December 2026?",
+    "score": 3.4092622613883306,
     "tags": [
-      "information move",
+      "information move"
+    ],
+    "price": 0.6715,
+    "fair": 0.6715,
+    "vol24": 224376.260217
+  },
+  {
+    "q": "Will Google have the best AI model at the end of December 2026?",
+    "score": 3.285069211934583,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.13,
+    "fair": 0.13,
+    "vol24": 166455.998269
+  },
+  {
+    "q": "Will 4 Jensen Huang affairs be reported by December 31?",
+    "score": 3.011283747418994,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.325,
+    "fair": 0.325,
+    "vol24": 243239.546781
+  },
+  {
+    "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+    "score": 1.1762483416555658,
+    "tags": [
+      "genuine disagreement"
+    ],
+    "price": 0.532,
+    "fair": 0.532,
+    "vol24": 50697.29646
+  },
+  {
+    "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+    "score": 1.0463418938012607,
+    "tags": [
+      "genuine disagreement"
+    ],
+    "price": 0.4615,
+    "fair": 0.4615,
+    "vol24": 62584.521662
+  },
+  {
+    "q": "Big Bash League: Sydney Thunder vs Adelaide Strikers",
+    "score": 0.8977150999683153,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.255,
+    "fair": 0.255,
+    "vol24": 157505.306393
+  },
+  {
+    "q": "Will the price of Bitcoin be above $46,000 on December 16?",
+    "score": 0.8663248282152805,
+    "tags": [
       "long-shot premium"
     ],
-    "price": 0.09,
-    "fair": 0.09,
-    "vol24": 136611.162179
+    "price": 0.07,
+    "fair": 0.07,
+    "vol24": 53137.360878
+  },
+  {
+    "q": "Will Variational launch a token by December 31, 2026?",
+    "score": 0.6864137884976813,
+    "tags": [
+      "information move",
+      "genuine disagreement"
+    ],
+    "price": 0.487,
+    "fair": 0.487,
+    "vol24": 114230.481675
   },
   {
     "q": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-    "score": 1.6091286622257561,
+    "score": 0.5024917985479288,
     "tags": [
-      "information move"
-    ],
-    "price": 0.112,
-    "fair": 0.112,
-    "vol24": 436760.949119
-  },
-  {
-    "q": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
-    "score": 1.3699568586988273,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.89,
-    "fair": 0.89,
-    "vol24": 301874.199283
-  },
-  {
-    "q": "Will Bitcoin dip to $42,500 in December?",
-    "score": 1.1566962922138249,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.6915,
-    "fair": 0.6915,
-    "vol24": 146800.985345
-  },
-  {
-    "q": "Guanzate: Oleksii Krutykh vs Daniel Rincon",
-    "score": 0.9692194059983937,
-    "tags": [
+      "information move",
       "long-shot premium"
     ],
-    "price": 0.055,
-    "fair": 0.055,
-    "vol24": 70160.203494
-  },
-  {
-    "q": "Will Al Qadisiyah Saudi Club win on 2026-12-15?",
-    "score": 0.9672799526826027,
-    "tags": [
-      "asymmetric favourite"
-    ],
-    "price": 0.935,
-    "fair": 0.935,
-    "vol24": 68610.950151
-  },
-  {
-    "q": "Iran full airspace closure by December 31?",
-    "score": 0.9321444927667287,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.0455,
-    "fair": 0.0455,
-    "vol24": 92980.921957
+    "price": 0.052,
+    "fair": 0.052000000000000005,
+    "vol24": 408867.390891
   },
   {
     "q": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-    "score": 0.7933303397628092,
+    "score": 0.5017581372720303,
     "tags": [
       "information move"
     ],
-    "price": 0.4335,
-    "fair": 0.4335,
-    "vol24": 202167.022643
+    "price": 0.564,
+    "fair": 0.5640000000000001,
+    "vol24": 317328.568113
   },
   {
-    "q": "Limoges: Alice Tubello vs Jil Teichmann",
-    "score": 0.6300020544541659,
+    "q": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
+    "score": 0.47745447368924665,
     "tags": [
-      "information move",
       "genuine disagreement"
     ],
-    "price": 0.485,
-    "fair": 0.485,
-    "vol24": 349958.73516
+    "price": 0.545,
+    "fair": 0.545,
+    "vol24": 59502.804877
   },
   {
-    "q": "Will the price of Bitcoin be above $44,000 on December 15?",
-    "score": 0.3337743954521369,
+    "q": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+    "score": 0.46853692391854623,
     "tags": [
-      "information move"
-    ],
-    "price": 0.8805,
-    "fair": 0.8805000000000001,
-    "vol24": 108975.126469
-  },
-  {
-    "q": "Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?",
-    "score": 0.29394940572124223,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.136,
-    "fair": 0.136,
-    "vol24": 128224.168885
-  },
-  {
-    "q": "Will Bitcoin dip to $35,000 in December?",
-    "score": 0.27116646711509984,
-    "tags": [
-      "trend divergence"
-    ],
-    "price": 0.165,
-    "fair": 0.165,
-    "vol24": 93622.577129
-  },
-  {
-    "q": "Will the price of Bitcoin be above $42,000 on December 16?",
-    "score": 0.2575219100039933,
-    "tags": [
+      "information move",
       "asymmetric favourite"
     ],
-    "price": 0.9105,
-    "fair": 0.9105000000000001,
-    "vol24": 58949.547245
+    "price": 0.944,
+    "fair": 0.944,
+    "vol24": 382442.781859
   },
   {
-    "q": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-    "score": 0.24164169411820835,
-    "tags": [
-      "information move",
-      "trend divergence"
-    ],
-    "price": 0.1505,
-    "fair": 0.1505,
-    "vol24": 150672.300824
-  },
-  {
-    "q": "Nuggets vs. Trail Blazers",
-    "score": 0.22041227049069542,
-    "tags": [
-      "genuine disagreement"
-    ],
-    "price": 0.545,
-    "fair": 0.545,
-    "vol24": 70642.132834
-  },
-  {
-    "q": "Will the average Ornn B300 rental price in January 2027 be above $12.00?",
-    "score": 0.18518672938300235,
+    "q": "Will 7 or more Jensen Huang affairs be reported by December 31?",
+    "score": 0.40950342393006856,
     "tags": [
       "information move"
     ],
-    "price": 0.165,
-    "fair": 0.165,
-    "vol24": 123774.60507
+    "price": 0.129,
+    "fair": 0.129,
+    "vol24": 105719.608692
   },
   {
-    "q": "Spread: Tulsa (-4.5)",
-    "score": 0.18494478590933136,
-    "tags": [
-      "genuine disagreement",
-      "trend divergence"
-    ],
-    "price": 0.49,
-    "fair": 0.49,
-    "vol24": 85478.300111
-  },
-  {
-    "q": "Will the average Ornn H100 rental price in March 2027 be above $2.80?",
-    "score": 0.17677469199592996,
-    "tags": [
-      "genuine disagreement"
-    ],
-    "price": 0.525,
-    "fair": 0.525,
-    "vol24": 72660.444928
-  },
-  {
-    "q": "Will Bitcoin dip to $32,500 in December?",
-    "score": 0.13014549214466817,
-    "tags": [
-      "long-shot premium",
-      "trend divergence"
-    ],
-    "price": 0.095,
-    "fair": 0.095,
-    "vol24": 59155.351205
-  },
-  {
-    "q": "Will Bitcoin dip to $36,000 December 14-20?",
-    "score": 0.12852652603160145,
+    "q": "Will Bitcoin reach $50,000 December 14-20?",
+    "score": 0.3905036786131121,
     "tags": [
       "long-shot premium"
     ],
-    "price": 0.0685,
-    "fair": 0.0685,
-    "vol24": 83072.7055
+    "price": 0.075,
+    "fair": 0.07500000000000001,
+    "vol24": 59267.336589
   },
   {
-    "q": "Counter-Strike: Monte vs Infinite (BO1) - DraculaN Group H",
-    "score": 0.08712749963236686,
+    "q": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+    "score": 0.296132693360211,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.315,
+    "fair": 0.315,
+    "vol24": 45030.22411
+  },
+  {
+    "q": "Will The Odyssey win Best Picture at the 99th Academy Awards?",
+    "score": 0.1896086559808482,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.415,
+    "fair": 0.415,
+    "vol24": 43138.81291
+  },
+  {
+    "q": "Counter-Strike: WBT Academy vs ASTRAL (BO1) - Roman Imperium Cup Group A",
+    "score": 0.10744532386757896,
     "tags": [
       "genuine disagreement"
     ],
     "price": 0.545,
     "fair": 0.545,
-    "vol24": 61944.887544
-  },
-  {
-    "q": "Will Bitcoin reach $57,500 in December?",
-    "score": 0.08622171268209979,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.085,
-    "fair": 0.08499999999999999,
-    "vol24": 55231.435939
-  },
-  {
-    "q": "Will OpenAI's IPO valuation be between $1.25T and $1.5T?",
-    "score": 0.05665420299996023,
-    "tags": [
-      "wide spread"
-    ],
-    "price": 0.2265,
-    "fair": 0.2265,
-    "vol24": 53779.638067
+    "vol24": 53405.516331
   }
 ]

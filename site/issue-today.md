@@ -1,85 +1,88 @@
-# Odds Shift — Tue 15 Dec 2026
+# Odds Shift — Wed 16 Dec 2026
 
-_36 markets screened · 27 non-sports · 15:10 local_
+_32 markets screened · 27 non-sports · 09:22 local_
 
 ## 🔍 Insights of the day
 
-- **Biggest non-sports swing:** Will the price of Bitcoin be above $46,000 on December 15? moved ▼ 67.5% in 24h (now Yes 9.0%, $137k traded).
-- **Where the money is:** Will there be no change in Fed interest rates after the January 2027 meeting? — $508k in a day (Business & Markets), priced 18.5%.
-- **Genuine coin flip:** Will Bitcoin dip to $40,000 by December 31, 2026? at 43.4% with $202k behind it — nobody knows.
-- **Long shot with believers:** Will Avengers: Doomsday be the top grossing movie of 2026? priced 11.2% ($437k wagered).
-- **Busiest category:** Other (12 markets). Sports excluded from all of the above — 9 sports markets were screened and sit at the bottom.
+- **Biggest non-sports swing:** Will OpenAI have the best AI model at the end of December 2026? moved ▲ 64.3% in 24h (now Yes 67.2%, $224k traded).
+- **Where the money is:** Will there be no change in Fed interest rates after the January 2027 meeting? — $557k in a day (Business & Markets), priced 21.5%.
+- **Genuine coin flip:** Will Bitcoin dip to $40,000 by December 31, 2026? at 56.4% with $317k behind it — nobody knows.
+- **Long shot with believers:** Will Avengers: Doomsday be the top grossing movie of 2026? priced 5.2% ($409k wagered).
+- **Busiest category:** Other (15 markets). Sports excluded from all of the above — 5 sports markets were screened and sit at the bottom.
 
 <!-- Gan: facts above, humour here. The voice is yours. -->
 
 ## 💰 Where the money is (sports excluded)
 
-- **Will there be no change in Fed interest rates after the January 2027 meeting?** — Yes 18.5% · $508k traded · resolves 2027-01-28
+- **Will there be no change in Fed interest rates after the January 2027 meeting?** — Yes 21.5% · $557k traded · resolves 2027-01-28
   https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505
-- **Will Avengers: Doomsday be the top grossing movie of 2026?** — Yes 11.2% · $437k traded · resolves 2027-01-08
+- **Will Avengers: Doomsday be the top grossing movie of 2026?** — Yes 5.2% · $409k traded · resolves 2027-01-08
   https://polymarket.com/event/will-avengers-doomsday-be-the-top-grossing-movie-of-2026
-- **Will Jean-Luc Mélenchon win the 2027 French presidential election?** — Yes 10.5% · $302k traded · resolves 2027-04-19
-  https://polymarket.com/event/will-jean-luc-mlenchon-win-the-2027-french-presidential-election
-- **Will Bitcoin dip to $40,000 by December 31, 2026?** — Yes 43.4% · $202k traded · resolves 2027-01-01
+- **Will David Lisnard win the 2027 French presidential election?** — Yes 35.9% · $361k traded · resolves 2027-04-19
+  https://polymarket.com/event/will-david-lisnard-win-the-2027-french-presidential-election
+- **Will Bitcoin dip to $40,000 by December 31, 2026?** — Yes 56.4% · $317k traded · resolves 2027-01-01
   https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959
-- **Will Bitcoin dip to $42,500 in December?** — Yes 69.2% · $147k traded · resolves 2027-01-01
-  https://polymarket.com/event/will-bitcoin-dip-to-42pt5k-in-december-2026-from-december-5
+- **Will 4 Jensen Huang affairs be reported by December 31?** — Yes 32.5% · $243k traded · resolves 2027-01-01
+  https://polymarket.com/event/will-4-jensen-huang-affairs-be-reported-by-december-31
 
 ## 📈 Politics & Elections
 
-- **Will Pete Buttigieg win the 2028 US Presidential Election?** — Yes 5.9% (▲ 1.0% in 24h) · $74k traded · resolves 2028-11-08
-  https://polymarket.com/event/will-pete-buttigieg-win-the-2028-us-presidential-election
+- **Will David Lisnard advance to the second round of the next French presidential election?** — Yes 44.1% (▼ 9.3% in 24h) · $46k traded · resolves 2027-04-19
+  https://polymarket.com/event/will-david-lisnard-advance-to-the-second-round-of-the-next-french-presidential-election
+- **Will David Lisnard win the 2027 French presidential election?** — Yes 35.9% (▲ 0.3% in 24h) · $361k traded · resolves 2027-04-19
+  https://polymarket.com/event/will-david-lisnard-win-the-2027-french-presidential-election
 
 ## 📈 Crypto
 
-- **Will the price of Bitcoin be above $46,000 on December 15?** — Yes 9.0% (▼ 67.5% in 24h) · $137k traded · resolves 2026-12-15
-  https://polymarket.com/event/bitcoin-above-46k-on-december-15-2026
-- **Will Bitcoin dip to $42,500 in December?** — Yes 69.2% (▲ 24.9% in 24h) · $147k traded · resolves 2027-01-01
-  https://polymarket.com/event/will-bitcoin-dip-to-42pt5k-in-december-2026-from-december-5
-- **Will Bitcoin dip to $40,000 by December 31, 2026?** — Yes 43.4% (▲ 15.7% in 24h) · $202k traded · resolves 2027-01-01
+- **Will Bitcoin dip to $40,000 by December 31, 2026?** — Yes 56.4% (▲ 9.8% in 24h) · $317k traded · resolves 2027-01-01
   https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959
-- **Will the price of Bitcoin be above $42,000 on December 16?** — Yes 91.0% (▼ 6.1% in 24h) · $59k traded · resolves 2026-12-16
+- **Will Bitcoin dip to $40,000 December 14-20?** — Yes 32.5% (▲ 3.0% in 24h) · $71k traded · resolves 2026-12-21
+  https://polymarket.com/event/will-bitcoin-dip-to-40k-december-14-20-2026
+- **Will the price of Bitcoin be above $42,000 on December 16?** — Yes 83.8% (▼ 2.5% in 24h) · $60k traded · resolves 2026-12-16
   https://polymarket.com/event/bitcoin-above-42k-on-december-16-2026
-- **Will Bitcoin dip to $36,000 December 14-20?** — Yes 6.9% (▲ 2.9% in 24h) · $83k traded · resolves 2026-12-21
-  https://polymarket.com/event/will-bitcoin-dip-to-36k-december-14-20-2026
+- **Will Bitcoin dip to $35,000 in December?** — Yes 21.5% (▲ 2.0% in 24h) · $76k traded · resolves 2027-01-01
+  https://polymarket.com/event/will-bitcoin-dip-to-35k-in-december-2026
 
 ## 📈 Tech & AI
 
-- **Will Anthropic announce a Millennium Prize solution by December 31, 2026?** — Yes 66.2% (▲ 40.2% in 24h) · $90k traded · resolves 2027-01-01
-  https://polymarket.com/event/will-anthropic-announce-a-millennium-prize-solution-by-december-31-2026
-- **AI bubble burst in 2026?** — Yes 77.6% (▲ 29.9% in 24h) · $77k traded · resolves 2027-01-01
-  https://polymarket.com/event/ai-industry-downturn-by-december-31-2026-857
-- **Will OpenAI's IPO valuation be between $1.25T and $1.5T?** — Yes 22.7% (▲ 2.0% in 24h) · $54k traded · resolves 2028-01-01
-  https://polymarket.com/event/will-openais-ipo-valuation-be-between-1pt25t-and-1pt5t
+- **Will OpenAI have the best AI model at the end of December 2026?** — Yes 67.2% (▲ 64.3% in 24h) · $224k traded · resolves 2027-01-01
+  https://polymarket.com/event/will-openai-have-the-best-ai-model-at-the-end-of-december-2026
+
+## 📈 Science & Space
+
+- **Will Variational launch a token by December 31, 2026?** — Yes 48.7% (▼ 17.1% in 24h) · $114k traded · resolves 2027-01-01
+  https://polymarket.com/event/will-variational-launch-a-token-by-december-31-2026-577-621
 
 ## 📈 Business & Markets
 
-- **Will there be no change in Fed interest rates after the January 2027 meeting?** — Yes 18.5% (▲ 1.0% in 24h) · $508k traded · resolves 2027-01-28
-  https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505
+- **Will no Fed rate cuts happen in 2027?** — Yes 62.5% (▲ 7.0% in 24h) · $56k traded · resolves 2028-01-01
+  https://polymarket.com/event/will-no-fed-rate-cuts-happen-in-2027
 
 ## 📈 Culture & Entertainment
 
-- **Will Avengers: Doomsday be the top grossing movie of 2026?** — Yes 11.2% (▼ 29.1% in 24h) · $437k traded · resolves 2027-01-08
+- **Will "Avengers: Doomsday" Opening Weekend Box Office be less than 400m?** — Yes 46.2% (▲ 29.4% in 24h) · $63k traded · resolves 2026-12-20
+  https://polymarket.com/event/will-avengers-doomsday-opening-weekend-box-office-be-less-than-400m-higher-brackets
+- **Will Avengers: Doomsday be the top grossing movie of 2026?** — Yes 5.2% (▼ 9.8% in 24h) · $409k traded · resolves 2027-01-08
   https://polymarket.com/event/will-avengers-doomsday-be-the-top-grossing-movie-of-2026
 
 ## 🎲 Other movers
 
-- **Will Elon Musk post 280-299 tweets from December 8 to December 15, 2026?** — Yes 84.0% (▲ 55.0% in 24h) · $83k traded · resolves 2026-12-15
-  https://polymarket.com/event/elon-musk-of-tweets-december-8-december-15-2026-280-299
-- **Will Al Qadisiyah Saudi Club win on 2026-12-15?** — Yes 93.5% (▲ 22.0% in 24h) · $69k traded · resolves 2026-12-15
-  https://polymarket.com/event/spl-haz-qad-2026-12-15-qad
-- **Will the average Ornn B300 rental price in December 2026 be above $11.00?** — Yes 14.5% (▼ 9.5% in 24h) · $79k traded · resolves 2027-01-01
-  https://polymarket.com/event/b300-average-rental-price-in-december-2026-above-11pt00
+- **Will 4 Jensen Huang affairs be reported by December 31?** — Yes 32.5% (▼ 61.5% in 24h) · $243k traded · resolves 2027-01-01
+  https://polymarket.com/event/will-4-jensen-huang-affairs-be-reported-by-december-31
+- **Will the average Ornn H100 rental price in December 2026 be above $2.90?** — Yes 18.0% (▼ 19.5% in 24h) · $59k traded · resolves 2027-01-01
+  https://polymarket.com/event/h100-average-rental-price-in-december-2026-above-2pt90
+- **Big Bash League: Sydney Thunder vs Adelaide Strikers** — Sydney Thunder 25.5% (▼ 19.0% in 24h) · $158k traded · resolves 2026-12-23
+  https://polymarket.com/event/cricbbl-sth-ads-2026-12-16
 
 ---
 
 ## 🏟️ Sports (deliberately last — saturated, low signal)
 
-- Guanzate: Oleksii Krutykh vs Daniel Rincon — Oleksii Krutykh 5.5% (▼ 22.0%) · $70k
-- Limoges: Alice Tubello vs Jil Teichmann — Alice Tubello 48.5% (▲ 12.5%) · $350k
-- Nuggets vs. Trail Blazers — Nuggets 54.5% (▲ 5.0%) · $71k
+- Browns vs. Giants: O/U 40.5 — Over 53.5% (▲ 6.5%) · $48k
+- Counter-Strike: HOTU vs 9INE (BO3) - DraculaN Group C — HOTU 69.5% (▼ 3.5%) · $77k
+- Counter-Strike: Heroic vs PURE (BO3) - DraculaN Group B — Heroic 84.5% (▲ 3.0%) · $83k
 
-_9 sports markets screened and demoted. If you want them gone entirely, that's a one-line change._
+_5 sports markets screened and demoted. If you want them gone entirely, that's a one-line change._
 
 ---
 
