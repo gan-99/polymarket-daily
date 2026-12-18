@@ -1,77 +1,77 @@
-# Odds Shift — Thu 17 Dec 2026
+# Odds Shift — Fri 18 Dec 2026
 
-_25 markets screened · 12 non-sports · 01:39 local_
+_33 markets screened · 21 non-sports · 00:01 local_
 
 ## 🔍 Insights of the day
 
-- **Biggest non-sports swing:** Will "Avengers: Doomsday" Opening Weekend Box Office be less than 400m? moved ▲ 21.7% in 24h (now Yes 51.1%, $100k traded).
-- **Where the money is:** South Alabama vs. Fresno State — $744k in a day (Other), priced 19.5%.
-- **Genuine coin flip:** Will Marine Le Pen win the 2027 French presidential election? at 44.6% with $151k behind it — nobody knows.
-- **Long shot with believers:** Will Bitcoin dip to $30,000 by December 31, 2026? priced 5.7% ($279k wagered).
-- **Busiest category:** Other (5 markets). Sports excluded from all of the above — 13 sports markets were screened and sit at the bottom.
+- **Biggest non-sports swing:** Will Avengers: Doomsday have the best domestic opening weekend in 2026? moved ▼ 49.7% in 24h (now Yes 37.4%, $82k traded).
+- **Where the money is:** Will the Fed increase interest rates by 25 bps after the January 2027 meeting? — $676k in a day (Business & Markets), priced 82.5%.
+- **Genuine coin flip:** Will Loki die in Avengers: Doomsday? at 54.5% with $133k behind it — nobody knows.
+- **Long shot with believers:** Will Kamala Harris win the 2028 Democratic presidential nomination? priced 5.7% ($166k wagered).
+- **Busiest category:** Other (11 markets). Sports excluded from all of the above — 12 sports markets were screened and sit at the bottom.
 
 <!-- Gan: facts above, humour here. The voice is yours. -->
 
 ## 💰 Where the money is (sports excluded)
 
-- **South Alabama vs. Fresno State** — South Alabama 19.5% · $744k traded · resolves 2026-12-17
-  https://polymarket.com/event/cfb-sala-frest-2026-12-16
-- **Will Bitcoin dip to $30,000 by December 31, 2026?** — Yes 5.7% · $279k traded · resolves 2027-01-01
-  https://polymarket.com/event/will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237
-- **Will there be no change in Fed interest rates after the January 2027 meeting?** — Yes 20.5% · $261k traded · resolves 2027-01-28
-  https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505
-- **Will Delcy Rodríguez be the leader of Venezuela end of 2026?** — Yes 15.8% · $252k traded · resolves 2027-01-01
-  https://polymarket.com/event/will-delcy-rodrguez-be-the-leader-of-venezuela-end-of-2026
-- **Will Marine Le Pen win the 2027 French presidential election?** — Yes 44.6% · $151k traded · resolves 2027-04-19
-  https://polymarket.com/event/will-marine-le-pen-win-the-2027-french-presidential-election
+- **Will the Fed increase interest rates by 25 bps after the January 2027 meeting?** — Yes 82.5% · $676k traded · resolves 2027-01-28
+  https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506
+- **Will Bitcoin dip to $35,000 in December?** — Yes 14.5% · $196k traded · resolves 2027-01-01
+  https://polymarket.com/event/will-bitcoin-dip-to-35k-in-december-2026
+- **Will Bitcoin dip to $35,000 by December 31, 2026?** — Yes 13.9% · $187k traded · resolves 2027-01-01
+  https://polymarket.com/event/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643
+- **Will Kamala Harris win the 2028 Democratic presidential nomination?** — Yes 5.7% · $166k traded · resolves 2028-11-08
+  https://polymarket.com/event/will-kamala-harris-win-the-2028-democratic-presidential-nomination-641
+- **Will Google have the best AI model at the end of December 2026?** — Yes 9.5% · $139k traded · resolves 2027-01-01
+  https://polymarket.com/event/will-google-have-the-best-ai-model-at-the-end-of-december-2026
 
-## 📈 Politics & Elections
+## 📈 Geopolitics
 
-- **Will Marine Le Pen win the 2027 French presidential election?** — Yes 44.6% (▲ 0.7% in 24h) · $151k traded · resolves 2027-04-19
-  https://polymarket.com/event/will-marine-le-pen-win-the-2027-french-presidential-election
+- **Will Russia announce a new forced mobilization by December 31, 2026?** — Yes 16.5% (▲ 14.8% in 24h) · $92k traded · resolves 2027-01-01
+  https://polymarket.com/event/will-russia-announce-a-new-forced-mobilization-by-december-31-2026
+- **US announces end of Iranian blockade by January 31, 2027?** — Yes 12.5% (▲ 1.0% in 24h) · $115k traded · resolves 2027-02-01
+  https://polymarket.com/event/us-announces-end-of-iranian-blockade-by-january-31-2027
 
 ## 📈 Crypto
 
-- **Will the price of Bitcoin be above $46,000 on December 17?** — Yes 21.5% (▼ 5.0% in 24h) · $72k traded · resolves 2026-12-17
-  https://polymarket.com/event/bitcoin-above-46k-on-december-17-2026
-- **Will Bitcoin dip to $42,500 in December?** — Yes 69.2% (▼ 4.3% in 24h) · $145k traded · resolves 2027-01-01
-  https://polymarket.com/event/will-bitcoin-dip-to-42pt5k-in-december-2026-from-december-5
-- **Will Bitcoin dip to $30,000 by December 31, 2026?** — Yes 5.7% (▼ 1.0% in 24h) · $279k traded · resolves 2027-01-01
-  https://polymarket.com/event/will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237
+- **Will Bitcoin dip to $35,000 in December?** — Yes 14.5% (▼ 4.5% in 24h) · $196k traded · resolves 2027-01-01
+  https://polymarket.com/event/will-bitcoin-dip-to-35k-in-december-2026
+- **Will Bitcoin dip to $35,000 by December 31, 2026?** — Yes 13.9% (▼ 4.0% in 24h) · $187k traded · resolves 2027-01-01
+  https://polymarket.com/event/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643
 
 ## 📈 Tech & AI
 
-- **Will Google have the best AI model at the end of December 2026?** — Yes 15.5% (▼ 1.0% in 24h) · $119k traded · resolves 2027-01-01
+- **Will Google have the best AI model at the end of December 2026?** — Yes 9.5% (▼ 8.0% in 24h) · $139k traded · resolves 2027-01-01
   https://polymarket.com/event/will-google-have-the-best-ai-model-at-the-end-of-december-2026
 
 ## 📈 Business & Markets
 
-- **Will there be no change in Fed interest rates after the January 2027 meeting?** — Yes 20.5% (▲ 1.0% in 24h) · $261k traded · resolves 2027-01-28
-  https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505
+- **Will the Fed increase interest rates by 25 bps after the January 2027 meeting?** — Yes 82.5% (▲ 4.0% in 24h) · $676k traded · resolves 2027-01-28
+  https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506
 
 ## 📈 Culture & Entertainment
 
-- **Will "Avengers: Doomsday" Opening Weekend Box Office be less than 400m?** — Yes 51.1% (▲ 21.7% in 24h) · $100k traded · resolves 2026-12-20
-  https://polymarket.com/event/will-avengers-doomsday-opening-weekend-box-office-be-less-than-400m-higher-brackets
+- **Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m?** — Yes 5.9% (▼ 39.7% in 24h) · $113k traded · resolves 2026-12-20
+  https://polymarket.com/event/will-avengers-doomsday-opening-weekend-box-office-be-at-least-400m
 
 ## 🎲 Other movers
 
-- **South Alabama vs. Fresno State** — South Alabama 19.5% (▼ 18.0% in 24h) · $744k traded · resolves 2026-12-17
-  https://polymarket.com/event/cfb-sala-frest-2026-12-16
-- **Will 4 Jensen Huang affairs be reported by December 31?** — Yes 35.5% (▼ 8.0% in 24h) · $97k traded · resolves 2027-01-01
-  https://polymarket.com/event/will-4-jensen-huang-affairs-be-reported-by-december-31
-- **Will the average Ornn H100 rental price in March 2027 be above $2.60?** — Yes 58.5% (▼ 6.0% in 24h) · $91k traded · resolves 2027-04-01
-  https://polymarket.com/event/h100-average-rental-price-in-march-2027-above-2pt60
+- **Will Avengers: Doomsday have the best domestic opening weekend in 2026?** — Yes 37.4% (▼ 49.7% in 24h) · $82k traded · resolves 2027-02-01
+  https://polymarket.com/event/will-avengers-doomsday-have-the-best-domestic-opening-weekend-in-2026
+- **M25 Punta Cana: Ivan Gakhov vs Kevin Pabisiak** — Ivan Gakhov 92.0% (▲ 41.0% in 24h) · $72k traded · resolves 2026-12-24
+  https://polymarket.com/event/itf-gakhov1-pabisi1-2026-12-17
+- **Will Loki die in Avengers: Doomsday?** — Yes 54.5% (▼ 28.0% in 24h) · $133k traded · resolves 2026-12-19
+  https://polymarket.com/event/will-loki-die-in-avengers-doomsday-20260701214259193
 
 ---
 
 ## 🏟️ Sports (deliberately last — saturated, low signal)
 
-- Cavaliers vs. Magic — Cavaliers 92.5% (▲ 51.0%) · $862k
-- Warriors vs. Pacers — Warriors 10.5% (▼ 38.0%) · $1.4M
-- Suns vs. Pistons — Suns 72.5% (▲ 36.0%) · $772k
+- Counter-Strike: BARCA vs Imperial (BO3) - ESL Challenger League South America Finals Playoffs — BARCA 55.5% (▲ 26.0%) · $80k
+- Counter-Strike: LAG Gaming vs Marsborne (BO3) - ESL Challenger League North America Finals Playoffs — LAG Gaming 14.5% (▼ 20.0%) · $108k
+- Dota 2: Dawn Bulls vs Yellow Submarine (BO3) - EPL Masters Group B — Dawn Bulls 27.5% (▼ 6.5%) · $118k
 
-_13 sports markets screened and demoted. If you want them gone entirely, that's a one-line change._
+_12 sports markets screened and demoted. If you want them gone entirely, that's a one-line change._
 
 ---
 

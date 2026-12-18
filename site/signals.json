@@ -1,343 +1,270 @@
 [
   {
-    "q": "Cavaliers vs. Magic",
-    "score": 2.7519966719215136,
-    "tags": [
-      "information move",
-      "asymmetric favourite"
-    ],
-    "price": 0.925,
-    "fair": 0.925,
-    "vol24": 862340.12148
-  },
-  {
-    "q": "Wizards vs. Celtics: O/U 218.5",
-    "score": 2.251040025324708,
+    "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+    "score": 1.886939513104694,
     "tags": [
       "information move",
       "asymmetric favourite"
     ],
     "price": 0.955,
     "fair": 0.955,
-    "vol24": 113071.02211
+    "vol24": 110678.386254
   },
   {
-    "q": "Warriors vs. Pacers",
-    "score": 2.123503465516957,
+    "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+    "score": 1.714515647169942,
     "tags": [
-      "information move"
+      "information move",
+      "long-shot premium"
     ],
-    "price": 0.105,
-    "fair": 0.10500000000000001,
-    "vol24": 1402760.106537
+    "price": 0.0595,
+    "fair": 0.0595,
+    "vol24": 112940.792997
   },
   {
-    "q": "Wizards vs. Celtics: O/U 216.5",
-    "score": 2.1054127092026844,
+    "q": "Pakistan Women Tour of West Indies ODIs: West Indies Women vs Pakistan Women",
+    "score": 1.4672091408070795,
     "tags": [
       "asymmetric favourite"
     ],
-    "price": 0.968,
-    "fair": 0.968,
-    "vol24": 84443.775478
+    "price": 0.955,
+    "fair": 0.955,
+    "vol24": 65719.620684
   },
   {
-    "q": "Spread: Pacers (-3.5)",
-    "score": 1.9537129318022568,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.845,
-    "fair": 0.845,
-    "vol24": 130877.166528
-  },
-  {
-    "q": "Suns vs. Pistons",
-    "score": 1.9267987636533301,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.725,
-    "fair": 0.725,
-    "vol24": 771685.080685
-  },
-  {
-    "q": "Spread: Pacers (-4.5)",
-    "score": 1.8516818991940156,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.815,
-    "fair": 0.815,
-    "vol24": 106968.380166
-  },
-  {
-    "q": "Wizards vs. Celtics: O/U 215.5",
-    "score": 1.8389546767243827,
+    "q": "M25 Punta Cana: Ivan Gakhov vs Kevin Pabisiak",
+    "score": 1.4225506976490232,
     "tags": [
       "asymmetric favourite"
     ],
-    "price": 0.9715,
-    "fair": 0.9715,
-    "vol24": 69966.72833
+    "price": 0.92,
+    "fair": 0.9199999999999999,
+    "vol24": 72025.147671
   },
   {
-    "q": "Clippers vs. Hornets: O/U 211.5",
-    "score": 1.6884269993734684,
-    "tags": [
-      "information move",
-      "long-shot premium"
-    ],
-    "price": 0.045,
-    "fair": 0.045000000000000005,
-    "vol24": 147452.158494
-  },
-  {
-    "q": "Spread: Hornets (-3.5)",
-    "score": 1.6028177959967027,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.84,
-    "fair": 0.84,
-    "vol24": 375852.345993
-  },
-  {
-    "q": "Clippers vs. Hornets: O/U 212.5",
-    "score": 1.1221950265703893,
-    "tags": [
-      "information move",
-      "wide spread",
-      "long-shot premium"
-    ],
-    "price": 0.07,
-    "fair": 0.06999999999999999,
-    "vol24": 110552.667173
-  },
-  {
-    "q": "Warriors vs. Pacers: O/U 226.5",
-    "score": 1.0516116577641264,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.405,
-    "fair": 0.405,
-    "vol24": 181157.321789
-  },
-  {
-    "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-    "score": 1.0043425931601457,
+    "q": "Counter-Strike: BARCA vs Imperial (BO3) - ESL Challenger League South America Finals Playoffs",
+    "score": 1.1594428628456923,
     "tags": [
       "genuine disagreement"
     ],
-    "price": 0.511,
-    "fair": 0.511,
-    "vol24": 99670.600338
+    "price": 0.555,
+    "fair": 0.555,
+    "vol24": 80413.652392
   },
   {
-    "q": "South Alabama vs. Fresno State",
-    "score": 0.9608219106513736,
+    "q": "Will Loki die in Avengers: Doomsday?",
+    "score": 1.1032777179362359,
+    "tags": [
+      "information move",
+      "genuine disagreement"
+    ],
+    "price": 0.545,
+    "fair": 0.545,
+    "vol24": 132543.232069
+  },
+  {
+    "q": "Counter-Strike: LAG Gaming vs Marsborne (BO3) - ESL Challenger League North America Finals Playoffs",
+    "score": 0.9152042966139319,
     "tags": [
       "information move"
     ],
-    "price": 0.195,
-    "fair": 0.195,
-    "vol24": 744198.637226
+    "price": 0.145,
+    "fair": 0.14500000000000002,
+    "vol24": 108048.716414
   },
   {
-    "q": "Spurs vs. Raptors",
-    "score": 0.6787196227821823,
+    "q": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "score": 0.3929579929393599,
     "tags": [
       "information move",
       "trend divergence"
     ],
-    "price": 0.635,
-    "fair": 0.635,
-    "vol24": 1665698.065807
+    "price": 0.4315,
+    "fair": 0.4315,
+    "vol24": 142685.887057
   },
   {
-    "q": "Heat vs. Grizzlies",
-    "score": 0.5573758185297997,
+    "q": "Will Google have the best AI model at the end of December 2026?",
+    "score": 0.374061394337087,
     "tags": [
-      "information move"
-    ],
-    "price": 0.645,
-    "fair": 0.645,
-    "vol24": 1352488.816606
-  },
-  {
-    "q": "Spread: Thunder (-15.5)",
-    "score": 0.4898183835235239,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.39,
-    "fair": 0.39,
-    "vol24": 754779.379706
-  },
-  {
-    "q": "Spread: Celtics (-11.5)",
-    "score": 0.47014610037341265,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.425,
-    "fair": 0.425,
-    "vol24": 148458.195953
-  },
-  {
-    "q": "Knicks vs. Pelicans: O/U 225.5",
-    "score": 0.44215322355131287,
-    "tags": [
-      "genuine disagreement"
-    ],
-    "price": 0.525,
-    "fair": 0.525,
-    "vol24": 73059.97424
-  },
-  {
-    "q": "Spread: Grizzlies (-2.5)",
-    "score": 0.4376087147737122,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.3,
-    "fair": 0.30000000000000004,
-    "vol24": 127476.930867
-  },
-  {
-    "q": "Will David Sacks leave the Trump administration before 2027?",
-    "score": 0.4143346379761199,
-    "tags": [
+      "information move",
       "long-shot premium"
     ],
-    "price": 0.044,
-    "fair": 0.044,
-    "vol24": 80843.968006
-  },
-  {
-    "q": "Heat vs. Grizzlies: O/U 224.5",
-    "score": 0.3988009228970346,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.69,
-    "fair": 0.69,
-    "vol24": 207655.55203
-  },
-  {
-    "q": "Spread: Celtics (-10.5)",
-    "score": 0.38418474872872305,
-    "tags": [
-      "information move",
-      "genuine disagreement"
-    ],
-    "price": 0.475,
-    "fair": 0.475,
-    "vol24": 191662.888544
-  },
-  {
-    "q": "Mavericks vs. Nets",
-    "score": 0.3840945481976646,
-    "tags": [
-      "information move",
-      "genuine disagreement"
-    ],
-    "price": 0.515,
-    "fair": 0.515,
-    "vol24": 191116.316021
-  },
-  {
-    "q": "Spread: Celtics (-9.5)",
-    "score": 0.33403125568760494,
-    "tags": [
-      "information move",
-      "genuine disagreement"
-    ],
-    "price": 0.515,
-    "fair": 0.515,
-    "vol24": 177443.519083
-  },
-  {
-    "q": "Suns vs. Pistons: O/U 213.5",
-    "score": 0.3174941749881832,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.625,
-    "fair": 0.625,
-    "vol24": 236035.0542
-  },
-  {
-    "q": "Lakers vs. Timberwolves",
-    "score": 0.3033147630508436,
-    "tags": [
-      "information move",
-      "genuine disagreement"
-    ],
-    "price": 0.505,
-    "fair": 0.505,
-    "vol24": 363721.909069
-  },
-  {
-    "q": "Jazz vs. Bulls",
-    "score": 0.26442468831139293,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.405,
-    "fair": 0.405,
-    "vol24": 656662.901786
-  },
-  {
-    "q": "Knicks vs. Pelicans: O/U 227.5",
-    "score": 0.2427766571894581,
-    "tags": [
-      "genuine disagreement"
-    ],
-    "price": 0.465,
-    "fair": 0.46499999999999997,
-    "vol24": 71701.309411
-  },
-  {
-    "q": "Will Bitcoin dip to $42,500 in December?",
-    "score": 0.2222598214538949,
-    "tags": [
-      "information move",
-      "trend divergence"
-    ],
-    "price": 0.6915,
-    "fair": 0.6915,
-    "vol24": 144714.615033
-  },
-  {
-    "q": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-    "score": 0.1705068045178073,
-    "tags": [
-      "trend divergence"
-    ],
-    "price": 0.1335,
-    "fair": 0.1335,
-    "vol24": 163167.603002
+    "price": 0.095,
+    "fair": 0.095,
+    "vol24": 139104.458528
   },
   {
     "q": "Will Bitcoin dip to $40,000 in December?",
-    "score": 0.14607900142194064,
+    "score": 0.3685914257185726,
     "tags": [
       "trend divergence"
     ],
-    "price": 0.425,
-    "fair": 0.425,
-    "vol24": 82351.034636
+    "price": 0.4275,
+    "fair": 0.4275,
+    "vol24": 91776.078449
   },
   {
-    "q": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-    "score": 0.11588498581882173,
+    "q": "Will Bitcoin dip to $38,000 December 14-20?",
+    "score": 0.2845118669344632,
     "tags": [
       "long-shot premium"
     ],
-    "price": 0.054,
-    "fair": 0.054,
-    "vol24": 107126.633719
+    "price": 0.0595,
+    "fair": 0.0595,
+    "vol24": 80978.04788
+  },
+  {
+    "q": "Mavericks vs. 76ers",
+    "score": 0.2618678154669492,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.275,
+    "fair": 0.275,
+    "vol24": 576887.577952
+  },
+  {
+    "q": "Dota 2: Dawn Bulls vs Yellow Submarine (BO3) - EPL Masters Group B",
+    "score": 0.25355858654162694,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.275,
+    "fair": 0.275,
+    "vol24": 117806.172027
+  },
+  {
+    "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
+    "score": 0.24475372771180726,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.389,
+    "fair": 0.389,
+    "vol24": 65286.107873
+  },
+  {
+    "q": "Spread: 49ers (-10.5)",
+    "score": 0.2320985892452831,
+    "tags": [
+      "information move",
+      "genuine disagreement"
+    ],
+    "price": 0.455,
+    "fair": 0.455,
+    "vol24": 127692.550726
+  },
+  {
+    "q": "Will Bitcoin dip to $35,000 in December?",
+    "score": 0.21650637486144841,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.145,
+    "fair": 0.14500000000000002,
+    "vol24": 196054.058487
+  },
+  {
+    "q": "Will Bitcoin dip to $37,500 in December?",
+    "score": 0.21430769637656835,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.253,
+    "fair": 0.253,
+    "vol24": 84045.044422
+  },
+  {
+    "q": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+    "score": 0.21198867879269132,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.825,
+    "fair": 0.825,
+    "vol24": 675597.484666
+  },
+  {
+    "q": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+    "score": 0.19365643491008203,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.165,
+    "fair": 0.165,
+    "vol24": 211616.685454
+  },
+  {
+    "q": "Hawks vs. Nuggets",
+    "score": 0.18857747845273276,
+    "tags": [
+      "information move",
+      "trend divergence"
+    ],
+    "price": 0.375,
+    "fair": 0.375,
+    "vol24": 153418.533355
+  },
+  {
+    "q": "Spread: 49ers (-9.5)",
+    "score": 0.18641500927332483,
+    "tags": [
+      "information move",
+      "genuine disagreement"
+    ],
+    "price": 0.515,
+    "fair": 0.515,
+    "vol24": 133785.642551
+  },
+  {
+    "q": "Will Bitcoin dip to $32,500 in December?",
+    "score": 0.16622630376574493,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.085,
+    "fair": 0.08499999999999999,
+    "vol24": 167591.763092
+  },
+  {
+    "q": "Will Bitcoin dip to $30,000 by December 31, 2026?",
+    "score": 0.1231494532170018,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.0465,
+    "fair": 0.0465,
+    "vol24": 152242.755886
+  },
+  {
+    "q": "Trail Blazers vs. Pacers",
+    "score": 0.11357140740530035,
+    "tags": [
+      "genuine disagreement"
+    ],
+    "price": 0.535,
+    "fair": 0.535,
+    "vol24": 1763709.933987
+  },
+  {
+    "q": "Stars vs. Oilers",
+    "score": 0.0954861393711451,
+    "tags": [
+      "genuine disagreement"
+    ],
+    "price": 0.515,
+    "fair": 0.515,
+    "vol24": 178539.877698
+  },
+  {
+    "q": "Spread: Bills (-2.5)",
+    "score": 0.09083297964556085,
+    "tags": [
+      "genuine disagreement"
+    ],
+    "price": 0.555,
+    "fair": 0.555,
+    "vol24": 99039.740892
   }
 ]

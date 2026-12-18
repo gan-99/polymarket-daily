@@ -1,71 +1,73 @@
-# Odds Shift — Signals (Thu 17 Dec 2026 01:39)
+# Odds Shift — Signals (Fri 18 Dec 2026 00:01)
 
-_76 markets · 27 non-sports · 33 carrying a signal · analytics, not advice_
+_70 markets · 44 non-sports · 26 carrying a signal · analytics, not advice_
 
 ## 🎯 Ranked signals
 
-### Cavaliers vs. Magic
-price **92.5%** · fair value est. **92.5%** · spread 1.0% · 24h 51.0% · $862k · score 2.75
-- **information move** — 51.0% move on $862k of volume — the market repriced on real money
-- **asymmetric favourite** — 92.5% — small remaining upside, large downside if the tail lands
-  https://polymarket.com/event/nba-cle-orl-2026-12-16
-
-### Wizards vs. Celtics: O/U 218.5
-price **95.5%** · fair value est. **95.5%** · spread 1.0% · 24h 49.0% · $113k · score 2.25
-- **information move** — 49.0% move on $113k of volume — the market repriced on real money
+### Will "Avengers: Doomsday" Opening Weekend Box Office be less than 400m?
+price **95.5%** · fair value est. **95.5%** · spread 1.0% · 24h 41.1% · $111k · score 1.89
+- **information move** — 41.1% move on $111k of volume — the market repriced on real money
 - **asymmetric favourite** — 95.5% — small remaining upside, large downside if the tail lands
-  https://polymarket.com/event/nba-was-bos-2026-12-16-total-218pt5
+  https://polymarket.com/event/will-avengers-doomsday-opening-weekend-box-office-be-less-than-400m-higher-brackets
 
-### Warriors vs. Pacers
-price **10.5%** · fair value est. **10.5%** · spread 1.0% · 24h 38.0% · $1.4M · score 2.12
-- **information move** — 38.0% move on $1.4M of volume — the market repriced on real money
-  https://polymarket.com/event/nba-gsw-ind-2026-12-16
+### Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m?
+price **5.9%** · fair value est. **5.9%** · spread 1.7% · 24h 39.7% · $113k · score 1.71
+- **information move** — 39.7% move on $113k of volume — the market repriced on real money
+- **long-shot premium** — priced 5.9% with $113k behind it — historically this band resolves less often than its price implies
+  https://polymarket.com/event/will-avengers-doomsday-opening-weekend-box-office-be-at-least-400m
 
-### Wizards vs. Celtics: O/U 216.5
-price **96.8%** · fair value est. **96.8%** · spread 0.6% · 24h 45.3% · $84k · score 2.11
-- **asymmetric favourite** — 96.8% — small remaining upside, large downside if the tail lands
-  https://polymarket.com/event/nba-was-bos-2026-12-16-total-216pt5
+### Pakistan Women Tour of West Indies ODIs: West Indies Women vs Pakistan Women
+price **95.5%** · fair value est. **95.5%** · spread 1.0% · 24h 33.5% · $66k · score 1.47
+- **asymmetric favourite** — 95.5% — small remaining upside, large downside if the tail lands
+  https://polymarket.com/event/crint-wstw-pakw-2026-12-17
 
-### Spread: Pacers (-3.5)
-price **84.5%** · fair value est. **84.5%** · spread 1.0% · 24h 42.0% · $131k · score 1.95
-- **information move** — 42.0% move on $131k of volume — the market repriced on real money
-  https://polymarket.com/event/nba-gsw-ind-2026-12-16-spread-home-3pt5
+### M25 Punta Cana: Ivan Gakhov vs Kevin Pabisiak
+price **92.0%** · fair value est. **92.0%** · spread 4.0% · 24h 41.0% · $72k · score 1.42
+- **asymmetric favourite** — 92.0% — small remaining upside, large downside if the tail lands
+  https://polymarket.com/event/itf-gakhov1-pabisi1-2026-12-17
 
-### Suns vs. Pistons
-price **72.5%** · fair value est. **72.5%** · spread 1.0% · 24h 36.0% · $772k · score 1.93
-- **information move** — 36.0% move on $772k of volume — the market repriced on real money
-  https://polymarket.com/event/nba-phx-det-2026-12-16
+### Counter-Strike: BARCA vs Imperial (BO3) - ESL Challenger League South America Finals Playoffs
+price **55.5%** · fair value est. **55.5%** · spread 1.0% · 24h 26.0% · $80k · score 1.16
+- **genuine disagreement** — 55.5% with $80k traded — two sides with conviction
+  https://polymarket.com/event/cs2-bar2-imp11-2026-12-17
 
-### Spread: Pacers (-4.5)
-price **81.5%** · fair value est. **81.5%** · spread 1.0% · 24h 40.5% · $107k · score 1.85
-- **information move** — 40.5% move on $107k of volume — the market repriced on real money
-  https://polymarket.com/event/nba-gsw-ind-2026-12-16-spread-home-4pt5
+### Will Loki die in Avengers: Doomsday?
+price **54.5%** · fair value est. **54.5%** · spread 3.0% · 24h 28.0% · $133k · score 1.10
+- **information move** — 28.0% move on $133k of volume — the market repriced on real money
+- **genuine disagreement** — 54.5% with $133k traded — two sides with conviction
+  https://polymarket.com/event/will-loki-die-in-avengers-doomsday-20260701214259193
 
-### Wizards vs. Celtics: O/U 215.5
-price **97.2%** · fair value est. **97.2%** · spread 1.5% · 24h 43.6% · $70k · score 1.84
-- **asymmetric favourite** — 97.2% — small remaining upside, large downside if the tail lands
-  https://polymarket.com/event/nba-was-bos-2026-12-16-total-215pt5
+### Counter-Strike: LAG Gaming vs Marsborne (BO3) - ESL Challenger League North America Finals Playoffs
+price **14.5%** · fair value est. **14.5%** · spread 1.0% · 24h 20.0% · $108k · score 0.92
+- **information move** — 20.0% move on $108k of volume — the market repriced on real money
+  https://polymarket.com/event/cs2-lag-mars-2026-12-17
 
-### Clippers vs. Hornets: O/U 211.5
-price **4.5%** · fair value est. **4.5%** · spread 5.0% · 24h 49.0% · $147k · score 1.69
-- **information move** — 49.0% move on $147k of volume — the market repriced on real money
-- **long-shot premium** — priced 4.5% with $147k behind it — historically this band resolves less often than its price implies
-  https://polymarket.com/event/nba-lac-cha-2026-12-16-total-211pt5
+### Will Bitcoin dip to $40,000 by December 31, 2026?
+price **43.1%** · fair value est. **43.1%** · spread 0.1% · 24h 7.7% · $143k · score 0.39
+- **information move** — 7.7% move on $143k of volume — the market repriced on real money
+- **trend divergence** — 24h moved down 7.7% against a up week — something changed
+  https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959
 
-### Spread: Hornets (-3.5)
-price **84.0%** · fair value est. **84.0%** · spread 2.0% · 24h 34.5% · $376k · score 1.60
-- **information move** — 34.5% move on $376k of volume — the market repriced on real money
-  https://polymarket.com/event/nba-lac-cha-2026-12-16-spread-home-3pt5
+### Will Google have the best AI model at the end of December 2026?
+price **9.5%** · fair value est. **9.5%** · spread 1.0% · 24h 8.0% · $139k · score 0.37
+- **information move** — 8.0% move on $139k of volume — the market repriced on real money
+- **long-shot premium** — priced 9.5% with $139k behind it — historically this band resolves less often than its price implies
+  https://polymarket.com/event/will-google-have-the-best-ai-model-at-the-end-of-december-2026
+
+### Will Bitcoin dip to $40,000 in December?
+price **42.8%** · fair value est. **42.8%** · spread 0.3% · 24h 7.6% · $92k · score 0.37
+- **trend divergence** — 24h moved down 7.6% against a up week — something changed
+  https://polymarket.com/event/will-bitcoin-dip-to-40k-in-december-2026
 
 ## 📊 Crowd quality snapshot
 
-- **0–10%** band: 12 markets, $4.4M traded
-- **10–25%** band: 11 markets, $4.0M traded
-- **25–45%** band: 21 markets, $4.0M traded
-- **45–55%** band: 8 markets, $1.3M traded
-- **55–75%** band: 12 markets, $5.2M traded
-- **75–90%** band: 6 markets, $1.3M traded
-- **90–100%** band: 6 markets, $1.7M traded
+- **0–10%** band: 19 markets, $1.9M traded
+- **10–25%** band: 9 markets, $1.1M traded
+- **25–45%** band: 15 markets, $2.2M traded
+- **45–55%** band: 15 markets, $4.9M traded
+- **55–75%** band: 4 markets, $335k traded
+- **75–90%** band: 5 markets, $1.3M traded
+- **90–100%** band: 3 markets, $248k traded
 
 <!-- Gan: signals above, voice below. -->
 
