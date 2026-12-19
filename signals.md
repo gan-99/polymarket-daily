@@ -1,71 +1,71 @@
-# Odds Shift — Signals (Fri 18 Dec 2026 23:59)
+# Odds Shift — Signals (Sat 19 Dec 2026 23:39)
 
-_67 markets · 34 non-sports · 28 carrying a signal · analytics, not advice_
+_65 markets · 27 non-sports · 22 carrying a signal · analytics, not advice_
 
 ## 🎯 Ranked signals
 
-### Brie Larson as Captain Marvel?
-price **78.5%** · fair value est. **78.5%** · spread 3.0% · 24h 29.5% · $124k · score 1.16
-- **information move** — 29.5% move on $124k of volume — the market repriced on real money
-  https://polymarket.com/event/brie-larson-as-captain-marvel
+### Will FC Basel 1893 vs. FC Zurich end in a draw?
+price **97.8%** · fair value est. **97.8%** · spread 2.8% · 24h 72.3% · $165k · score 2.95
+- **information move** — 72.3% move on $165k of volume — the market repriced on real money
+- **asymmetric favourite** — 97.8% — small remaining upside, large downside if the tail lands
+  https://polymarket.com/event/sui-fcb-fcz-2026-12-19-draw
 
-### Dota 2: Team Lynx vs Zero Tenacity (BO3) - EPL Masters Group A
-price **28.5%** · fair value est. **28.5%** · spread 1.0% · 24h 22.0% · $138k · score 1.03
-- **information move** — 22.0% move on $138k of volume — the market repriced on real money
-  https://polymarket.com/event/dota2-lynx-z10-2026-12-18
+### Spread: Texas (-17.5)
+price **94.2%** · fair value est. **94.2%** · spread 1.5% · 24h 44.6% · $261k · score 2.10
+- **information move** — 44.6% move on $261k of volume — the market repriced on real money
+- **asymmetric favourite** — 94.2% — small remaining upside, large downside if the tail lands
+  https://polymarket.com/event/cfb-boise-tx-2026-12-19-spread-home-17pt5
 
-### Will Avengers: Doomsday have the best domestic opening weekend in 2026?
-price **58.4%** · fair value est. **58.4%** · spread 4.5% · 24h 21.0% · $72k · score 0.70
-- **trend divergence** — 24h moved up 21.0% against a down week — something changed
-  https://polymarket.com/event/will-avengers-doomsday-have-the-best-domestic-opening-weekend-in-2026
+### Spread: Seahawks (-6.5)
+price **30.5%** · fair value est. **30.5%** · spread 1.0% · 24h 37.0% · $327k · score 1.85
+- **information move** — 37.0% move on $327k of volume — the market repriced on real money
+  https://polymarket.com/event/nfl-sea-phi-2026-12-19-spread-away-6pt5
 
-### Will Bitcoin dip to $42,500 in December?
-price **54.2%** · fair value est. **54.2%** · spread 0.2% · 24h 14.8% · $62k · score 0.69
-- **genuine disagreement** — 54.2% with $62k traded — two sides with conviction
-- **trend divergence** — 24h moved down 14.8% against a up week — something changed
-  https://polymarket.com/event/will-bitcoin-dip-to-42pt5k-in-december-2026-from-december-5
+### Boise State vs. Texas: O/U 51.5
+price **90.5%** · fair value est. **90.5%** · spread 1.0% · 24h 42.0% · $70k · score 1.85
+- **asymmetric favourite** — 90.5% — small remaining upside, large downside if the tail lands
+  https://polymarket.com/event/cfb-boise-tx-2026-12-19-total-51pt5
 
-### Spread: Suns (-7.5)
-price **49.5%** · fair value est. **49.5%** · spread 1.0% · 24h 14.5% · $76k · score 0.64
-- **genuine disagreement** — 49.5% with $76k traded — two sides with conviction
-  https://polymarket.com/event/nba-phx-mil-2026-12-18-spread-away-7pt5
+### Spread: Seahawks (-10.5)
+price **13.0%** · fair value est. **13.0%** · spread 2.0% · 24h 39.5% · $404k · score 1.85
+- **information move** — 39.5% move on $404k of volume — the market repriced on real money
+  https://polymarket.com/event/nfl-sea-phi-2026-12-19-spread-away-10pt5
 
-### Will Spider-Man: Brand New Day have the best domestic opening weekend in 2026?
-price **39.6%** · fair value est. **39.5%** · spread 8.9% · 24h 23.2% · $87k · score 0.61
-- **wide spread** — 8.9% bid-ask — price is a guess, not a level
-- **trend divergence** — 24h moved down 23.2% against a up week — something changed
-  https://polymarket.com/event/will-spider-man-brand-new-day-have-the-best-domestic-opening-weekend-in-2026
+### Will Bitcoin reach $48,000 December 14-20?
+price **54.5%** · fair value est. **54.5%** · spread 1.0% · 24h 40.0% · $95k · score 1.81
+- **genuine disagreement** — 54.5% with $95k traded — two sides with conviction
+  https://polymarket.com/event/will-bitcoin-reach-48k-december-14-20-2026
 
-### Will "Avengers: Doomsday" Opening Weekend Box Office be between 360m and 400m?
-price **59.8%** · fair value est. **59.8%** · spread 6.8% · 24h 20.9% · $61k · score 0.60
-- **wide spread** — 6.8% bid-ask — price is a guess, not a level
-  https://polymarket.com/event/will-avengers-doomsday-opening-weekend-box-office-be-between-360m-and-400m
+### Spread: Texas (-14.5)
+price **97.2%** · fair value est. **97.2%** · spread 1.3% · 24h 41.1% · $55k · score 1.73
+- **asymmetric favourite** — 97.2% — small remaining upside, large downside if the tail lands
+  https://polymarket.com/event/cfb-boise-tx-2026-12-19-spread-home-14pt5
 
-### New Zealand Breakers vs. Tasmania JackJumpers
-price **49.5%** · fair value est. **49.5%** · spread 1.0% · 24h 10.5% · $177k · score 0.50
-- **information move** — 10.5% move on $177k of volume — the market repriced on real money
-- **genuine disagreement** — 49.5% with $177k traded — two sides with conviction
-  https://polymarket.com/event/bknbl-new-tas-2026-12-18
+### Spread: Seahawks (-8.5)
+price **19.5%** · fair value est. **19.5%** · spread 3.0% · 24h 39.0% · $118k · score 1.52
+- **information move** — 39.0% move on $118k of volume — the market repriced on real money
+  https://polymarket.com/event/nfl-sea-phi-2026-12-19-spread-away-8pt5
 
-### Teyonah Parris as Monica Rambeau?
-price **33.5%** · fair value est. **33.5%** · spread 5.0% · 24h 13.5% · $128k · score 0.46
-- **information move** — 13.5% move on $128k of volume — the market repriced on real money
-  https://polymarket.com/event/teyonah-parris-as-monica-rambeau
+### Spread: Seahawks (-3.5)
+price **44.5%** · fair value est. **44.5%** · spread 1.0% · 24h 30.0% · $142k · score 1.41
+- **information move** — 30.0% move on $142k of volume — the market repriced on real money
+- **genuine disagreement** — 44.5% with $142k traded — two sides with conviction
+  https://polymarket.com/event/nfl-sea-phi-2026-12-19-spread-away-3pt5
 
-### Spread: Knicks (-8.5)
-price **53.5%** · fair value est. **53.5%** · spread 1.0% · 24h 9.0% · $62k · score 0.39
-- **genuine disagreement** — 53.5% with $62k traded — two sides with conviction
-  https://polymarket.com/event/nba-nyk-was-2026-12-18-spread-away-8pt5
+### Seahawks vs. Eagles
+price **64.5%** · fair value est. **64.5%** · spread 1.0% · 24h 20.0% · $2.4M · score 1.16
+- **information move** — 20.0% move on $2.4M of volume — the market repriced on real money
+  https://polymarket.com/event/nfl-sea-phi-2026-12-19
 
 ## 📊 Crowd quality snapshot
 
-- **0–10%** band: 12 markets, $1.4M traded
-- **10–25%** band: 8 markets, $973k traded
-- **25–45%** band: 7 markets, $660k traded
-- **45–55%** band: 22 markets, $3.2M traded
-- **55–75%** band: 11 markets, $2.5M traded
-- **75–90%** band: 6 markets, $1.2M traded
-- **90–100%** band: 1 markets, $109k traded
+- **0–10%** band: 7 markets, $788k traded
+- **10–25%** band: 12 markets, $1.8M traded
+- **25–45%** band: 17 markets, $3.1M traded
+- **45–55%** band: 11 markets, $1.7M traded
+- **55–75%** band: 9 markets, $4.1M traded
+- **75–90%** band: 3 markets, $237k traded
+- **90–100%** band: 6 markets, $777k traded
 
 <!-- Gan: signals above, voice below. -->
 
