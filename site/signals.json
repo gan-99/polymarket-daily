@@ -1,138 +1,306 @@
 [
   {
-    "q": "Trail Blazers vs. Nets",
-    "score": 3.210099947272405,
-    "tags": [
-      "information move",
-      "long-shot premium"
-    ],
-    "price": 0.065,
-    "fair": 0.065,
-    "vol24": 495835.640214
-  },
-  {
-    "q": "Patriots vs. Chiefs: O/U 36.5",
-    "score": 1.5783192332767801,
+    "q": "Will Bitcoin reach $50,000 in December?",
+    "score": 1.608827546558533,
     "tags": [
       "information move"
     ],
-    "price": 0.86,
-    "fair": 0.86,
-    "vol24": 308890.550592
+    "price": 0.595,
+    "fair": 0.595,
+    "vol24": 113844.310606
   },
   {
-    "q": "Bulls vs. Heat",
-    "score": 1.280643148735883,
-    "tags": [
-      "information move",
-      "long-shot premium"
-    ],
-    "price": 0.045,
-    "fair": 0.045,
-    "vol24": 431349.051711
-  },
-  {
-    "q": "Patriots vs. Chiefs: O/U 44.5",
-    "score": 1.187121794647919,
-    "tags": [
-      "information move",
-      "genuine disagreement"
-    ],
-    "price": 0.525,
-    "fair": 0.525,
-    "vol24": 167237.358614
-  },
-  {
-    "q": "Suns vs. Timberwolves",
-    "score": 1.1802907330521557,
-    "tags": [
-      "information move",
-      "genuine disagreement"
-    ],
-    "price": 0.485,
-    "fair": 0.485,
-    "vol24": 796990.455291
-  },
-  {
-    "q": "Will Bitcoin reach $47,500 in December?",
-    "score": 0.8639999323204884,
+    "q": "Boston Bruins vs. New York Islanders",
+    "score": 1.3543737231098412,
     "tags": [
       "information move"
     ],
-    "price": 0.5965,
-    "fair": 0.5965,
-    "vol24": 131256.088374
+    "price": 0.215,
+    "fair": 0.215,
+    "vol24": 137175.475223
   },
   {
-    "q": "Grizzlies vs. Pelicans",
-    "score": 0.7008966000537502,
+    "q": "Will Bitcoin dip to $42,500 in December?",
+    "score": 1.2495381968834685,
     "tags": [
       "information move"
     ],
-    "price": 0.765,
-    "fair": 0.765,
-    "vol24": 321398.14323
+    "price": 0.2895,
+    "fair": 0.2895,
+    "vol24": 108961.55324
   },
   {
-    "q": "Will Anthropic have the best AI model at the end of December 2026?",
-    "score": 0.49823088765365336,
+    "q": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+    "score": 1.1310037626172373,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.585,
+    "fair": 0.585,
+    "vol24": 79617.924111
+  },
+  {
+    "q": "Will Bitcoin dip to $42,000 December 21-27?",
+    "score": 1.0059899937616252,
     "tags": [
       "information move"
     ],
-    "price": 0.28,
-    "fair": 0.28,
-    "vol24": 158098.683895
+    "price": 0.165,
+    "fair": 0.165,
+    "vol24": 107138.587217
   },
   {
-    "q": "Bucks vs. Spurs",
-    "score": 0.48959297037285204,
+    "q": "Spread: Georgia Southern (-13.5)",
+    "score": 1.0000418997606881,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.185,
+    "fair": 0.185,
+    "vol24": 100047.250519
+  },
+  {
+    "q": "Mavericks vs. Warriors",
+    "score": 0.9591859030644613,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.585,
+    "fair": 0.585,
+    "vol24": 357421.216792
+  },
+  {
+    "q": "Will Spider-Man: Brand New Day have the best domestic opening week in 2026?",
+    "score": 0.9312872634139593,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.1365,
+    "fair": 0.1365,
+    "vol24": 94313.383182
+  },
+  {
+    "q": "Toledo vs. Georgia Southern: O/U 45.5",
+    "score": 0.9265536425532613,
+    "tags": [
+      "wide spread"
+    ],
+    "price": 0.24,
+    "fair": 0.24,
+    "vol24": 71346.083174
+  },
+  {
+    "q": "Toronto Maple Leafs vs. Detroit Red Wings",
+    "score": 0.8456734314047258,
     "tags": [
       "information move"
     ],
     "price": 0.235,
     "fair": 0.235,
-    "vol24": 963637.365552
+    "vol24": 147231.709031
   },
   {
-    "q": "Spread: Chiefs (-10.5)",
-    "score": 0.39970195756443117,
+    "q": "St. Louis Blues vs. Tampa Bay Lightning",
+    "score": 0.7690414058354282,
+    "tags": [
+      "genuine disagreement"
+    ],
+    "price": 0.495,
+    "fair": 0.495,
+    "vol24": 94655.463168
+  },
+  {
+    "q": "Montreal Canadiens vs. Columbus Blue Jackets",
+    "score": 0.749969406784651,
     "tags": [
       "information move"
     ],
-    "price": 0.435,
-    "fair": 0.435,
-    "vol24": 1909987.541116
+    "price": 0.755,
+    "fair": 0.755,
+    "vol24": 143230.87318
   },
   {
-    "q": "Will OpenAI have the best AI model at the end of December 2026?",
-    "score": 0.37513696598886836,
+    "q": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+    "score": 0.6444828947474853,
     "tags": [
-      "information move",
+      "information move"
+    ],
+    "price": 0.135,
+    "fair": 0.135,
+    "vol24": 119187.931855
+  },
+  {
+    "q": "Will Anthropic have the best AI model at the end of December 2026?",
+    "score": 0.38797031187116654,
+    "tags": [
       "trend divergence"
     ],
-    "price": 0.671,
-    "fair": 0.671,
-    "vol24": 160686.60773
+    "price": 0.21,
+    "fair": 0.21000000000000002,
+    "vol24": 79555.858141
   },
   {
-    "q": "Will Bitcoin dip to $42,500 in December?",
-    "score": 0.20140683627380157,
+    "q": "Will Bitcoin reach $55,000 by December 31, 2026?",
+    "score": 0.3874246597095885,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.1345,
+    "fair": 0.1345,
+    "vol24": 104582.734261
+  },
+  {
+    "q": "Will Dejan \u0160o\u0161ki\u0107 be the next Prime Minister of Serbia?",
+    "score": 0.3736518827474427,
+    "tags": [
+      "asymmetric favourite"
+    ],
+    "price": 0.9695,
+    "fair": 0.9695,
+    "vol24": 99317.740397
+  },
+  {
+    "q": "Raptors vs. Wizards: O/U 218.5",
+    "score": 0.36966692797738615,
+    "tags": [
+      "information move",
+      "genuine disagreement"
+    ],
+    "price": 0.455,
+    "fair": 0.455,
+    "vol24": 264107.032761
+  },
+  {
+    "q": "Will the average Ornn B300 rental price in January 2027 be above $11.00?",
+    "score": 0.355684875010609,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.325,
+    "fair": 0.325,
+    "vol24": 77743.026794
+  },
+  {
+    "q": "Will Elon Musk post 190-214 tweets from December 21 to December 23, 2026?",
+    "score": 0.3167444192481226,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.0725,
+    "fair": 0.0725,
+    "vol24": 68120.658408
+  },
+  {
+    "q": "Will the Houthis successfully target shipping by December 31, 2026?",
+    "score": 0.2245823496995089,
     "tags": [
       "genuine disagreement",
       "trend divergence"
     ],
-    "price": 0.522,
-    "fair": 0.522,
-    "vol24": 92237.601177
+    "price": 0.55,
+    "fair": 0.55,
+    "vol24": 79427.898316
   },
   {
-    "q": "Will Google have the best AI model at the end of December 2026?",
-    "score": 0.18199142790433587,
+    "q": "US x Iran effective ceasefire continues through December 22, 2026?",
+    "score": 0.22076221039547717,
+    "tags": [
+      "information move",
+      "asymmetric favourite"
+    ],
+    "price": 0.9705,
+    "fair": 0.9704999999999999,
+    "vol24": 112733.872075
+  },
+  {
+    "q": "Raptors vs. Wizards",
+    "score": 0.22038861026147244,
+    "tags": [
+      "information move",
+      "genuine disagreement"
+    ],
+    "price": 0.475,
+    "fair": 0.475,
+    "vol24": 1149969.718657
+  },
+  {
+    "q": "US x Iran effective ceasefire continues through December 25, 2026?",
+    "score": 0.20353129542248946,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.89,
+    "fair": 0.89,
+    "vol24": 267608.305693
+  },
+  {
+    "q": "Buffalo Sabres vs. Pittsburgh Penguins: O/U 6.5",
+    "score": 0.1822048009577534,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.575,
+    "fair": 0.575,
+    "vol24": 102477.3269
+  },
+  {
+    "q": "Pistons vs. Thunder",
+    "score": 0.17893801601386344,
+    "tags": [
+      "genuine disagreement"
+    ],
+    "price": 0.515,
+    "fair": 0.515,
+    "vol24": 420499.210538
+  },
+  {
+    "q": "Will Bitcoin dip to $35,000 in December?",
+    "score": 0.17823703718963585,
     "tags": [
       "long-shot premium"
     ],
-    "price": 0.0495,
-    "fair": 0.0495,
-    "vol24": 99699.626292
+    "price": 0.0375,
+    "fair": 0.0375,
+    "vol24": 78627.010709
+  },
+  {
+    "q": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+    "score": 0.15849907331700291,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.035,
+    "fair": 0.035,
+    "vol24": 135627.495895
+  },
+  {
+    "q": "Will Google have the best AI model at the end of December 2026?",
+    "score": 0.13341443460194571,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.076,
+    "fair": 0.076,
+    "vol24": 94356.304849
+  },
+  {
+    "q": "Will Cohere default before 2028?",
+    "score": 0.11692916216707323,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.085,
+    "fair": 0.08499999999999999,
+    "vol24": 139598.266173
+  },
+  {
+    "q": "Will Bitcoin dip to $32,500 in December?",
+    "score": 0.10733668149461302,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.028,
+    "fair": 0.028,
+    "vol24": 141957.274459
   }
 ]
