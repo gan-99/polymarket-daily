@@ -1,70 +1,70 @@
-# Odds Shift — Signals (Thu 24 Dec 2026 01:00)
+# Odds Shift — Signals (Fri 25 Dec 2026 00:58)
 
-_70 markets · 23 non-sports · 22 carrying a signal · analytics, not advice_
+_50 markets · 35 non-sports · 12 carrying a signal · analytics, not advice_
 
 ## 🎯 Ranked signals
 
-### UTSA vs. Air Force: O/U 53.5
-price **8.5%** · fair value est. **8.5%** · spread 1.0% · 24h 44.0% · $62k · score 1.92
-- **long-shot premium** — priced 8.5% with $62k behind it — historically this band resolves less often than its price implies
-  https://polymarket.com/event/cfb-utsa-airf-2026-12-23-total-53pt5
-
-### Pistons vs. Hawks
-price **17.5%** · fair value est. **17.5%** · spread 1.0% · 24h 29.0% · $467k · score 1.49
-- **information move** — 29.0% move on $467k of volume — the market repriced on real money
-  https://polymarket.com/event/nba-det-atl-2026-12-23
-
-### UTSA vs. Air Force: O/U 51.5
-price **17.5%** · fair value est. **17.5%** · spread 3.0% · 24h 38.0% · $107k · score 1.47
-- **information move** — 38.0% move on $107k of volume — the market repriced on real money
-  https://polymarket.com/event/cfb-utsa-airf-2026-12-23-total-51pt5
-
-### Spread: Oregon State (-1.5)
-price **31.5%** · fair value est. **31.5%** · spread 1.0% · 24h 18.0% · $320k · score 0.90
-- **information move** — 18.0% move on $320k of volume — the market repriced on real money
-  https://polymarket.com/event/cfb-stan-oregst-2026-12-23-spread-home-1pt5
-
-### Stanford vs. Oregon State
-price **65.5%** · fair value est. **65.5%** · spread 1.0% · 24h 19.0% · $134k · score 0.89
-- **information move** — 19.0% move on $134k of volume — the market repriced on real money
-  https://polymarket.com/event/cfb-stan-oregst-2026-12-23
-
-### Santa Clara Broncos vs. Oregon State Beavers
-price **63.0%** · fair value est. **63.0%** · spread 2.0% · 24h 18.0% · $214k · score 0.80
-- **information move** — 18.0% move on $214k of volume — the market repriced on real money
-- **trend divergence** — 24h moved up 18.0% against a down week — something changed
-  https://polymarket.com/event/cbb-sanclr-oregst-2026-12-23
-
-### Spurs vs. Nets: O/U 218.5
-price **24.5%** · fair value est. **24.5%** · spread 3.0% · 24h 20.0% · $148k · score 0.80
-- **information move** — 20.0% move on $148k of volume — the market repriced on real money
-  https://polymarket.com/event/nba-sas-bkn-2026-12-23-total-218pt5
-
-### Stanford vs. Oregon State: O/U 65.5
-price **62.5%** · fair value est. **62.5%** · spread 1.0% · 24h 16.0% · $121k · score 0.74
-- **information move** — 16.0% move on $121k of volume — the market repriced on real money
-- **trend divergence** — 24h moved up 16.0% against a down week — something changed
-  https://polymarket.com/event/cfb-stan-oregst-2026-12-23-total-65pt5
+### Will Trump veto the chip export bill?
+price **5.0%** · fair value est. **5.0%** · spread 2.0% · 24h 65.5% · $64k · score 2.62
+- **long-shot premium** — priced 5.0% with $64k behind it — historically this band resolves less often than its price implies
+  https://polymarket.com/event/will-trump-veto-the-chip-export-bill
 
 ### Will Bitcoin reach $50,000 in December?
-price **42.5%** · fair value est. **42.5%** · spread 1.0% · 24h 16.0% · $83k · score 0.72
-- **trend divergence** — 24h moved down 16.0% against a up week — something changed
+price **82.5%** · fair value est. **82.5%** · spread 0.9% · 24h 39.0% · $255k · score 1.93
+- **information move** — 39.0% move on $255k of volume — the market repriced on real money
   https://polymarket.com/event/will-bitcoin-reach-50k-in-december-2026-from-december-10
 
-### Spread: Celtics (-10.5)
-price **34.5%** · fair value est. **34.5%** · spread 1.0% · 24h 12.5% · $106k · score 0.57
-- **information move** — 12.5% move on $106k of volume — the market repriced on real money
-  https://polymarket.com/event/nba-por-bos-2026-12-23-spread-home-10pt5
+### Will Elon Musk post 400-419 tweets from December 18 to December 25, 2026?
+price **50.5%** · fair value est. **50.6%** · spread 1.3% · 24h 25.1% · $54k · score 1.05
+- **genuine disagreement** — 50.5% with $54k traded — two sides with conviction
+  https://polymarket.com/event/elon-musk-of-tweets-december-18-december-25-2026-400-419
+
+### San Diego State vs. UNLV
+price **28.5%** · fair value est. **28.5%** · spread 1.0% · 24h 12.0% · $343k · score 0.60
+- **information move** — 12.0% move on $343k of volume — the market repriced on real money
+  https://polymarket.com/event/cfb-sdst-unlv-2026-12-24
+
+### 76ers vs. Lakers
+price **40.5%** · fair value est. **40.5%** · spread 1.0% · 24h 12.0% · $70k · score 0.53
+- **trend divergence** — 24h moved up 12.0% against a down week — something changed
+  https://polymarket.com/event/nba-phi-lal-2026-12-25
+
+### Spread: UNLV (-6.5)
+price **50.5%** · fair value est. **50.5%** · spread 1.0% · 24h 10.5% · $215k · score 0.51
+- **information move** — 10.5% move on $215k of volume — the market repriced on real money
+- **genuine disagreement** — 50.5% with $215k traded — two sides with conviction
+  https://polymarket.com/event/cfb-sdst-unlv-2026-12-24-spread-home-6pt5
+
+### Spread: UNLV (-4.5)
+price **56.0%** · fair value est. **56.0%** · spread 2.0% · 24h 11.5% · $169k · score 0.50
+- **information move** — 11.5% move on $169k of volume — the market repriced on real money
+- **genuine disagreement** — 56.0% with $169k traded — two sides with conviction
+  https://polymarket.com/event/cfb-sdst-unlv-2026-12-24-spread-home-4pt5
+
+### Will Bitcoin dip to $40,000 by December 31, 2026?
+price **5.0%** · fair value est. **5.0%** · spread 0.1% · 24h 6.6% · $319k · score 0.36
+- **information move** — 6.6% move on $319k of volume — the market repriced on real money
+- **long-shot premium** — priced 5.0% with $319k behind it — historically this band resolves less often than its price implies
+  https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959
+
+### Will Ethereum dip to $1,400 December 21-27?
+price **7.0%** · fair value est. **7.0%** · spread 2.0% · 24h 8.5% · $64k · score 0.34
+- **long-shot premium** — priced 7.0% with $64k behind it — historically this band resolves less often than its price implies
+  https://polymarket.com/event/will-ethereum-dip-to-1400-december-21-27-2026
+
+### Will Bitcoin dip to $40,000 in December?
+price **5.1%** · fair value est. **5.2%** · spread 0.5% · 24h 7.1% · $58k · score 0.32
+- **long-shot premium** — priced 5.1% with $58k behind it — historically this band resolves less often than its price implies
+  https://polymarket.com/event/will-bitcoin-dip-to-40k-in-december-2026
 
 ## 📊 Crowd quality snapshot
 
-- **0–10%** band: 9 markets, $1.0M traded
-- **10–25%** band: 11 markets, $1.9M traded
-- **25–45%** band: 17 markets, $3.4M traded
-- **45–55%** band: 13 markets, $1.7M traded
-- **55–75%** band: 13 markets, $3.2M traded
-- **75–90%** band: 6 markets, $1.1M traded
-- **90–100%** band: 1 markets, $65k traded
+- **0–10%** band: 15 markets, $1.5M traded
+- **10–25%** band: 10 markets, $587k traded
+- **25–45%** band: 10 markets, $1.2M traded
+- **45–55%** band: 5 markets, $540k traded
+- **55–75%** band: 4 markets, $510k traded
+- **75–90%** band: 6 markets, $882k traded
 
 <!-- Gan: signals above, voice below. -->
 

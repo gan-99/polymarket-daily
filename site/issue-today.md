@@ -1,81 +1,73 @@
-# Odds Shift — Thu 24 Dec 2026
+# Odds Shift — Fri 25 Dec 2026
 
-_30 markets screened · 13 non-sports · 01:00 local_
+_24 markets screened · 18 non-sports · 00:58 local_
 
 ## 🔍 Insights of the day
 
-- **Biggest non-sports swing:** Will Bitcoin reach $50,000 December 21-27? moved ▼ 21.5% in 24h (now Yes 23.5%, $67k traded).
-- **Where the money is:** Will Variational launch a token by December 31, 2026? — $390k in a day (Science & Space), priced 34.1%.
-- **Genuine coin flip:** Will Bitcoin reach $50,000 in December? at 42.5% with $83k behind it — nobody knows.
-- **Long shot with believers:** Will there be no change in Fed interest rates after the January 2027 meeting? priced 11.5% ($358k wagered).
-- **Busiest category:** Other (4 markets). Sports excluded from all of the above — 17 sports markets were screened and sit at the bottom.
+- **Biggest non-sports swing:** Will Bitcoin reach $50,000 December 21-27? moved ▲ 52.0% in 24h (now Yes 76.5%, $92k traded).
+- **Where the money is:** San Diego State vs. UNLV — $343k in a day (Other), priced 28.5%.
+- **Genuine coin flip:** Will Elon Musk post 400-419 tweets from December 18 to December 25, 2026? at 50.5% with $54k behind it — nobody knows.
+- **Long shot with believers:** US strike on Cuba by December 31? priced 7.8% ($198k wagered).
+- **Busiest category:** Other (7 markets). Sports excluded from all of the above — 6 sports markets were screened and sit at the bottom.
 
 <!-- Gan: facts above, humour here. The voice is yours. -->
 
 ## 💰 Where the money is (sports excluded)
 
-- **Will Variational launch a token by December 31, 2026?** — Yes 34.1% · $390k traded · resolves 2027-01-01
-  https://polymarket.com/event/will-variational-launch-a-token-by-december-31-2026-577-621
-- **Will there be no change in Fed interest rates after the January 2027 meeting?** — Yes 11.5% · $358k traded · resolves 2027-01-28
-  https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505
-- **Will Bitcoin dip to $40,000 by December 31, 2026?** — Yes 12.0% · $272k traded · resolves 2027-01-01
-  https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959
-- **Santa Clara Broncos vs. Oregon State Beavers** — Santa Clara Broncos 63.0% · $214k traded · resolves 2026-12-23
-  https://polymarket.com/event/cbb-sanclr-oregst-2026-12-23
-- **US strike on Cuba by December 31?** — Yes 10.9% · $163k traded · resolves 2027-01-01
+- **San Diego State vs. UNLV** — San Diego State 28.5% · $343k traded · resolves 2026-12-25
+  https://polymarket.com/event/cfb-sdst-unlv-2026-12-24
+- **Will the Fed increase interest rates by 25 bps after the January 2027 meeting?** — Yes 87.5% · $334k traded · resolves 2027-01-28
+  https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506
+- **Will Bitcoin reach $50,000 in December?** — Yes 82.5% · $255k traded · resolves 2027-01-01
+  https://polymarket.com/event/will-bitcoin-reach-50k-in-december-2026-from-december-10
+- **US strike on Cuba by December 31?** — Yes 7.8% · $198k traded · resolves 2027-01-01
   https://polymarket.com/event/us-strike-on-cuba-by-december-31
+- **Russia military action against an EU country by December 31, 2026?** — Yes 5.1% · $145k traded · resolves 2027-01-01
+  https://polymarket.com/event/russia-military-action-against-eu-country-by-december-31-2026
 
 ## 📈 Geopolitics
 
-- **Israel x Iran ceasefire continues through March 31, 2027?** — Yes 66.5% (▲ 3.0% in 24h) · $65k traded · resolves 2027-04-01
-  https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-march-31-2027
-- **US strike on Cuba by December 31?** — Yes 10.9% (▲ 2.4% in 24h) · $163k traded · resolves 2027-01-01
+- **US x Iran effective ceasefire continues through December 31, 2026?** — Yes 83.5% (▲ 6.5% in 24h) · $84k traded · resolves 2027-01-01
+  https://polymarket.com/event/us-x-iran-effective-ceasefire-continues-through-december-31-20261130
+- **US strike on Cuba by December 31?** — Yes 7.8% (▼ 3.1% in 24h) · $198k traded · resolves 2027-01-01
   https://polymarket.com/event/us-strike-on-cuba-by-december-31
+- **Russia military action against an EU country by December 31, 2026?** — Yes 5.1% (▲ 1.5% in 24h) · $145k traded · resolves 2027-01-01
+  https://polymarket.com/event/russia-military-action-against-eu-country-by-december-31-2026
 
 ## 📈 Crypto
 
-- **Will Bitcoin reach $50,000 December 21-27?** — Yes 23.5% (▼ 21.5% in 24h) · $67k traded · resolves 2026-12-28
+- **Will Bitcoin reach $50,000 December 21-27?** — Yes 76.5% (▲ 52.0% in 24h) · $92k traded · resolves 2026-12-28
   https://polymarket.com/event/will-bitcoin-reach-50k-december-21-27-2026
-- **Will Bitcoin reach $50,000 in December?** — Yes 42.5% (▼ 16.0% in 24h) · $83k traded · resolves 2027-01-01
+- **Will Bitcoin reach $50,000 in December?** — Yes 82.5% (▲ 39.0% in 24h) · $255k traded · resolves 2027-01-01
   https://polymarket.com/event/will-bitcoin-reach-50k-in-december-2026-from-december-10
-- **Will Bitcoin dip to $40,000 by December 31, 2026?** — Yes 12.0% (▼ 1.7% in 24h) · $272k traded · resolves 2027-01-01
-  https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959
-
-## 📈 Tech & AI
-
-- **Will Tesla sell a Cybercab for 30k or less in 2026?** — Yes 86.6% (▲ 21.3% in 24h) · $78k traded · resolves 2027-01-01
-  https://polymarket.com/event/will-tesla-sell-a-cybercab-for-30k-or-less-in-2026
-- **Will Google have the best AI model at the end of December 2026?** — Yes 8.9% (▲ 1.1% in 24h) · $67k traded · resolves 2027-01-01
-  https://polymarket.com/event/will-google-have-the-best-ai-model-at-the-end-of-december-2026
+- **Will Ethereum dip to $1,400 December 21-27?** — Yes 7.0% (▼ 8.5% in 24h) · $64k traded · resolves 2026-12-28
+  https://polymarket.com/event/will-ethereum-dip-to-1400-december-21-27-2026
+- **Will Bitcoin reach $55,000 by December 31, 2026?** — Yes 16.2% (▲ 8.4% in 24h) · $69k traded · resolves 2027-01-01
+  https://polymarket.com/event/will-bitcoin-reach-55000-by-december-31-2026-from-december-9
 
 ## 📈 Science & Space
 
-- **Will Variational launch a token by December 31, 2026?** — Yes 34.1% (▼ 4.9% in 24h) · $390k traded · resolves 2027-01-01
-  https://polymarket.com/event/will-variational-launch-a-token-by-december-31-2026-577-621
-
-## 📈 Business & Markets
-
-- **Will there be no change in Fed interest rates after the January 2027 meeting?** — Yes 11.5% (▼ 3.0% in 24h) · $358k traded · resolves 2027-01-28
-  https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505
+- **Variational FDV above $500M one day after launch?** — Yes 89.5% (▲ 1.0% in 24h) · $66k traded · resolves 2028-01-01
+  https://polymarket.com/event/variational-fdv-above-500m-one-day-after-launch-547-272
 
 ## 🎲 Other movers
 
-- **Santa Clara Broncos vs. Oregon State Beavers** — Santa Clara Broncos 63.0% (▲ 18.0% in 24h) · $214k traded · resolves 2026-12-23
-  https://polymarket.com/event/cbb-sanclr-oregst-2026-12-23
-- **Will the average Ornn H100 rental price in January 2027 be above $2.90?** — Yes 16.5% (▼ 12.0% in 24h) · $64k traded · resolves 2027-02-01
-  https://polymarket.com/event/h100-average-rental-price-in-january-2027-above-2pt90
-- **Will Thinking Machines default before 2028?** — Yes 13.5% (▼ 1.0% in 24h) · $92k traded · resolves 2028-01-31
-  https://polymarket.com/event/will-thinking-machines-default-before-2028-1
+- **Will Elon Musk post 400-419 tweets from December 18 to December 25, 2026?** — Yes 50.5% (▲ 25.1% in 24h) · $54k traded · resolves 2026-12-25
+  https://polymarket.com/event/elon-musk-of-tweets-december-18-december-25-2026-400-419
+- **San Diego State vs. UNLV** — San Diego State 28.5% (▼ 12.0% in 24h) · $343k traded · resolves 2026-12-25
+  https://polymarket.com/event/cfb-sdst-unlv-2026-12-24
+- **Will the average Ornn B200 rental price in March 2027 be above $10.00?** — Yes 10.5% (▼ 4.0% in 24h) · $71k traded · resolves 2027-04-01
+  https://polymarket.com/event/b200-average-rental-price-in-march-2027-above-10pt00
 
 ---
 
 ## 🏟️ Sports (deliberately last — saturated, low signal)
 
-- UTSA vs. Air Force: O/U 51.5 — Over 17.5% (▼ 38.0%) · $107k
-- Spread: Oregon State (-1.5) — Oregon State 31.5% (▼ 18.0%) · $320k
-- Trail Blazers vs. Celtics — Trail Blazers 31.5% (▲ 9.0%) · $285k
+- 76ers vs. Lakers — 76ers 40.5% (▲ 12.0%) · $70k
+- Nuggets vs. Warriors — Nuggets 64.5% (▲ 11.5%) · $70k
+- Spurs vs. Knicks — Spurs 65.5% (▲ 5.0%) · $71k
 
-_17 sports markets screened and demoted. If you want them gone entirely, that's a one-line change._
+_6 sports markets screened and demoted. If you want them gone entirely, that's a one-line change._
 
 ---
 
