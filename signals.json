@@ -1,125 +1,156 @@
 [
   {
-    "q": "Will Trump veto the chip export bill?",
-    "score": 2.6222952997521696,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.05,
-    "fair": 0.05,
-    "vol24": 63708.636812
-  },
-  {
-    "q": "Will Bitcoin reach $50,000 in December?",
-    "score": 1.9320974892306262,
+    "q": "Bills vs. Broncos: O/U 46.5",
+    "score": 2.394428220513089,
     "tags": [
       "information move"
     ],
-    "price": 0.8245,
-    "fair": 0.8245,
-    "vol24": 255208.417594
+    "price": 0.165,
+    "fair": 0.165,
+    "vol24": 130109.607311
   },
   {
-    "q": "Will Elon Musk post 400-419 tweets from December 18 to December 25, 2026?",
-    "score": 1.0517332906380894,
-    "tags": [
-      "genuine disagreement"
-    ],
-    "price": 0.5055,
-    "fair": 0.5055000000000001,
-    "vol24": 54310.887253
-  },
-  {
-    "q": "San Diego State vs. UNLV",
-    "score": 0.6038748400915528,
-    "tags": [
-      "information move"
-    ],
-    "price": 0.285,
-    "fair": 0.28500000000000003,
-    "vol24": 343176.943589
-  },
-  {
-    "q": "76ers vs. Lakers",
-    "score": 0.5282356043361339,
-    "tags": [
-      "trend divergence"
-    ],
-    "price": 0.405,
-    "fair": 0.405,
-    "vol24": 69526.995117
-  },
-  {
-    "q": "Spread: UNLV (-6.5)",
-    "score": 0.508987919997423,
-    "tags": [
-      "information move",
-      "genuine disagreement"
-    ],
-    "price": 0.505,
-    "fair": 0.505,
-    "vol24": 214907.899365
-  },
-  {
-    "q": "Spread: UNLV (-4.5)",
-    "score": 0.50095350348485,
-    "tags": [
-      "information move",
-      "genuine disagreement"
-    ],
-    "price": 0.56,
-    "fair": 0.56,
-    "vol24": 168786.743007
-  },
-  {
-    "q": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-    "score": 0.35696578439533805,
+    "q": "Bills vs. Broncos: O/U 52.5",
+    "score": 1.9191661315287216,
     "tags": [
       "information move",
       "long-shot premium"
     ],
-    "price": 0.0495,
-    "fair": 0.0495,
-    "vol24": 319415.904652
+    "price": 0.0465,
+    "fair": 0.0465,
+    "vol24": 491102.125089
   },
   {
-    "q": "Will Ethereum dip to $1,400 December 21-27?",
-    "score": 0.34037584084631156,
+    "q": "Spread: Bills (-5.5)",
+    "score": 1.643540747128414,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.055,
+    "fair": 0.05499999999999999,
+    "vol24": 85234.839195
+  },
+  {
+    "q": "Spread: Bills (-6.5)",
+    "score": 1.512411934232454,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.035,
+    "fair": 0.035,
+    "vol24": 63697.913744
+  },
+  {
+    "q": "Bills vs. Broncos: O/U 54.5",
+    "score": 1.3363550728187499,
+    "tags": [
+      "long-shot premium"
+    ],
+    "price": 0.0265,
+    "fair": 0.026500000000000003,
+    "vol24": 85032.657267
+  },
+  {
+    "q": "Spread: Bills (-3.5)",
+    "score": 0.9655338994696738,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.265,
+    "fair": 0.265,
+    "vol24": 388984.221915
+  },
+  {
+    "q": "US strike on Cuba by December 31?",
+    "score": 0.6265790857517683,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.2085,
+    "fair": 0.20850000000000002,
+    "vol24": 266409.111444
+  },
+  {
+    "q": "76ers vs. Lakers: O/U 230.5",
+    "score": 0.5291609352939576,
+    "tags": [
+      "wide spread",
+      "long-shot premium"
+    ],
+    "price": 0.08,
+    "fair": 0.08,
+    "vol24": 50541.038958
+  },
+  {
+    "q": "76ers vs. Lakers: O/U 227.5",
+    "score": 0.45689075337743623,
+    "tags": [
+      "information move",
+      "wide spread"
+    ],
+    "price": 0.26,
+    "fair": 0.26,
+    "vol24": 110039.648392
+  },
+  {
+    "q": "Spread: Timberwolves (-4.5)",
+    "score": 0.24069144929726538,
+    "tags": [
+      "information move",
+      "genuine disagreement"
+    ],
+    "price": 0.485,
+    "fair": 0.485,
+    "vol24": 197337.528081
+  },
+  {
+    "q": "Will Bitcoin reach $52,500 in December?",
+    "score": 0.22749797111298223,
+    "tags": [
+      "information move"
+    ],
+    "price": 0.425,
+    "fair": 0.425,
+    "vol24": 101146.549243
+  },
+  {
+    "q": "Will Elon Musk post 65-89 tweets from December 24 to December 26, 2026?",
+    "score": 0.21759434121900198,
     "tags": [
       "long-shot premium"
     ],
     "price": 0.07,
     "fair": 0.07,
-    "vol24": 63870.334236
+    "vol24": 55912.013449
   },
   {
-    "q": "Will Bitcoin dip to $40,000 in December?",
-    "score": 0.32426828312692496,
+    "q": "Spread: Nuggets (-4.5)",
+    "score": 0.17494077836010274,
+    "tags": [
+      "genuine disagreement"
+    ],
+    "price": 0.485,
+    "fair": 0.485,
+    "vol24": 64694.102444
+  },
+  {
+    "q": "Thunder vs. Timberwolves",
+    "score": 0.14866511630581491,
+    "tags": [
+      "trend divergence"
+    ],
+    "price": 0.385,
+    "fair": 0.385,
+    "vol24": 282522.296215
+  },
+  {
+    "q": "NATO x Russia military clash by December 31, 2026?",
+    "score": 0.10586367524497026,
     "tags": [
       "long-shot premium"
     ],
-    "price": 0.0515,
-    "fair": 0.051500000000000004,
-    "vol24": 57806.179524
-  },
-  {
-    "q": "Will Bitcoin reach $57,500 in December?",
-    "score": 0.17085202076948486,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.0735,
-    "fair": 0.07350000000000001,
-    "vol24": 64688.413907
-  },
-  {
-    "q": "US strike on Cuba by December 31?",
-    "score": 0.15942922590558872,
-    "tags": [
-      "long-shot premium"
-    ],
-    "price": 0.0785,
-    "fair": 0.0785,
-    "vol24": 198226.818998
+    "price": 0.0475,
+    "fair": 0.0475,
+    "vol24": 53711.962556
   }
 ]
